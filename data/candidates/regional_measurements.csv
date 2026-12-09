@@ -1,0 +1,5 @@
+feature_id,dataset,resolution_m,grid,height_m,base_m,summit_m,relief_m,relief_ratio,peak_offset_km,valid_fraction,cells_15km,status,reason
+sm-7c8a465d99b7,181024-Alboran,32,regional/emodnet/280_181024-Alboran/280_181024-Alboran.nc,450.0,,,,,,0.0,261747,no_data,no valid negative soundings within 15 km
+sm-cc1e6544d5b3,201201-Tyrrhenian Sea,32,regional/emodnet/280_201201-Tyrrhenian_Sea/280_201201-Tyrrhenian Sea.nc,450.0,-1504.4,-481.4,1023.0,2.27,2.5,0.289,282369,sonar_confirmed,
+sm-6c7eafa09381,CNR-02-04-Ischia_Procida_HR,256,regional/emodnet/252_CNR-02-04-Ischia_Procida_HR/252_CNR-02-04-Ischia_Procida_HR.nc,450.0,,,,,,0.0,5111954,no_data,no valid negative soundings within 15 km
+sm-eb72ba773d39,SantoriniArea,32,regional/emodnet/269_SantoriniArea/269_SantoriniArea.nc,450.0,-436.4,-30.9,405.5,0.9,27.4,0.804,141193,rejected_shape,peak offset > 0.08°

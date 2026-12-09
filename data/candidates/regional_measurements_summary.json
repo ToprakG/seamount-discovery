@@ -1,0 +1,72 @@
+{
+  "candidates": 4,
+  "confirmed": 1,
+  "rejected": 1,
+  "no_data": 2,
+  "rows": [
+    {
+      "feature_id": "sm-7c8a465d99b7",
+      "dataset": "181024-Alboran",
+      "resolution_m": "32",
+      "grid": "regional/emodnet/280_181024-Alboran/280_181024-Alboran.nc",
+      "height_m": 450.0,
+      "base_m": null,
+      "summit_m": null,
+      "relief_m": null,
+      "relief_ratio": null,
+      "peak_offset_km": null,
+      "valid_fraction": 0.0,
+      "cells_15km": 261747,
+      "status": "no_data",
+      "reason": "no valid negative soundings within 15 km"
+    },
+    {
+      "feature_id": "sm-cc1e6544d5b3",
+      "dataset": "201201-Tyrrhenian Sea",
+      "resolution_m": "32",
+      "grid": "regional/emodnet/280_201201-Tyrrhenian_Sea/280_201201-Tyrrhenian Sea.nc",
+      "height_m": 450.0,
+      "base_m": -1504.4,
+      "summit_m": -481.4,
+      "relief_m": 1023.0,
+      "relief_ratio": 2.27,
+      "peak_offset_km": 2.5,
+      "valid_fraction": 0.289,
+      "cells_15km": 282369,
+      "status": "sonar_confirmed",
+      "reason": ""
+    },
+    {
+      "feature_id": "sm-6c7eafa09381",
+      "dataset": "CNR-02-04-Ischia_Procida_HR",
+      "resolution_m": "256",
+      "grid": "regional/emodnet/252_CNR-02-04-Ischia_Procida_HR/252_CNR-02-04-Ischia_Procida_HR.nc",
+      "height_m": 450.0,
+      "base_m": null,
+      "summit_m": null,
+      "relief_m": null,
+      "relief_ratio": null,
+      "peak_offset_km": null,
+      "valid_fraction": 0.0,
+      "cells_15km": 5111954,
+      "status": "no_data",
+      "reason": "no valid negative soundings within 15 km"
+    },
+    {
+      "feature_id": "sm-eb72ba773d39",
+      "dataset": "SantoriniArea",
+      "resolution_m": "32",
+      "grid": "regional/emodnet/269_SantoriniArea/269_SantoriniArea.nc",
+      "height_m": 450.0,
+      "base_m": -436.4,
+      "summit_m": -30.9,
+      "relief_m": 405.5,
+      "relief_ratio": 0.9,
+      "peak_offset_km": 27.4,
+      "valid_fraction": 0.804,
+      "cells_15km": 141193,
+      "status": "rejected_shape",
+      "reason": "peak offset > 0.08\u00b0"
+    }
+  ]
+}

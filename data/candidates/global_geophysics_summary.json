@@ -1,0 +1,14 @@
+{
+  "population_all": 9442,
+  "ocean": 1701,
+  "land": 7741,
+  "vgg_ok_ocean": 1312,
+  "sed_ok_ocean": 847,
+  "plate_ok_ocean": 1605,
+  "mag_ok_ocean": 343,
+  "clean_ocean": 100,
+  "deep_ocean": 1149,
+  "clear_ocean": 1368,
+  "gap25_ocean": 1134,
+  "strict_targets": 33
+}

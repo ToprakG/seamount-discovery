@@ -1,0 +1,14 @@
+feature_id,source,lat,lng,height_m,base_m,summit_m,relief_m,relief_ratio,peak_offset_km,valid_fraction,status,reason
+sm-730865e12309,niwa,-37.69202,179.41781,806.0,-1500.0,-750.0,750.0,0.93,5.2,1.0,sonar_confirmed,
+sm-ec8f5a2fa42c,ga,-46.18246,141.70239,565.0,-4728.0,-4399.0,329.0,0.58,5.7,1.0,sonar_confirmed,
+sm-16e8c80adaef,ga,-9.95972,145.77689,450.0,-1716.5,-10.0,1706.5,3.79,10.0,1.0,rejected_shape,peak offset > 0.08 deg
+sm-ac0f11cffc44,ga,-8.69926,102.29563,468.0,-5277.0,-4833.0,444.0,0.95,3.3,1.0,sonar_confirmed,
+sm-ecdcfbcc9cfb,ga,-11.34369,168.87742,450.0,-3180.0,-2974.0,206.0,0.46,7.4,1.0,rejected_shape,relief < 300 m
+sm-9e95bda33983,ga,-10.59561,114.01695,450.0,-2989.0,-2669.0,320.0,0.71,3.3,1.0,sonar_confirmed,
+sm-d450c5742d57,ga,-47.62316,157.7452,601.0,-4782.0,-4401.0,381.0,0.63,3.3,1.0,sonar_confirmed,
+sm-72ee78ef6829,ga,-36.68336,157.76571,582.0,-4495.0,-4220.0,275.0,0.47,0.0,1.0,rejected_shape,relief < 300 m
+sm-ad78bd3c0d5c,ga,-40.63417,138.24256,1021.0,-4929.0,-4798.0,131.0,0.13,14.2,1.0,rejected_shape,relief < 300 m; relief/height outside 0.4-4; peak offset > 0.08 deg
+sm-e6d505312e5c,ga,-39.97286,122.52437,1111.0,-4906.5,-4729.0,177.5,0.16,6.7,1.0,rejected_shape,relief < 300 m; relief/height outside 0.4-4
+sm-fd2fee11eff8,ga,-13.6155,101.83351,450.0,-4332.5,-4113.0,219.5,0.49,7.3,1.0,rejected_shape,relief < 300 m
+sm-d7ed30d43f9a,ga,-12.65433,103.45629,515.0,-4176.0,-4045.0,131.0,0.25,10.3,1.0,rejected_shape,relief < 300 m; relief/height outside 0.4-4; peak offset > 0.08 deg
+sm-88a29cc448ae,ga,-34.60242,108.3793,460.0,-5028.0,-4627.0,401.0,0.87,2.7,1.0,sonar_confirmed,

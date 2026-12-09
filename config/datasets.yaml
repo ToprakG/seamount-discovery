@@ -1,0 +1,157 @@
+# Machine-readable data manifest.
+# Sizes are the published file sizes as of 2026-12-05; re-check on every release.
+datasets:
+  swot_vgg:
+    name: "SWOT_06 vertical gravity gradient"
+    version: "SWOT_06"
+    released: "2026-09-15"
+    resolution: "1 arc-minute"
+    grid: {nx: 21600, ny: 10800, crs: "EPSG:4326"}
+    units: "Eotvos"
+    format: "NetCDF4"
+    bytes: 671088640
+    licence: "Open; cite Yu et al. 2024 and Sandwell et al. 2021"
+    url: "https://topex.ucsd.edu/pub/global_grav_1min_SWOT/curv_SWOT_06.nc"
+    readme: "https://topex.ucsd.edu/pub/global_grav_1min_SWOT/README_SWOT_06.txt"
+    fallback:
+      version: "SWOT_04"
+      url: "https://topex.ucsd.edu/pub/global_grav_1min_SWOT/curv_SWOT_04.nc"
+
+  swot_gravity:
+    name: "SWOT_06 free-air gravity"
+    version: "SWOT_06"
+    resolution: "1 arc-minute"
+    units: "mGal"
+    format: "NetCDF4"
+    bytes: 626000000
+    licence: "Open; cite SIO"
+    url: "https://topex.ucsd.edu/pub/global_grav_1min_SWOT/grav_SWOT_06.nc"
+
+  swot_error:
+    name: "SWOT_06 error grid"
+    version: "SWOT06_V34"
+    resolution: "1 arc-minute"
+    format: "NetCDF4"
+    bytes: 36700160
+    licence: "Open; cite SIO"
+    url: "https://topex.ucsd.edu/pub/global_grav_1min_SWOT/error_SWOT06_V34.nc"
+
+  gebco:
+    name: "GEBCO_2026 global terrain model"
+    version: "GEBCO_2026"
+    released: "2026-04"
+    resolution: "15 arc-second"
+    grid: {nx: 86400, ny: 43200, crs: "EPSG:4326"}
+    vertical_datum: "mean sea level"
+    format: "NetCDF4"
+    bytes: 7466018396
+    licence: "Public domain"
+    doi: "10.5285/4f68d5c7-45eb-f999-e063-7086abc036fa"
+    url: "https://dap.ceda.ac.uk/bodc/gebco/global/gebco_2026/ice_surface_elevation/netcdf/GEBCO_2026.nc"
+
+  gebco_tid:
+    name: "GEBCO_2026 Type Identifier grid"
+    version: "GEBCO_2026"
+    resolution: "15 arc-second"
+    grid: {nx: 86400, ny: 43200, crs: "EPSG:4326"}
+    format: "NetCDF4"
+    bytes: 3733523740
+    licence: "Public domain"
+    url: "https://dap.ceda.ac.uk/bodc/gebco/global/gebco_2026/type_identifier_grid/netcdf/gebco_2026_tid.nc"
+
+  sio_catalog:
+    name: "SIO/Gevorgian-Sandwell global seamount catalog"
+    version: "2023"
+    count: 43454
+    format: "ZIP (xyhrdnc, KMZ, XLSX)"
+    bytes: 4300000
+    licence: "CC BY 4.0"
+    doi: "10.5281/zenodo.7718512"
+    url: "https://zenodo.org/records/7718512"
+
+  sdust_catalog:
+    name: "SDUST2026SM global seamount catalog"
+    version: "2026-10-10"
+    count: 67374
+    count_auto: 68934
+    resolution: "1 arc-minute grid"
+    format: "NetCDF"
+    bytes: 13316915
+    licence: "CC BY 4.0"
+    doi: "10.5281/zenodo.23277209"
+    url: "https://zenodo.org/records/23277209"
+
+  synbath:
+    name: "SYNBATH synthetic bathymetry"
+    version: "V2.0"
+    resolution: "15 arc-second"
+    format: "NetCDF"
+    bytes: 6200000000
+    licence: "CC BY 4.0"
+    doi: "10.5281/zenodo.5784502"
+    url: "https://topex.ucsd.edu/pub/synbath/SYNBATH_V2.0.nc"
+
+  bathycat:
+    name: "BathyCat global bathymetric features"
+    version: "2026"
+    count: 125514
+    format: "GeoPackage"
+    bytes: 2700000000
+    licence: "CC BY-NC-ND 4.0"
+    doi: "10.1594/PANGAEA.992546"
+    url: "https://doi.pangaea.de/10.1594/PANGAEA.992546"
+
+  gebco_gazetteer:
+    name: "GEBCO Gazetteer of Undersea Feature Names"
+    version: "current"
+    format: "ArcGIS REST / WFS"
+    licence: "GEBCO terms"
+    url: "https://services2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/rest/services/Undersea_Features/FeatureServer/0"
+    wfs: "https://dservices2.arcgis.com/C8EMgrsFcRFL6LrL/arcgis/services/Undersea_Features/WFSServer?request=GetCapabilities&service=WFS"
+
+  gmrt_swaths:
+    name: "GMRT multibeam swath polygons"
+    version: "v4.5.0"
+    released: "2026-06"
+    format: "Shapefile ZIP"
+    bytes: 60067934
+    licence: "GMRT terms; cite Ryan et al. 2009"
+    url: "https://gmrt.org/shapefiles/gmrt_swath_polygons.zip"
+
+  ncei_footprints:
+    name: "NOAA NCEI multibeam footprints"
+    version: "current"
+    format: "ArcGIS REST polygons"
+    licence: "US public domain"
+    url: "https://gis.ngdc.noaa.gov/arcgis/rest/services/multibeam_footprints/MapServer/0"
+
+  telegeography_cables:
+    name: "TeleGeography submarine cables"
+    version: "2026"
+    format: "GeoJSON"
+    licence: "CC BY-NC-SA 3.0"
+    url: "https://www.submarinecablemap.com/api/v3/cable/cable-geo.json"
+
+  wdpa_marine:
+    name: "WDPA/WDPCA marine protected areas"
+    version: "2026-10"
+    format: "ArcGIS REST polygons"
+    licence: "No commercial use"
+    url: "https://data-gis.unep-wcmc.org/server/rest/services/ProtectedSites/WDPA_Marine_and_Coastal/FeatureServer/1"
+
+  worldbank_shipping:
+    name: "World Bank global shipping traffic density"
+    version: "2015-2021"
+    format: "GeoTIFF ZIP"
+    bytes: 535000000
+    licence: "CC BY 4.0"
+    url: "https://datacatalogfiles.worldbank.org/ddh-published/0037580/5/DR0045406/shipdensity_global.zip"
+
+  globsed:
+    name: "GlobSed total sediment thickness"
+    version: "2019"
+    resolution: "5 arc-minute"
+    format: "grid"
+    licence: "CC BY 4.0 (paper); verify NCEI terms"
+    doi: "10.1029/2018GC008115"
+    url: "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ngdc.mgg.geophysics:G01065_v3"

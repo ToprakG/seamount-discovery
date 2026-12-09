@@ -1,0 +1,54 @@
+{
+  "population": 9442,
+  "population_tiers": {
+    "B": 15,
+    "C": 9427
+  },
+  "sample": 1512,
+  "sample_tiers": {
+    "C": 1497,
+    "B": 15
+  },
+  "direct_measured": 56,
+  "direct_confirmed": 15,
+  "direct_precision": {
+    "rate": 0.2679,
+    "low": 0.1696,
+    "high": 0.3959
+  },
+  "c_random": {
+    "n": 1497,
+    "measured": 54,
+    "confirmed": 14,
+    "precision": {
+      "rate": 0.2593,
+      "low": 0.1612,
+      "high": 0.3893
+    },
+    "coverage": 0.0361
+  },
+  "b_census": {
+    "n": 15,
+    "measured": 2,
+    "confirmed": 1,
+    "precision": {
+      "rate": 0.5,
+      "low": 0.0945,
+      "high": 0.9055
+    },
+    "coverage": 0.1333
+  },
+  "design_weighted_coverage": 0.0362,
+  "expected_with_direct_coverage": 342,
+  "expected_confirmed": 89,
+  "expected_confirmed_range": [
+    58,
+    135
+  ],
+  "versus_sonar_subset": {
+    "sonar_subset_precision": 0.3,
+    "sonar_subset_n": 3866,
+    "delta": -0.0321
+  },
+  "note": "The 30% sonar-subset rate is not a global rate. The random non-sonar pool is 99.8% Tier C, while the sonar subset is mostly Tier B. Direct NCEI coverage is the binding constraint."
+}

@@ -1,0 +1,10 @@
+{
+  "targets_with_surveys": 15,
+  "status": {
+    "no_coverage": 6,
+    "rejected_shape": 9
+  },
+  "confirmed": 0,
+  "confirmed_rows": [],
+  "out": "/Users/toprakgundogdu/Desktop/seamount-discovery/data/candidates/raw_archive_measured.jsonl"
+}

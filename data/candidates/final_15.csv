@@ -1,0 +1,16 @@
+feature_id,lat,lng,height_m,catalog_km,catalog_name,catalog_height_m,height_ratio,catalog_tid,gebco_50,gebco_km,plate_km,setting,catalog_risk
+sm-fde99d5f6ca2,29.7772,-55.1016,450.0,39.8,,870.0,0.52,11,,,1046.3,intraplate,clear
+sm-2de073b73e80,8.37632,-105.73085,450.0,36.1,,931.0,0.48,11,,,162.3,intraplate,clear
+sm-16c692cc9006,25.25115,-140.32274,696.0,52.1,,1106.0,0.63,40,,,2062.2,intraplate,clear
+sm-1c453f5506c3,47.6219,172.2363,450.0,72.9,,1206.0,0.37,11,,,444.1,intraplate,clear
+sm-0df69a98b3be,39.3289,-135.8839,450.0,21.0,,967.0,0.47,11,,,709.5,intraplate,clear
+sm-5d1bf660187c,-24.49867,177.0936,671.0,33.5,,1363.0,0.49,40,,,360.1,intraplate,clear
+sm-74be59eea489,15.0147,-39.67063,1385.0,46.2,,736.0,1.88,11,,,494.5,intraplate,clear
+sm-0fba3de1c34f,-1.06932,-166.26235,669.0,32.6,,1806.0,0.37,11,,,1695.5,intraplate,clear
+sm-ebb67ebd2637,-1.0293,-99.5435,478.0,67.9,,341.0,1.4,11,,,313.6,intraplate,clear
+sm-c80353c11a5b,29.9078,-118.7209,450.0,43.4,,612.0,0.74,11,,,426.6,intraplate,clear
+sm-cb9d84b7f921,9.4795,-154.0747,492.0,36.2,,744.0,0.66,40,,,3413.5,intraplate,clear
+sm-204d91f48d23,32.02348,-142.85687,812.0,48.3,,1000.0,0.81,40,,,1652.8,intraplate,clear
+sm-1838f395fdd6,-0.67722,-9.88202,450.0,48.5,,926.0,0.49,40,,,290.2,intraplate,clear
+sm-672e6f6de179,15.38909,-100.57341,450.0,43.5,,798.0,0.56,11,,,119.8,intraplate,clear
+sm-3a7b2a25e6e2,-11.18146,94.98354,879.0,41.3,,1457.0,0.6,40,,,907.3,intraplate,clear

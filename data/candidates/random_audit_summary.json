@@ -1,0 +1,74 @@
+{
+  "generated_utc": "2026-12-08T20:28:42.817816+00:00",
+  "population": 9442,
+  "sample": 1500,
+  "strata": 23,
+  "coverage": {
+    "ncei_data": 54,
+    "ncei_data_fraction": 0.036,
+    "gmrt_footprint": 38,
+    "gmrt_footprint_fraction": 0.0253,
+    "csb_hit": 12,
+    "track_within_15km": 47,
+    "track_within_5km": 12,
+    "no_data": 1441,
+    "errors": 0
+  },
+  "direct_ncei": {
+    "measured": 54,
+    "confirmed": 14,
+    "precision": 0.2593,
+    "wilson": {
+      "rate": 0.2593,
+      "low": 0.1612,
+      "high": 0.3893
+    },
+    "weighted_precision": 0.31937926238937997,
+    "weighted_bootstrap": [
+      0.1713,
+      0.4639
+    ]
+  },
+  "gmrt": {
+    "measured": 5,
+    "confirmed": 1,
+    "precision": 0.2,
+    "wilson": {
+      "rate": 0.2,
+      "low": 0.0362,
+      "high": 0.6245
+    },
+    "weighted_precision": 0.19977764036219278
+  },
+  "combined": {
+    "measured": 59,
+    "confirmed": 15,
+    "precision": 0.2542,
+    "wilson": {
+      "rate": 0.2542,
+      "low": 0.1606,
+      "high": 0.378
+    },
+    "weighted_precision": 0.3096670069951304,
+    "weighted_bootstrap": [
+      0.1738,
+      0.4439
+    ]
+  },
+  "projection": {
+    "non_sonar_pool": 9442,
+    "direct_rate": 0.2593,
+    "direct_coverage_fraction": 0.036,
+    "expected_with_direct_coverage": 340,
+    "naive_all_pool": 2448,
+    "naive_all_pool_range": [
+      1522,
+      3676
+    ],
+    "coverage_conditioned_confirmed": 88,
+    "coverage_conditioned_range": [
+      55,
+      132
+    ]
+  }
+}

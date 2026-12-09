@@ -1,0 +1,20 @@
+flowchart LR
+  A[SIO SWOT_06 VGG] --> W[source-watcher]
+  B[GEBCO_2026 + TID] --> W
+  C[SIO / SDUST / Gazetteer] --> W
+  D[GMRT / NCEI / WDPA / Cables] --> W
+  W --> E[(Raw object store)]
+  E --> F[ingest: Zarr / COG]
+  F --> G[tiler: 10 deg tiles + 1 deg halo]
+  G --> H[detector]
+  H --> I[inverter]
+  I --> J[deduper]
+  J --> K[sonar-verifier]
+  K --> L[scorer]
+  L --> M[(PostGIS)]
+  M --> N[FastAPI + SSE]
+  N --> O[Dashboard]
+  L --> P[Curator UI]
+  P --> Q[Labels]
+  Q --> L
+  M --> R[Auditor]

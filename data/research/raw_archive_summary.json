@@ -1,0 +1,16 @@
+{
+  "targets": 33,
+  "with_ncei_survey": 15,
+  "with_processed": 1,
+  "raw_only": 12,
+  "with_csb": 0,
+  "out": "/Users/toprakgundogdu/Desktop/seamount-discovery/data/candidates/raw_archive_targets.jsonl",
+  "nearest_track_within_10km": 2,
+  "nearest_track_within_15km": 4,
+  "survey_subset_confirmed": 0,
+  "survey_subset_rejected": 9,
+  "survey_subset_no_coverage": 6,
+  "ex1706_nearest_survey_km": 41,
+  "ga_regional_reject": 1,
+  "note": "Existing NCEI archives do not cover the Tier-1 targets cleanly; 12 surveys are raw-only and need MB-System, 18 targets have no NCEI survey."
+}

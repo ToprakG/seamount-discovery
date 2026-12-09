@@ -1,0 +1,15 @@
+{
+  "candidates": 222,
+  "verified": 15,
+  "credible": 207,
+  "hits": {
+    "emodnet": 4,
+    "jamstec": 55,
+    "usgs": 0,
+    "niwa": 1
+  },
+  "ga_depth": 12,
+  "name_context": 140,
+  "any_sonar_archive": 68,
+  "any_archive_or_name": 166
+}

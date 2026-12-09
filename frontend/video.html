@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ABYSS — 20s animatic</title>
+<style>
+  :root{--bg:#020409;--cyan:#00F0FF;--gold:#FFB800;--muted:#8CA3AD;--line:rgba(0,240,255,.18)}
+  *{box-sizing:border-box}
+  html,body{margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg);color:#E6FAFF;font-family:"SF Mono",Menlo,Consolas,monospace}
+  #globe{position:absolute;inset:0;z-index:1}
+  .vignette{position:absolute;inset:0;z-index:2;pointer-events:none;background:radial-gradient(60% 55% at 50% 45%,transparent 30%,rgba(0,0,0,.55) 100%)}
+  .hud{position:absolute;z-index:5;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+  .tl{top:34px;left:38px}.tr{top:34px;right:38px;text-align:right}
+  .brand{font-size:24px;letter-spacing:.34em;color:#E6FAFF;margin-bottom:8px}
+  .cyan{color:var(--cyan)}.gold{color:var(--gold)}
+  .stage{position:absolute;left:50%;bottom:54px;transform:translateX(-50%);z-index:6;text-align:center;width:min(1100px,90vw)}
+  .kicker{font-size:11px;letter-spacing:.24em;color:var(--cyan);text-transform:uppercase;margin-bottom:10px}
+  .line{font-size:clamp(22px,3.3vw,48px);line-height:1.1;letter-spacing:-.02em;font-family:Georgia,"Times New Roman",serif;color:#F2FBFD}
+  .line em{font-style:normal;color:var(--gold)}
+  .counter{font-size:clamp(30px,5vw,72px);letter-spacing:.06em;color:var(--cyan);margin:10px 0 4px}
+  .sub{font-size:11px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .detail{position:absolute;z-index:8;right:54px;top:130px;width:390px;background:rgba(3,9,14,.88);border:1px solid rgba(0,240,255,.35);backdrop-filter:blur(12px);padding:18px 20px;display:none}
+  .detail h3{margin:0 0 4px;font-size:12px;letter-spacing:.2em;color:var(--gold);text-transform:uppercase}
+  .detail .id{font-size:10px;color:var(--muted);letter-spacing:.12em;margin-bottom:12px}
+  .detail img{width:100%;border:1px solid var(--line);margin:10px 0}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+  .stats b{display:block;color:#E6FAFF;font-size:16px;letter-spacing:0;margin-top:3px}
+  .outro{position:absolute;inset:0;z-index:20;background:#020409;display:none;align-items:center;justify-content:center;text-align:center;flex-direction:column;gap:18px}
+  .outro .mark{font-size:46px;letter-spacing:.5em;color:#E6FAFF}
+  .outro .small{font-size:12px;letter-spacing:.2em;color:var(--muted);text-transform:uppercase}
+  .outro .goldline{width:220px;height:1px;background:var(--gold);box-shadow:0 0 16px var(--gold)}
+  .badge{display:inline-block;border:1px solid rgba(0,240,255,.45);padding:7px 10px;font-size:9px;letter-spacing:.14em;color:var(--cyan);margin:0 4px}
+</style>
+</head>
+<body>
+<div id="globe"></div>
+<div class="vignette"></div>
+<div class="hud tl"><div class="brand">ABYSS</div><div>GLOBAL GRAVITY FIELD · SWOT_06 VGG</div></div>
+<div class="hud tr"><div class="cyan">20s ANIMATIC</div><div>37,450 CANDIDATES · 2026</div></div>
+<div class="stage" id="stage"></div>
+<div class="detail" id="detail">
+  <h3>SONAR-BACKED FIND</h3>
+  <div class="id" id="d-id">sm-00f7478069cd</div>
+  <div class="stats">
+    <div>relief<b id="d-relief">1,313 m</b></div>
+    <div>catalog gap<b id="d-gap">20.9 km</b></div>
+    <div>track<b id="d-track">7.9 km</b></div>
+    <div>provider<b id="d-provider">NCEI</b></div>
+  </div>
+  <img id="d-profile" src="/video_assets/focus_profile.png" alt="NCEI multibeam cross-section" />
+  <div class="sub">direct multibeam · review candidate</div>
+</div>
+<div class="outro" id="outro">
+  <div class="mark">ABYSS</div>
+  <div class="goldline"></div>
+  <div class="small">37,450 gravity candidates → 35 sonar-backed review candidates</div>
+  <div class="small" style="color:#5f747e">OPEN PIPELINE · DOI PENDING</div>
+  <div><span class="badge">35 REVIEW CANDIDATES</span><span class="badge">33 STRICT TARGETS</span><span class="badge">0 CONFIRMED</span></div>
+</div>
+<script src="https://unpkg.com/globe.gl"></script>
+<script>
+(() => {
+  const stageEl = document.getElementById('stage');
+  const detailEl = document.getElementById('detail');
+  const outroEl = document.getElementById('outro');
+  let globe = null, data = null, all = [], review = [], targets = [], focus = null;
+  let stage = -1;
+
+  function fmt(n) { return Number(n).toLocaleString('en-US'); }
+
+  function tag(rows, kind) {
+    return (rows || []).map(r => ({
+      ...r, kind,
+      lat: Number(r.lat), lng: Number(r.lng),
+      height: Number(r.height || r.height_m || r.relief_m || 0)
+    })).filter(d => Number.isFinite(d.lat) && Number.isFinite(d.lng));
+  }
+
+  function setStage(s) {
+    if (stage === s) return;
+    stage = s;
+    detailEl.style.display = 'none';
+    outroEl.style.display = 'none';
+    if (s === 0) {
+      globe.pointsData(all);
+      globe.ringsData([]);
+      globe.polygonsData([]);
+    } else if (s === 1) {
+      globe.pointsData([...review, ...targets]);
+      globe.ringsData(review);
+      globe.polygonsData([]);
+    } else if (s === 2) {
+      globe.pointsData([focus]);
+      globe.ringsData([focus]);
+      globe.polygonsData([]);
+      detailEl.style.display = 'block';
+    } else if (s === 3) {
+      globe.pointsData(targets);
+      globe.ringsData(targets.slice(0, 14));
+      globe.polygonsData([]);
+    } else if (s === 4) {
+      globe.pointsData([]);
+      globe.ringsData([]);
+      globe.polygonsData([]);
+      outroEl.style.display = 'flex';
+    }
+  }
+
+  function setHTML(kicker, line, sub) {
+    stageEl.innerHTML = `<div class="kicker">${kicker}</div><div class="line">${line}</div><div class="sub">${sub || ''}</div>`;
+  }
+
+  function replayBox(lat, lng) {
+    const d = 2.5;
+    return [[[lng-d,lat-d],[lng+d,lat-d],[lng+d,lat+d],[lng-d,lat+d],[lng-d,lat-d]]];
+  }
+
+  function renderAt(t) {
+    if (!globe || !data) return;
+    if (t < 4) {
+      setStage(0);
+      const e = t / 4;
+      const lng = -165 + 42 * e;
+      globe.pointOfView({ lat: 8, lng, altitude: 2.15 }, 0);
+      globe.polygonsData([{ geometry: { type: 'Polygon', coordinates: replayBox(20, lng) }, replay: true }]);
+      setHTML('GRAVITY FIELD · RAW CANDIDATES', '75% of the seafloor has never been mapped by sonar.', '37,450 SWOT gravity anomalies · 5° replay tile');
+    } else if (t < 9) {
+      setStage(1);
+      const e = Math.min(1, (t - 4) / 2.2);
+      const n = Math.round(37450 * (1 - e));
+      globe.pointOfView({ lat: 10, lng: -150, altitude: 1.95 }, 0);
+      stageEl.innerHTML = `<div class="kicker">THE RUTHLESS FUNNEL</div>
+        <div class="counter">${n > 35 ? fmt(n) : '35'}</div>
+        <div class="line" style="font-size:clamp(18px,2vw,30px)">gravity candidates → <em>35 sonar-backed</em> + <em>33 strict targets</em></div>
+        <div class="sub">catalog screen · shape · sonar check · context</div>`;
+    } else if (t < 14) {
+      setStage(2);
+      globe.pointOfView({ lat: focus.lat, lng: focus.lng, altitude: 1.15 }, 0);
+      setHTML('SONAR-BACKED FIND · NCEI MULTIBEAM', '1,313 m of relief. <em>1.5× Burj Khalifa.</em>', 'no catalog match within 20 km · review candidate');
+      document.getElementById('d-id').textContent = focus.feature_id;
+      document.getElementById('d-relief').textContent = '1,313 m';
+      document.getElementById('d-gap').textContent = (focus.sudst_km || '20.9') + ' km';
+      document.getElementById('d-track').textContent = (focus.nearest_track_km || '7.9') + ' km';
+      document.getElementById('d-provider').textContent = (focus.provider || 'ncei').toUpperCase();
+    } else if (t < 18) {
+      setStage(3);
+      globe.pointOfView({ lat: -18, lng: -155, altitude: 1.9 }, 0);
+      setHTML('MULTI-PHYSICS TARGETS', '33 deep-water targets ready for a ship.', 'VGG_34 · EMAG2v3 · GlobSed · >25 km catalog gap');
+    } else {
+      setStage(4);
+    }
+  }
+
+  fetch('/v1/video/data', { cache: 'no-store' })
+    .then(r => r.json())
+    .then(d => {
+      data = d;
+      all = tag(d.all, 'all');
+      review = tag(d.review, 'review');
+      targets = tag(d.targets, 'target');
+      focus = d.focus ? { ...d.focus, lat: Number(d.focus.lat), lng: Number(d.focus.lng), kind: 'review' } : null;
+      globe = Globe()(document.getElementById('globe'))
+        .globeImageUrl('https://unpkg.com/three-globe/example/img/earth-dark.jpg')
+        .backgroundColor('rgba(0,0,0,0)')
+        .showAtmosphere(true)
+        .atmosphereColor('#00F0FF')
+        .atmosphereAltitude(0.18)
+        .width(1920).height(1080)
+        .pointsData([])
+        .pointLat('lat').pointLng('lng')
+        .pointColor(dd => dd.kind === 'review' ? '#FFB800' : dd.kind === 'target' ? '#00F0FF' : '#2A7F8A')
+        .pointAltitude(dd => dd.kind === 'review' ? 0.032 : dd.kind === 'target' ? 0.018 : 0.006)
+        .pointRadius(dd => dd.kind === 'review' ? 0.34 : dd.kind === 'target' ? 0.22 : 0.085)
+        .pointResolution(4)
+        .ringsData([])
+        .ringColor(dd => tt => dd.kind === 'target' ? `rgba(0,240,255,${(1-tt)*0.5})` : `rgba(255,184,0,${(1-tt)*0.55})`)
+        .ringMaxRadius(4.2).ringPropagationSpeed(1.1).ringRepeatPeriod(2200).ringAltitude(0.012)
+        .polygonsData([])
+        .polygonCapColor(() => 'rgba(0,240,255,0.13)')
+        .polygonSideColor(() => 'rgba(0,240,255,0.04)')
+        .polygonStrokeColor(() => 'rgba(0,240,255,0.95)')
+        .polygonAltitude(0.01);
+      const mat = globe.globeMaterial();
+      if (mat) { mat.color.set('#E8F6FF'); mat.emissive.set('#001820'); mat.emissiveIntensity = 1.2; }
+      globe.pointOfView({ lat: 8, lng: -150, altitude: 2.15 }, 0);
+      window.__ready = true;
+      renderAt(0);
+    });
+  window.renderAt = renderAt;
+})();
+</script>
+</body>
+</html>

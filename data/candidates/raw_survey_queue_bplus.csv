@@ -1,0 +1,140 @@
+feature_id,lat,lng,height_m,tier,score,catalog_gap_km,nearest_track_km,survey_id,platform,download_url,file_count,n_surveys
+sm-31979d0d26c3,-25.4864,62.5615,1878.0,B+,0.727,24.9,,,,,,0
+sm-baa92468334d,-32.2404,-99.9714,1025.0,B+,0.485,38.7,29.0,2360,Melville,https://www.ngdc.noaa.gov/ships/melville/MV1001_mb.html,1326,2
+sm-297327510b57,-43.2745,-109.6663,685.0,B+,0.499,32.0,,,,,,0
+sm-80bdb343d7a5,-0.74,134.8773,1477.0,B+,0.602,36.2,,,,,,0
+sm-d3663cebd7e2,-1.6048,-119.3757,488.0,B+,0.554,287.1,44.9,863,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/PPTU03WT_mb.html,18,1
+sm-833b07f643f4,24.4682,-96.5733,1032.0,B+,0.474,301.1,28.7,167,Fugro Americas,https://www.ngdc.noaa.gov/ships/fugro_americas/FA160004_mb.html,22,1
+sm-7455f54a7f6e,-15.0243,-93.306,450.0,B+,0.507,34.2,53.3,3108,NOAA Ship RONALD H. BROWN (R104),https://www.ngdc.noaa.gov/ships/ronald_h_brown/RB1703_mb.html,117,1
+sm-c133eaecef1f,18.7136,150.2356,450.0,B+,0.406,73.7,36.3,955,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2610_mb.html,30,1
+sm-792bb8f58b0d,9.9255,-115.6565,450.0,B+,0.486,41.9,45.1,895,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/TERA01WT_mb.html,19,2
+sm-d285df3358de,-15.5788,-16.9959,513.0,B+,0.425,36.1,110.9,2531,Knorr,https://www.ngdc.noaa.gov/ships/knorr/KN197-05_mb.html,397,2
+sm-6689a1a2dc86,-20.0961,-164.0986,450.0,B+,0.481,48.8,,,,,,0
+sm-e8ca39d7ef26,48.3047,-179.1975,518.0,B+,0.706,69.2,64.8,924,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/PPTU11WT_mb.html,13,1
+sm-2382b8b5030d,20.0192,-94.2483,793.0,B+,0.656,27.3,35.6,167,Fugro Americas,https://www.ngdc.noaa.gov/ships/fugro_americas/FA160004_mb.html,22,1
+sm-cf78268bf308,-55.42,166.0867,874.0,B+,0.526,24.3,,,,,,0
+sm-6232bbba5942,24.928,-33.9751,450.0,B+,0.5,36.2,,,,,,0
+sm-876049728e1a,-16.7459,62.3931,546.0,B+,0.555,32.1,,,,,,0
+sm-e51cba3c8b72,9.4245,-77.4608,741.0,B+,0.617,152.2,,,,,,0
+sm-44c6aa5a6db1,-20.3868,-82.7557,450.0,B+,0.355,35.4,34.2,1112,NOAA Ship SURVEYOR (S132),https://www.ngdc.noaa.gov/ships/surveyor/AMLR92T_mb.html,73,6
+sm-15334cd422ed,-57.6393,-69.8402,543.0,B+,0.522,34.1,,,,,,0
+sm-030bee78e784,-35.0523,-141.0774,450.0,B+,0.6,32.4,67.6,898,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/TUNE02WT_mb.html,20,1
+sm-66c45d96ee51,-35.8428,-113.7268,555.0,B+,0.655,27.3,,,,,,0
+sm-655011d2d18b,9.9046,-176.2552,450.0,B+,0.503,33.0,63.8,525,NOAA Ship RONALD H. BROWN (R104),https://www.ngdc.noaa.gov/ships/ronald_h_brown/RB-18-05_mb.html,54,1
+sm-adb521ffb708,-15.2387,-9.8177,450.0,B+,0.75,30.9,,,,,,0
+sm-8bd444890986,19.3734,-40.8336,450.0,B+,0.477,21.9,27.3,3890,NOAA Ship RONALD H. BROWN (R104),https://www.ngdc.noaa.gov/ships/ronald_h_brown/RB-21-03_mb.html,4866,1
+sm-f184e7c9b275,-33.5665,-120.5611,450.0,B+,0.487,32.5,36.8,1844,Atlantis,https://www.ngdc.noaa.gov/ships/atlantis/AT11L24_mb.html,11,1
+sm-1d08cd58eaa3,44.0958,-175.9429,450.0,B+,0.349,78.8,,,,,,0
+sm-d778d1c6d229,-60.8484,149.9348,645.0,B+,0.445,22.0,29.2,1589,Nathaniel B. Palmer,https://www.ngdc.noaa.gov/ships/nathaniel_b_palmer/NBP0008_mb.html,736,1
+sm-956527bd50fc,-52.9269,137.8963,535.0,B+,0.471,29.9,9.1,3427,Nathaniel B. Palmer,https://www.ngdc.noaa.gov/ships/nathaniel_b_palmer/NBP1402_mb.html,1086,1
+sm-3a0f828355d0,-5.629,120.8354,595.0,B+,0.546,37.6,21.2,3766,Fugro Equator,https://www.ngdc.noaa.gov/ships/fugro_equator/EQT180002_mb.html,130,1
+sm-e419581ac4df,43.45067,139.89535,903.0,B+,0.75,32.5,68.5,2885,Roger Revelle,https://www.ngdc.noaa.gov/ships/roger_revelle/HNRO07RR_mb.html,502,1
+sm-74cdcc047fa5,34.27272,16.58092,973.0,B+,0.75,39.7,,,,,,0
+sm-4b91cf0ea93d,21.45933,-80.16003,1276.0,B+,0.75,75.7,,,,,,0
+sm-f5695fb7cd27,10.74752,118.09484,499.0,B+,0.843,104.9,,,,,,0
+sm-967c44d6d638,28.54316,128.44227,450.0,B+,0.569,186.3,,,,,,0
+sm-f740df0a304e,4.03056,94.68861,1093.0,B+,0.617,52.3,,,,,,0
+sm-92f132f8e28b,-6.05935,124.36055,1191.0,B+,0.664,40.4,,,,,,0
+sm-ed36db48ff57,17.24092,-82.27057,450.0,B+,0.56,39.8,22.8,1742,Maurice Ewing,https://www.ngdc.noaa.gov/ships/maurice_ewing/EW0304_mb.html,869,5
+sm-af004a680031,-6.81788,120.0372,914.0,B+,0.669,34.1,,,,,,0
+sm-7a45d13ebdc2,-6.80094,119.97356,468.0,B+,0.648,39.3,,,,,,0
+sm-326f5ff70179,-30.34366,46.16256,450.0,B+,0.552,23.1,95.9,523,NOAA Ship RONALD H. BROWN (R104),https://www.ngdc.noaa.gov/ships/ronald_h_brown/RB-18-03_mb.html,125,1
+sm-318ee25beb95,11.06108,115.0331,994.0,B+,0.799,26.4,20.4,960,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2614_mb.html,28,1
+sm-cdac7f209001,41.72734,-26.37814,450.0,B+,0.54,26.6,18.5,1653,Maurice Ewing,https://www.ngdc.noaa.gov/ships/maurice_ewing/EW0308_mb.html,2355,1
+sm-c2cc592efa94,2.98139,179.97163,902.0,B+,0.679,28.2,,,,,,0
+sm-9780e113751e,-31.94039,-75.36767,469.0,B+,0.499,53.4,26.2,2139,Melville,https://www.ngdc.noaa.gov/ships/melville/VANC04MV_mb.html,31,1
+sm-c4c38f8e9801,17.05719,71.53116,450.0,B+,0.701,50.0,,,,,,0
+sm-f30587bfaf42,-54.51739,38.52098,450.0,B+,0.512,33.8,,,,,,0
+sm-650feab21b3d,-7.17116,81.73074,603.0,B+,0.714,52.4,27.3,3690,Fugro Equator,https://www.ngdc.noaa.gov/ships/fugro_equator/EQT190013_mb.html,629,1
+sm-214cb314980f,26.21543,138.28511,493.0,B+,0.723,51.6,,,,,,0
+sm-649963c8a9bf,-23.77647,-165.19042,933.0,B+,0.651,26.3,26.8,3331,Roger Revelle,https://www.ngdc.noaa.gov/ships/roger_revelle/KNOX02RR_mb.html,643,1
+sm-e0d2dca16c70,13.99274,-80.87589,450.0,B+,0.507,90.7,27.2,1741,Maurice Ewing,https://www.ngdc.noaa.gov/ships/maurice_ewing/EW0406_mb.html,2236,5
+sm-2fad89eeddf8,1.11767,129.37192,891.0,B+,0.688,26.7,128.2,866,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/PPTU08WT_mb.html,10,1
+sm-bb3ffb355acb,-14.02409,82.94841,565.0,B+,0.633,25.1,,,,,,0
+sm-586f4428431a,45.66846,-167.48636,679.0,B+,0.491,26.9,22.4,3260,Kilo Moana,https://www.ngdc.noaa.gov/ships/kilo_moana/KM0311_mb.html,531,3
+sm-ca97cb12e72b,-22.1495,-75.02747,884.0,B+,0.713,36.1,,,,,,0
+sm-5e6d781b6dc7,9.67175,-45.57423,496.0,B+,0.558,38.3,1.7,1687,Nikolaj Strakhov,https://www.ngdc.noaa.gov/ships/nikolaj_strakhov/CRUISE6_mb.html,51,2
+sm-7fc832b113ee,-2.22999,0.70817,450.0,B+,0.579,37.9,,,,,,0
+sm-2d178e6b76ed,-62.9243,152.79067,571.0,B+,0.493,29.5,,,,,,0
+sm-b12642573372,38.59518,-152.43616,871.0,B+,0.595,63.2,66.3,1288,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/MRTN04WT_mb.html,25,1
+sm-4d4f6ce29ec1,-14.38244,-157.86212,579.0,B+,0.528,62.7,25.4,880,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/RNDB16WT_mb.html,8,2
+sm-adc72871a7b1,24.04948,-96.78244,450.0,B+,0.474,265.8,,,,,,0
+sm-f3ad40f8949d,-11.49293,171.81025,576.0,B+,0.636,40.2,,,,,,0
+sm-7ea6fa668a2a,-12.52435,-155.34916,813.0,B+,0.735,26.4,,,,,,0
+sm-734229c1b803,43.07168,-177.90353,752.0,B+,0.483,21.9,,,,,,0
+sm-ad78bd3c0d5c,-40.63417,138.24256,1021.0,B+,0.594,37.8,,,,,,0
+sm-56e31cb9304a,24.10051,-96.37469,450.0,B+,0.499,266.3,27.4,167,Fugro Americas,https://www.ngdc.noaa.gov/ships/fugro_americas/FA160004_mb.html,22,1
+sm-966b594a8549,0.91942,-165.05062,645.0,B+,0.49,21.9,25.6,2122,Melville,https://www.ngdc.noaa.gov/ships/melville/COOK21MV_mb.html,73,9
+sm-3bea85a76173,27.79035,-56.44353,871.0,B+,0.611,24.9,29.7,948,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2511_mb.html,30,3
+sm-12614e857878,9.02414,-115.991,579.0,B+,0.474,20.4,78.2,1313,Melville,https://www.ngdc.noaa.gov/ships/melville/WEST01MV_mb.html,38,1
+sm-ab5c7332e845,-49.97592,-162.29195,859.0,B+,0.487,35.3,66.5,3286,Melville,https://www.ngdc.noaa.gov/ships/melville/TUIM03MV_mb.html,40,1
+sm-e6d505312e5c,-39.97286,122.52437,1111.0,B+,0.555,30.0,54.7,2254,Nathaniel B. Palmer,https://www.ngdc.noaa.gov/ships/nathaniel_b_palmer/NBP0406_mb.html,700,1
+sm-025682c19dda,3.16995,-171.71378,778.0,B+,0.554,102.6,,,,,,0
+sm-b01d2862a1ae,-4.45029,82.11133,533.0,B+,0.55,34.8,,,,,,0
+sm-a0fd73872961,25.96691,-60.04975,952.0,B+,0.612,21.7,23.6,2083,Knorr,https://www.ngdc.noaa.gov/ships/knorr/KN182L03_mb.html,28,3
+sm-0009a2aecd3c,-8.77288,-24.07616,586.0,B+,0.678,39.5,137.1,963,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2515_mb.html,10,2
+sm-fd2fee11eff8,-13.6155,101.83351,450.0,B+,0.553,58.2,,,,,,0
+sm-bf7442f10e1e,6.26173,111.87617,450.0,B+,0.482,43.8,,,,,,0
+sm-1fe1f7e02dff,-23.50817,-116.3152,450.0,B+,0.515,59.6,33.7,1299,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/PASC04WT_mb.html,33,1
+sm-f6ef286fed7a,7.11933,65.49195,506.0,B+,0.578,26.9,,,,,,0
+sm-edad11a0059e,43.62897,137.90784,458.0,B+,0.582,39.0,62.9,2885,Roger Revelle,https://www.ngdc.noaa.gov/ships/roger_revelle/HNRO07RR_mb.html,502,1
+sm-f49c5dc48d6e,-14.56659,53.67527,450.0,B+,0.502,45.2,,,,,,0
+sm-8a705a9fb74b,26.4278,-52.9355,876.0,B+,0.656,22.7,27.1,948,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2511_mb.html,30,4
+sm-488a1d06ed74,55.35572,168.89435,502.0,B+,0.526,41.0,,,,,,0
+sm-20ebc95d0217,2.87067,150.57648,545.0,B+,0.519,41.3,31.0,1685,Marcus G. Langseth,https://www.ngdc.noaa.gov/ships/marcus_g_langseth/MGL0904_mb.html,725,1
+sm-b0704adb6f8e,-9.02059,158.74731,450.0,B+,0.657,42.9,34.8,1760,Maurice Ewing,https://www.ngdc.noaa.gov/ships/maurice_ewing/EW9510_mb.html,5,3
+sm-8f10b2a51fba,-24.26258,-99.33797,450.0,B+,0.567,26.7,34.6,1117,NOAA Ship SURVEYOR (S132),https://www.ngdc.noaa.gov/ships/surveyor/AMLR90T_mb.html,53,2
+sm-0fe54b1f40e1,37.30714,142.48282,497.0,B+,0.671,57.3,69.9,877,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/RNDB09WT_mb.html,5,1
+sm-16606844eedf,5.8301,-175.80124,489.0,B+,0.558,39.6,,,,,,0
+sm-ff9108ddb39e,-5.70528,124.50206,450.0,B+,0.607,59.8,,,,,,0
+sm-0def3b201139,-18.33265,111.75705,541.0,B+,0.551,22.5,41.0,1830,Maurice Ewing,https://www.ngdc.noaa.gov/ships/maurice_ewing/EW0113_mb.html,3675,1
+sm-3d61db2d112d,-27.53192,-103.12459,450.0,B+,0.612,24.2,72.4,1059,Maurice Ewing,https://www.ngdc.noaa.gov/ships/maurice_ewing/EW9102_mb.html,33,1
+sm-be988dee58ed,-33.57611,81.73624,450.0,B+,0.717,50.5,35.8,2254,Nathaniel B. Palmer,https://www.ngdc.noaa.gov/ships/nathaniel_b_palmer/NBP0406_mb.html,700,2
+sm-2ef9ee9a9f3d,15.23162,135.03956,478.0,B+,0.545,46.0,29.8,956,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2611_mb.html,17,5
+sm-273c47364083,3.92012,-175.64911,782.0,B+,0.583,29.0,22.9,682,Nautilus,https://www.ngdc.noaa.gov/ships/nautilus/NA114_mb.html,441,1
+sm-260815a7c2fa,-15.07298,-107.04888,450.0,B+,0.534,57.9,29.9,3219,Thomas G. Thompson,https://www.ngdc.noaa.gov/ships/thomas_g_thompson/TN303_mb.html,1077,1
+sm-e9fe3a3a7898,-28.84817,70.03764,614.0,B+,0.534,29.3,24.4,4614,Thomas G. Thompson,https://www.ngdc.noaa.gov/ships/thomas_g_thompson/TN377_mb.html,654,1
+sm-42a611981e71,-43.77088,22.30522,834.0,B+,0.501,36.6,40.4,4336,Knorr,https://www.ngdc.noaa.gov/ships/knorr/KN162L09_mb.html,390,1
+sm-4f9f578fbd86,-31.06827,68.69358,664.0,B+,0.779,23.9,,,,,,0
+sm-bf74e01f72b9,-47.10125,12.92139,568.0,B+,0.574,28.4,,,,,,0
+sm-f072fe46a75f,-26.52366,-154.04212,715.0,B+,0.526,37.0,80.8,3331,Roger Revelle,https://www.ngdc.noaa.gov/ships/roger_revelle/KNOX02RR_mb.html,643,1
+sm-6b38421d0472,4.06688,-97.95618,450.0,B+,0.48,25.8,79.2,1112,NOAA Ship SURVEYOR (S132),https://www.ngdc.noaa.gov/ships/surveyor/AMLR92T_mb.html,73,4
+sm-3c835a6b08c9,-24.89624,-75.80644,564.0,B+,0.601,54.2,82.4,2093,Knorr,https://www.ngdc.noaa.gov/ships/knorr/KN182L12_mb.html,9,1
+sm-8a188fb6888d,8.15338,-158.45365,467.0,B+,0.487,26.2,30.1,2230,Roger Revelle,https://www.ngdc.noaa.gov/ships/roger_revelle/KIWI12RR_mb.html,467,1
+sm-b44f5b189eee,-30.48643,-95.24578,450.0,B+,0.485,26.0,,,,,,0
+sm-5937fc2962d4,6.37156,-29.96038,492.0,B+,0.532,26.4,,,,,,0
+sm-a6cfcaaddecb,27.94188,-33.83268,669.0,B+,0.652,30.5,,,,,,0
+sm-d7ed30d43f9a,-12.65433,103.45629,515.0,B+,0.526,38.6,142.0,2143,Melville,https://www.ngdc.noaa.gov/ships/melville/VANC10MV_mb.html,28,1
+sm-ec8f1a5a4b42,-21.54996,-148.1874,723.0,B+,0.492,21.2,,,,,,0
+sm-d78c706774c1,-22.85774,57.51226,450.0,B+,0.722,23.9,65.6,944,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2709_mb.html,35,1
+sm-88a29cc448ae,-34.60242,108.3793,460.0,B+,0.48,71.5,63.6,1038,Melville,https://www.ngdc.noaa.gov/ships/melville/WEST10MV_mb.html,43,2
+sm-73315b834683,-36.01173,-142.80201,813.0,B+,0.517,24.5,,,,,,0
+sm-31d63048c304,12.86416,165.64646,476.0,B+,0.59,28.0,48.2,2484,Kilo Moana,https://www.ngdc.noaa.gov/ships/kilo_moana/KM1206A_mb.html,254,5
+sm-ddba4a9fa525,-7.73636,129.97201,781.0,B+,0.591,46.3,,,,,,0
+sm-92827e69dc9d,15.06061,135.46058,458.0,B+,0.521,83.2,48.8,956,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2611_mb.html,17,2
+sm-424951bc5fe3,-9.88993,99.94681,807.0,B+,0.547,31.7,,,,,,0
+sm-fc0ab636bf53,-21.32016,-74.39252,596.0,B+,0.574,80.7,14.9,1112,NOAA Ship SURVEYOR (S132),https://www.ngdc.noaa.gov/ships/surveyor/AMLR92T_mb.html,73,3
+sm-788a49f39109,-14.27954,175.8519,450.0,B+,0.496,33.7,,,,,,0
+sm-5b36d7f306d2,19.37945,178.24207,625.0,B+,0.506,26.5,28.6,902,Thomas Washington,https://www.ngdc.noaa.gov/ships/thomas_washington/RNDB10WT_mb.html,19,2
+sm-86bf94bcf6de,-6.75937,100.59577,575.0,B+,0.523,47.8,,,,,,0
+sm-57c991214a3e,-18.72615,-154.95222,504.0,B+,0.525,30.6,,,,,,0
+sm-880979262d85,-22.26982,-0.04486,630.0,B+,0.505,44.5,,,,,,0
+sm-97664b897721,-31.95893,-74.22656,506.0,B+,0.627,32.4,59.9,1013,Melville,https://www.ngdc.noaa.gov/ships/melville/GLOR06MV_mb.html,34,2
+sm-1953dd497bf1,16.45993,-84.96685,450.0,B+,0.579,74.5,55.0,3181,Falkor,https://www.ngdc.noaa.gov/ships/falkor/FK008-T_mb.html,54,2
+sm-624c3b6bf56b,3.14888,-25.1983,450.0,B+,0.498,26.8,,,,,,0
+sm-dba34a8a2231,-11.29146,80.67087,775.0,B+,0.7,76.4,,,,,,0
+sm-a6f5aebeb097,-29.46785,-100.54589,450.0,B+,0.514,23.1,,,,,,0
+sm-d5583d2b203c,0.9118,135.8428,516.0,B+,0.669,46.1,,,,,,0
+sm-8d0f89e059e7,26.75957,-56.63906,1272.0,B+,0.501,30.3,62.6,3755,Knorr,https://www.ngdc.noaa.gov/ships/knorr/KN209-02_mb.html,614,1
+sm-a0302fb3e1a3,5.38699,145.02,485.0,B+,0.498,30.2,36.2,4894,Nautilus,https://www.ngdc.noaa.gov/ships/nautilus/NA166_mb.html,698,1
+sm-a1c568c38e34,-4.47227,60.35858,505.0,B+,0.521,31.4,,,,,,0
+sm-af7294cd1f3e,42.74566,173.85056,941.0,B+,0.508,35.6,28.9,2780,Kilo Moana,https://www.ngdc.noaa.gov/ships/kilo_moana/KM0415_mb.html,915,1
+sm-f208a89f4ef2,43.05784,-26.34572,450.0,B+,0.539,27.3,,,,,,0
+sm-dce1ddd215b3,28.91264,-58.40301,1259.0,B+,0.652,22.3,19.6,948,Robert D. Conrad,https://www.ngdc.noaa.gov/ships/robert_d_conrad/RC2511_mb.html,30,4
+sm-bd1f0c41fb7c,-29.47573,-74.50958,478.0,B+,0.515,46.6,57.9,1112,NOAA Ship SURVEYOR (S132),https://www.ngdc.noaa.gov/ships/surveyor/AMLR92T_mb.html,73,3
+sm-ebd1980954ed,-28.58217,-175.15403,809.0,B+,0.598,27.4,26.0,1520,Roger Revelle,https://www.ngdc.noaa.gov/ships/roger_revelle/KIWI05RR_mb.html,363,5
+sm-3239ea3c8a14,-17.89316,60.8211,497.0,B+,0.509,25.3,,,,,,0
+sm-1e8b5184b472,36.80151,135.46671,450.0,B+,0.604,49.4,37.0,2885,Roger Revelle,https://www.ngdc.noaa.gov/ships/roger_revelle/HNRO07RR_mb.html,502,1
+sm-b4b34dd9bf82,22.65562,-38.37903,768.0,B+,0.571,21.0,114.6,2571,Knorr,https://www.ngdc.noaa.gov/ships/knorr/KN204-02_mb.html,376,1
+sm-94fadb32f231,-6.92766,55.25862,450.0,B+,0.566,53.0,47.8,4367,Knorr,https://www.ngdc.noaa.gov/ships/knorr/KN162L12_mb.html,4,1
+sm-100397592e01,0.47289,133.32835,450.0,B+,0.553,26.5,,,,,,0

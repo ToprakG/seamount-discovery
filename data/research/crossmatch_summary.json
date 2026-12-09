@@ -1,0 +1,85 @@
+{
+  "total": 5785,
+  "by_status": {
+    "sonar_only": 495,
+    "gravity_only": 2459,
+    "catalog_known_sonar": 774,
+    "direct_tid_only": 299,
+    "catalog_known_predicted": 1758
+  },
+  "match_10km": 2530,
+  "match_20km": 2703,
+  "sonar_only_examples": [
+    {
+      "feature_id": "sm-585f9969b0ee",
+      "lat": 9.9465,
+      "lng": -162.608,
+      "height": 1113,
+      "sonar": 1.0
+    },
+    {
+      "feature_id": "sm-fcf9b212f703",
+      "lat": 16.5589,
+      "lng": -163.4105,
+      "height": 502,
+      "sonar": 0.9949
+    },
+    {
+      "feature_id": "sm-d09b2e88680c",
+      "lat": -21.4953,
+      "lng": 154.9846,
+      "height": 1151,
+      "sonar": 1.0
+    },
+    {
+      "feature_id": "sm-7dcea68f28fe",
+      "lat": 9.912,
+      "lng": -162.3318,
+      "height": 655,
+      "sonar": 0.8017
+    },
+    {
+      "feature_id": "sm-d540e34fe540",
+      "lat": 12.8721,
+      "lng": -164.6906,
+      "height": 1069,
+      "sonar": 1.0
+    },
+    {
+      "feature_id": "sm-7f82d84dbfc9",
+      "lat": -27.1131,
+      "lng": -12.4564,
+      "height": 1066,
+      "sonar": 0.0784
+    },
+    {
+      "feature_id": "sm-a0be0b3c3a1e",
+      "lat": -31.8824,
+      "lng": -152.1704,
+      "height": 833,
+      "sonar": 0.296
+    },
+    {
+      "feature_id": "sm-8a02b9fd1254",
+      "lat": -32.0729,
+      "lng": -150.6797,
+      "height": 1557,
+      "sonar": 0.6464
+    },
+    {
+      "feature_id": "sm-b80254faab37",
+      "lat": 30.8962,
+      "lng": -169.1513,
+      "height": 629,
+      "sonar": 0.8706
+    },
+    {
+      "feature_id": "sm-76f2d6c70373",
+      "lat": 15.7756,
+      "lng": -167.7888,
+      "height": 1291,
+      "sonar": 0.1536
+    }
+  ],
+  "output": "/Users/toprakgundogdu/Desktop/seamount-discovery/data/candidates/crossmatched.jsonl"
+}

@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:06:48.972649+00:00",
+  "scan": {
+    "tiles": 7574,
+    "candidates": 9603,
+    "failures": 2500,
+    "reject_rate": 0.423,
+    "sector": {
+      "index": 446,
+      "name": "North Pacific",
+      "lat": 42.5,
+      "lng": -107.5,
+      "tile": "T07574",
+      "area_km2": 226872
+    },
+    "top_reason": "small_area"
+  },
+  "failures": {
+    "total": 2500,
+    "by_reason": {
+      "small_area": 2151,
+      "elongated": 1903,
+      "poor_gaussian_fit": 1551,
+      "linear_fabric": 775,
+      "sampled_out": 556,
+      "duplicate_scan": 428,
+      "known_catalog": 403,
+      "low_circularity": 145,
+      "direct_tid": 64,
+      "sonar_covered": 13,
+      "off_center_peak": 10,
+      "bad_width": 1
+    },
+    "cases": [
+      {
+        "case": "F-001",
+        "reason": "elongated",
+        "tile": "T07558",
+        "lon": 174.3458226827134,
+        "lat": 47.951294438736355,
+        "peak_e": 66.8,
+        "area_km2": 568.3,
+        "aspect_ratio": 2.59,
+        "confidence": null,
+        "hypothesis": "Fracture-zone, ridge, or abyssal-hill fabric misread as a cone.",
+        "experiment": "Tighten the aspect-ratio gate and add a structure-tensor orientation prior; re-score 20 similar cases."
+      },
+      {
+        "case": "F-002",
+        "reason": "elongated",
+        "tile": "T07548",
+        "lon": 120.69937097227513,
+        "lat": 49.12410881488201,
+        "peak_e": 21.5,
+        "area_km2": 108.0,
+        "aspect_ratio": 2.95,
+        "confidence": null,
+        "hypothesis": "Fracture-zone, ridge, or abyssal-hill fabric misread as a cone.",
+        "experiment": "Tighten the aspect-ratio gate and add a structure-tensor orientation prior; re-score 20 similar cases."
+      },
+      {
+        "case": "F-003",
+        "reason": "small_area",
+        "tile": "T07563",
+        "lon": -160.87738095238097,
+        "lat": 41.667857142857144,
+        "peak_e": 12.3,
+        "area_km2": 13.1,
+        "aspect_ratio": null,
+        "confidence": null,
+        "hypothesis": "Sub-resolution edifice or short-wavelength noise.",
+        "experiment": "Lower the area threshold only for shallow targets; require a matching VGG width and a closed contour."
+      },
+      {
+        "case": "F-004",
+        "reason": "elongated",
+        "tile": "T07545",
+        "lon": 105.76998969174086,
+        "lat": 47.64794835808465,
+        "peak_e": 53.9,
+        "area_km2": 1163.2,
+        "aspect_ratio": 5.86,
+        "confidence": null,
+        "hypothesis": "Fracture-zone, ridge, or abyssal-hill fabric misread as a cone.",
+        "experiment": "Tighten the aspect-ratio gate and add a structure-tensor orientation prior; re-score 20 similar cases."
+      },
+      {
+        "case": "F-005",
+        "reason": "poor_gaussian_fit",
+        "tile": "T07546",
+        "lon": 110.1324,
+        "lat": 46.692,
+        "peak_e": 18.1,
+        "area_km2": 34.4,
+        "aspect_ratio": 1.41,
+        "confidence": null,
+        "hypothesis": "A single elliptical Gaussian cannot represent the anomaly: multi-peak, irregular, or noise-dominated.",
+        "experiment": "Try a two-component Gaussian mixture or watershed split; do not lower R\u00b2 globally without a holdout test."
+      }
+    ]
+  },
+  "speed": {
+    "optimized_ms": 49.94,
+    "optimized_detect_ms": 49.88,
+    "optimized_invert_ms": 0.001,
+    "naive_ms": 8483.02,
+    "naive_detect_ms": 19.44,
+    "naive_invert_ms": 122.66,
+    "speedup": 169.86,
+    "baseline": "pixel-loop peak finder + grid-search profile inversion",
+    "target": "10-20x vs the manual VGG workflow (production target)",
+    "candidates_in_tile": 69,
+    "naive_peaks": 230
+  },
+  "experiments": [
+    {
+      "id": "EXP-001",
+      "title": "Attack the top reject class: small_area",
+      "rationale": "2151 rejects (86.0% of the mined set).",
+      "metric": "false-positive rate on 20 hand-checked cases"
+    },
+    {
+      "id": "EXP-002",
+      "title": "Add a structure-tensor orientation gate",
+      "rationale": "Elongated fracture-zone/ridge fabric is the most common tectonic false positive.",
+      "metric": "AUC seamount vs ridge/FZ on the holdout regions"
+    },
+    {
+      "id": "EXP-003",
+      "title": "Recalibrate the low-confidence band on the 739 well-charted set",
+      "rationale": "Separate ambiguity from genuine low signal before changing the threshold.",
+      "metric": "ECE and height MAE in the 0.4-0.7 confidence band"
+    }
+  ],
+  "memo_path": "/Users/toprakgundogdu/Desktop/seamount-discovery/data/research/daily/2026-12-06.md"
+}

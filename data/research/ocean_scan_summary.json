@@ -1,0 +1,8 @@
+{
+  "tiles": 2160,
+  "ocean_tiles": 1525,
+  "raw_candidates": 29446,
+  "unique_5km": 29360,
+  "added_to_pipeline": 247,
+  "out": "data/candidates/ocean_scan_full2.jsonl"
+}

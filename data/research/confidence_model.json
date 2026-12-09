@@ -1,0 +1,145 @@
+{
+  "generated_at": "2026-12-05T19:07:11.415657+00:00",
+  "source": "server.experiments (catalog-corrected negatives)",
+  "feature_names": [
+    "snr",
+    "log_aspect",
+    "jaccard",
+    "r2",
+    "center_fraction",
+    "coherence",
+    "log_area",
+    "circularity",
+    "inverse_peaks"
+  ],
+  "standardization": {
+    "mean": [
+      4.3509,
+      0.8844,
+      1.0,
+      0.5458,
+      0.946,
+      0.3903,
+      4.8309,
+      0.9903,
+      0.9759
+    ],
+    "std": [
+      4.6273,
+      0.1223,
+      1.0,
+      0.124,
+      0.0803,
+      0.174,
+      0.7387,
+      0.0449,
+      0.1105
+    ]
+  },
+  "weights": {
+    "intercept": -0.47870352000661043,
+    "features": [
+      2.2124,
+      -0.0119,
+      0.0,
+      0.4336,
+      0.0276,
+      0.1894,
+      0.1668,
+      0.581,
+      -0.6102
+    ]
+  },
+  "metrics": {
+    "auc_new": 0.668,
+    "auc_current": 0.6324,
+    "brier_new": 0.1954,
+    "brier_current": 0.6103,
+    "ece_new": 0.1236,
+    "ece_current": 0.6225
+  },
+  "recommended_threshold": 0.6,
+  "threshold_curve": [
+    {
+      "threshold": 0.05,
+      "recall": 1.0,
+      "fp_rate": 1.0
+    },
+    {
+      "threshold": 0.1,
+      "recall": 0.9130434782608695,
+      "fp_rate": 0.8636363636363636
+    },
+    {
+      "threshold": 0.15,
+      "recall": 0.7391304347826086,
+      "fp_rate": 0.6136363636363636
+    },
+    {
+      "threshold": 0.2,
+      "recall": 0.6956521739130435,
+      "fp_rate": 0.5
+    },
+    {
+      "threshold": 0.25,
+      "recall": 0.6086956521739131,
+      "fp_rate": 0.36363636363636365
+    },
+    {
+      "threshold": 0.3,
+      "recall": 0.5652173913043478,
+      "fp_rate": 0.29545454545454547
+    },
+    {
+      "threshold": 0.35,
+      "recall": 0.5217391304347826,
+      "fp_rate": 0.25
+    },
+    {
+      "threshold": 0.4,
+      "recall": 0.4782608695652174,
+      "fp_rate": 0.20454545454545456
+    },
+    {
+      "threshold": 0.45,
+      "recall": 0.43478260869565216,
+      "fp_rate": 0.18181818181818182
+    },
+    {
+      "threshold": 0.5,
+      "recall": 0.391304347826087,
+      "fp_rate": 0.13636363636363635
+    },
+    {
+      "threshold": 0.6,
+      "recall": 0.391304347826087,
+      "fp_rate": 0.045454545454545456
+    },
+    {
+      "threshold": 0.7,
+      "recall": 0.30434782608695654,
+      "fp_rate": 0.045454545454545456
+    },
+    {
+      "threshold": 0.8,
+      "recall": 0.2608695652173913,
+      "fp_rate": 0.0
+    },
+    {
+      "threshold": 0.85,
+      "recall": 0.17391304347826086,
+      "fp_rate": 0.0
+    },
+    {
+      "threshold": 0.9,
+      "recall": 0.13043478260869565,
+      "fp_rate": 0.0
+    },
+    {
+      "threshold": 0.95,
+      "recall": 0.13043478260869565,
+      "fp_rate": 0.0
+    }
+  ],
+  "caveat": "Trained on 200 charted positives and 315 province tiles with candidates within 10 km of an SIO/KW entry excluded. Negatives are still expected-negative provinces, not hand-checked."
+}

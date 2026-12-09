@@ -1,0 +1,175 @@
+source,feature_id,lat,lng,height_m,provider,relief_m,base_m,aspect,radius_km,offset,catalog_gap_km,catalog_km,height_ratio,gebco_name,gebco_km,plate_km,setting,decision,note
+B+,sm-31979d0d26c3,-25.4864,62.5615,1878.0,gmrt,1386.2,5031.5,1.68,3.8,0.054,24.9,24.9,1.56,,9999.0,280.6,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-baa92468334d,-32.2404,-99.9714,1025.0,gmrt,957.0,3789.6,1.75,7.1,0.017,38.7,38.7,0.95,,9999.0,429.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-8f54986f0c28,9.29,-85.2828,1694.0,ncei,1131.4,1568.4,1.37,9.4,0.028,33.3,33.3,1.11,,9999.0,24.8,near_boundary,second_tier,offset/boundary/shape caveat
+B+,sm-297327510b57,-43.2745,-109.6663,685.0,gmrt,586.0,3252.9,1.1,3.2,0.02,32.0,32.0,1.5,,9999.0,155.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-80bdb343d7a5,-0.74,134.8773,1477.0,gmrt,1014.7,1019.6,1.54,4.3,0.03,36.2,36.2,0.87,,9999.0,117.7,intraplate,reject,shelf / small gap / low relief
+B+,sm-c24c80d6faef,-6.0582,89.2861,450.0,ncei,343.0,3235.2,1.5,1.5,0.031,54.0,54.0,0.49,,9999.0,316.4,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-d3663cebd7e2,-1.6048,-119.3757,488.0,gmrt,596.3,4178.0,1.22,3.1,0.016,287.1,287.1,0.85,,9999.0,1339.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-cb9d84b7f921,9.4795,-154.0747,492.0,ncei,799.9,5105.3,1.66,2.2,0.016,36.2,36.2,0.66,,9999.0,3413.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-833b07f643f4,24.4682,-96.5733,1032.0,gmrt,604.5,1005.8,1.42,2.6,0.018,301.1,301.1,2.77,,9999.0,968.8,intraplate,reject,shelf / small gap / low relief
+B+,sm-7455f54a7f6e,-15.0243,-93.306,450.0,gmrt,591.9,3948.7,1.57,3.0,0.054,34.2,34.2,0.69,,9999.0,1503.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-c133eaecef1f,18.7136,150.2356,450.0,gmrt,503.9,5443.3,1.51,5.8,0.022,73.7,73.7,0.27,,9999.0,254.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-167127cf2d04,4.7886,-126.3323,450.0,ncei,860.6,4388.2,1.29,3.0,0.004,24.6,24.6,0.84,,9999.0,2387.8,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-792bb8f58b0d,9.9255,-115.6565,450.0,gmrt,545.0,4099.2,1.2,4.1,0.016,41.9,41.9,0.62,,9999.0,1244.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-d285df3358de,-15.5788,-16.9959,513.0,gmrt,576.9,3912.4,1.71,3.8,0.015,36.1,36.1,0.46,,9999.0,303.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-6689a1a2dc86,-20.0961,-164.0986,450.0,gmrt,644.5,5001.5,1.05,4.7,0.015,48.8,48.7,0.42,,9999.0,917.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-e8ca39d7ef26,48.3047,-179.1975,518.0,gmrt,689.9,5487.0,1.03,3.5,0.009,69.2,69.2,0.43,,9999.0,243.7,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-2382b8b5030d,20.0192,-94.2483,793.0,gmrt,805.8,1782.0,1.16,4.9,0.027,27.3,27.3,1.25,,9999.0,552.3,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-cf78268bf308,-55.42,166.0867,874.0,gmrt,401.7,1599.0,1.62,2.1,0.035,24.3,24.3,2.2,,9999.0,476.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-6232bbba5942,24.928,-33.9751,450.0,gmrt,565.6,5558.2,1.76,4.1,0.022,36.2,36.2,0.8,,9999.0,981.0,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-876049728e1a,-16.7459,62.3931,546.0,gmrt,622.0,3422.1,1.44,7.4,0.028,32.1,32.1,0.83,,9999.0,313.4,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-e51cba3c8b72,9.4245,-77.4608,741.0,gmrt,812.1,1526.2,1.44,2.8,0.041,152.2,152.1,2.14,,9999.0,47.4,near_boundary,second_tier,offset/boundary/shape caveat
+B+,sm-44c6aa5a6db1,-20.3868,-82.7557,450.0,gmrt,399.3,4254.1,1.47,4.1,0.027,35.4,35.4,0.6,,9999.0,884.4,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-c3aca9cf5ddd,9.3839,-100.1745,450.0,ncei,480.4,3564.5,1.45,2.7,0.007,55.2,55.2,0.4,,9999.0,325.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-15334cd422ed,-57.6393,-69.8402,543.0,gmrt,326.4,3872.3,1.71,2.1,0.049,34.1,34.1,1.34,,9999.0,94.3,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-030bee78e784,-35.0523,-141.0774,450.0,gmrt,722.2,4830.1,1.35,3.9,0.019,32.4,32.4,0.6,,9999.0,2073.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-66c45d96ee51,-35.8428,-113.7268,555.0,gmrt,684.2,3163.0,1.75,4.0,0.013,27.3,27.3,0.61,,9999.0,186.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-655011d2d18b,9.9046,-176.2552,450.0,gmrt,565.8,5541.1,1.48,5.4,0.007,33.0,33.1,0.26,,9999.0,2670.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-f2f928936ae0,-0.2422,-33.4471,450.0,ncei,461.5,4442.9,1.18,2.1,0.019,64.7,64.7,0.63,,9999.0,367.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-adb521ffb708,-15.2387,-9.8177,450.0,gmrt,823.0,3522.2,1.5,1.6,0.022,30.9,30.9,0.94,,9999.0,368.3,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-8bd444890986,19.3734,-40.8336,450.0,gmrt,696.9,4943.3,1.71,6.2,0.055,21.9,21.9,0.43,,9999.0,511.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-f184e7c9b275,-33.5665,-120.5611,450.0,gmrt,561.1,3558.3,1.29,8.1,0.041,32.5,32.5,0.35,,9999.0,734.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-1d08cd58eaa3,44.0958,-175.9429,450.0,gmrt,363.1,5731.2,1.45,5.7,0.012,78.8,78.8,0.45,,9999.0,716.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-d778d1c6d229,-60.8484,149.9348,645.0,gmrt,402.6,3375.7,1.22,5.0,0.029,22.0,22.0,1.66,,9999.0,88.4,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-956527bd50fc,-52.9269,137.8963,535.0,gmrt,432.5,3345.6,1.37,3.5,0.023,29.9,29.9,0.81,,9999.0,174.5,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-3a0f828355d0,-5.629,120.8354,595.0,gmrt,674.1,1480.1,1.28,5.8,0.028,37.6,37.6,0.33,,9999.0,52.9,transitional,reject,shelf / small gap / low relief
+B+,sm-e419581ac4df,43.45067,139.89535,903.0,gmrt,1095.1,1468.5,1.66,5.1,0.038,32.5,32.5,0.4,,9999.0,93.1,transitional,reject,shelf / small gap / low relief
+B+,sm-74cdcc047fa5,34.27272,16.58092,973.0,gmrt,1266.8,1505.5,1.15,5.0,0.007,39.7,39.7,3.86,,9999.0,339.0,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-4b91cf0ea93d,21.45933,-80.16003,1276.0,gmrt,2317.6,2317.6,1.75,5.5,0.053,75.7,75.7,1.14,,9999.0,249.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-f5695fb7cd27,10.74752,118.09484,499.0,gmrt,1109.3,1454.0,1.31,4.9,0.043,104.9,104.9,2.08,,9999.0,653.6,intraplate,reject,shelf / small gap / low relief
+B+,sm-967c44d6d638,28.54316,128.44227,450.0,gmrt,631.0,1097.1,1.76,3.7,0.016,186.3,186.3,0.4,,9999.0,19.4,near_boundary,reject,shelf / small gap / low relief
+B+,sm-f740df0a304e,4.03056,94.68861,1093.0,gmrt,942.6,1087.0,1.11,5.6,0.005,52.3,52.3,0.99,,9999.0,150.7,intraplate,reject,shelf / small gap / low relief
+B+,sm-92f132f8e28b,-6.05935,124.36055,1191.0,gmrt,1289.3,1289.3,1.16,8.8,0.038,40.4,40.4,2.21,,9999.0,141.3,intraplate,reject,shelf / small gap / low relief
+B+,sm-ed36db48ff57,17.24092,-82.27057,450.0,gmrt,704.8,1567.3,1.64,4.9,0.008,39.8,39.8,0.52,,9999.0,50.1,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-a0fda77bae3c,47.54911,-125.41447,450.0,ncei,593.3,1170.4,1.22,4.1,0.021,52.7,52.7,1.03,,9999.0,55.1,transitional,reject,shelf / small gap / low relief
+B+,sm-af004a680031,-6.81788,120.0372,914.0,gmrt,1431.7,1936.6,1.14,5.1,0.012,34.1,34.1,0.9,,9999.0,58.6,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-7a45d13ebdc2,-6.80094,119.97356,468.0,gmrt,1253.5,1758.4,1.13,4.7,0.057,39.3,39.3,0.46,,9999.0,65.9,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-326f5ff70179,-30.34366,46.16256,450.0,gmrt,339.0,1754.6,1.8,6.7,0.049,23.1,23.1,1.7,,9999.0,864.7,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-318ee25beb95,11.06108,115.0331,994.0,gmrt,2472.5,2472.8,1.71,3.1,0.023,26.4,26.4,0.49,,9999.0,762.2,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-cdac7f209001,41.72734,-26.37814,450.0,gmrt,517.8,2896.3,1.36,2.4,0.02,26.6,26.7,0.44,,9999.0,231.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-c2cc592efa94,2.98139,179.97163,902.0,gmrt,1029.4,5468.7,1.38,4.8,0.034,28.2,28.2,0.75,,9999.0,1874.8,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-9780e113751e,-31.94039,-75.36767,469.0,gmrt,728.1,3981.9,1.34,4.1,0.058,53.4,53.4,0.92,,9999.0,248.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-c4c38f8e9801,17.05719,71.53116,450.0,gmrt,938.1,1517.8,1.74,4.8,0.012,50.0,50.0,3.46,,9999.0,1041.2,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-f30587bfaf42,-54.51739,38.52098,450.0,gmrt,443.0,3514.5,1.27,4.3,0.026,33.8,34.3,0.59,,9999.0,707.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-650feab21b3d,-7.17116,81.73074,603.0,gmrt,989.4,4897.5,1.02,2.2,0.006,52.4,52.4,0.5,,9999.0,336.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-214cb314980f,26.21543,138.28511,493.0,gmrt,707.1,4865.8,1.54,6.4,0.055,51.6,51.6,0.49,,9999.0,483.7,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-649963c8a9bf,-23.77647,-165.19042,933.0,gmrt,1216.0,5504.2,1.59,4.3,0.021,26.3,26.3,0.46,,9999.0,916.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-e0d2dca16c70,13.99274,-80.87589,450.0,gmrt,535.0,1074.8,1.45,3.8,0.035,90.7,90.7,1.15,,9999.0,417.5,intraplate,reject,shelf / small gap / low relief
+B+,sm-2fad89eeddf8,1.11767,129.37192,891.0,gmrt,970.4,1220.5,1.27,7.0,0.012,26.7,26.7,0.87,,9999.0,20.5,near_boundary,reject,shelf / small gap / low relief
+B+,sm-bb3ffb355acb,-14.02409,82.94841,565.0,gmrt,768.1,4504.8,1.09,3.3,0.007,25.1,25.1,0.7,,9999.0,1107.5,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-586f4428431a,45.66846,-167.48636,679.0,gmrt,524.8,5298.8,1.6,3.2,0.017,26.9,26.9,0.72,,9999.0,671.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-ca97cb12e72b,-22.1495,-75.02747,884.0,gmrt,1040.3,4641.1,1.17,3.6,0.014,36.1,36.1,1.15,,9999.0,384.0,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-5e6d781b6dc7,9.67175,-45.57423,496.0,gmrt,741.2,4847.9,1.59,2.0,0.034,38.3,38.3,1.21,,9999.0,228.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-e860f5966372,12.84508,122.63777,450.0,ncei,1404.8,1563.4,1.72,2.8,0.005,239.8,239.8,0.42,,9999.0,275.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-7fc832b113ee,-2.22999,0.70817,450.0,gmrt,633.5,4556.3,1.62,5.1,0.042,37.9,37.9,0.37,,9999.0,1363.0,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-2d178e6b76ed,-62.9243,152.79067,571.0,gmrt,468.3,3474.2,1.4,3.6,0.019,29.5,30.7,2.8,,9999.0,170.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-b12642573372,38.59518,-152.43616,871.0,gmrt,896.4,5294.6,1.24,4.2,0.003,63.2,63.2,0.32,,9999.0,1774.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-4d4f6ce29ec1,-14.38244,-157.86212,579.0,gmrt,474.4,4930.7,1.6,5.3,0.022,62.7,62.7,1.01,,9999.0,1559.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-adc72871a7b1,24.04948,-96.78244,450.0,gmrt,597.1,1184.5,1.13,9.4,0.019,265.8,265.8,0.42,,9999.0,917.8,intraplate,reject,shelf / small gap / low relief
+B+,sm-f3ad40f8949d,-11.49293,171.81025,576.0,gmrt,855.5,2970.2,1.25,8.0,0.06,40.2,40.2,0.62,,9999.0,226.3,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-7ea6fa668a2a,-12.52435,-155.34916,813.0,gmrt,1200.6,5150.9,1.72,4.1,0.03,26.4,26.4,0.58,,9999.0,1864.6,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-734229c1b803,43.07168,-177.90353,752.0,gmrt,550.9,5400.6,1.78,4.9,0.016,21.9,21.9,1.3,,9999.0,824.3,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-ad78bd3c0d5c,-40.63417,138.24256,1021.0,gmrt,786.0,5009.9,1.18,3.9,0.023,37.8,43.9,1.21,,9999.0,1067.2,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-56e31cb9304a,24.10051,-96.37469,450.0,gmrt,616.1,1885.1,1.63,9.1,0.045,266.3,266.3,0.42,,9999.0,938.4,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-966b594a8549,0.91942,-165.05062,645.0,gmrt,550.5,5228.4,1.11,4.2,0.006,21.9,22.8,1.94,,9999.0,1953.9,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-3bea85a76173,27.79035,-56.44353,871.0,gmrt,983.5,6087.6,1.42,3.7,0.031,24.9,24.9,1.26,,9999.0,974.8,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-12614e857878,9.02414,-115.991,579.0,gmrt,639.3,4052.3,1.38,3.7,0.003,20.4,20.4,0.68,,9999.0,1284.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-ab5c7332e845,-49.97592,-162.29195,859.0,gmrt,629.9,5007.6,1.13,4.0,0.011,35.3,35.3,1.93,,9999.0,1265.3,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-e6d505312e5c,-39.97286,122.52437,1111.0,gmrt,690.6,4962.6,1.19,4.0,0.023,30.0,30.0,0.69,,9999.0,995.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-025682c19dda,3.16995,-171.71378,778.0,gmrt,640.5,5311.2,1.46,4.3,0.039,102.6,102.6,1.45,,9999.0,1968.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-b01d2862a1ae,-4.45029,82.11133,533.0,gmrt,334.6,4836.4,1.43,3.5,0.014,34.8,34.8,0.87,,9999.0,65.2,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-a0fd73872961,25.96691,-60.04975,952.0,gmrt,989.4,5996.2,1.33,5.2,0.021,21.7,21.7,1.02,,9999.0,724.2,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-204d91f48d23,32.02348,-142.85687,812.0,ncei,862.7,5294.4,1.43,2.6,0.006,48.3,48.3,0.81,,9999.0,1652.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-0009a2aecd3c,-8.77288,-24.07616,586.0,gmrt,892.5,5614.3,1.6,4.6,0.017,39.5,39.5,0.57,,9999.0,854.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-fd2fee11eff8,-13.6155,101.83351,450.0,gmrt,362.7,4612.8,1.37,4.3,0.058,58.2,58.2,0.41,,9999.0,657.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-f1324832a48a,12.51023,-50.17669,452.0,ncei,588.9,5018.4,1.42,3.9,0.018,68.3,68.3,0.24,,9999.0,374.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-e8c0c69245c8,30.04649,-44.64665,502.0,ncei,699.9,3558.5,1.19,4.3,0.02,25.0,25.0,0.74,,9999.0,163.6,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-005de26ca577,23.85966,-55.447,759.0,ncei,695.3,5877.9,1.42,1.5,0.056,27.4,27.4,0.93,,9999.0,575.0,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-bf7442f10e1e,6.26173,111.87617,450.0,gmrt,635.1,1773.2,1.36,4.3,0.033,43.8,43.8,0.41,,9999.0,974.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-1fe1f7e02dff,-23.50817,-116.3152,450.0,gmrt,795.6,3020.2,1.61,2.8,0.037,59.6,59.6,1.05,,9999.0,73.2,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-f6ef286fed7a,7.11933,65.49195,506.0,gmrt,762.8,4615.4,1.67,4.2,0.057,26.9,26.9,0.67,,9999.0,424.8,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-edad11a0059e,43.62897,137.90784,458.0,gmrt,491.6,3499.1,1.75,3.1,0.006,39.0,39.0,0.64,,9999.0,62.9,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-f49c5dc48d6e,-14.56659,53.67527,450.0,gmrt,574.0,4400.5,1.63,5.6,0.016,45.2,45.8,0.56,,9999.0,1269.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-8a705a9fb74b,26.4278,-52.9355,876.0,gmrt,948.0,5511.9,1.78,7.6,0.03,22.7,22.7,0.5,,9999.0,706.2,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-488a1d06ed74,55.35572,168.89435,502.0,gmrt,457.9,3893.6,1.28,2.8,0.031,41.0,41.0,1.18,,9999.0,187.3,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-20ebc95d0217,2.87067,150.57648,545.0,gmrt,603.5,5083.5,1.45,4.0,0.025,41.3,41.3,0.24,,9999.0,211.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-b0704adb6f8e,-9.02059,158.74731,450.0,gmrt,1339.6,1339.6,1.12,2.5,0.012,42.9,42.9,1.22,,9999.0,57.1,transitional,reject,shelf / small gap / low relief
+B+,sm-8f10b2a51fba,-24.26258,-99.33797,450.0,gmrt,898.3,3522.6,1.38,1.9,0.02,26.7,26.7,0.61,,9999.0,1255.5,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-0fe54b1f40e1,37.30714,142.48282,497.0,gmrt,427.3,1278.7,1.55,9.3,0.055,57.3,57.3,0.74,,9999.0,95.8,transitional,reject,shelf / small gap / low relief
+B+,sm-16606844eedf,5.8301,-175.80124,489.0,gmrt,733.8,5378.1,1.45,4.9,0.021,39.6,40.8,0.88,,9999.0,2227.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-ff9108ddb39e,-5.70528,124.50206,450.0,gmrt,1068.7,1068.7,1.62,5.1,0.051,59.8,59.8,0.51,,9999.0,99.5,transitional,reject,shelf / small gap / low relief
+B+,sm-0def3b201139,-18.33265,111.75705,541.0,gmrt,597.0,4749.9,1.62,3.9,0.037,22.5,22.5,1.17,,9999.0,844.2,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-1838f395fdd6,-0.67722,-9.88202,450.0,ncei,804.1,4092.0,1.15,1.6,0.034,48.4,48.5,0.49,,9999.0,290.2,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-3d61db2d112d,-27.53192,-103.12459,450.0,gmrt,756.6,3172.1,1.07,3.6,0.019,24.2,24.6,0.86,,9999.0,813.6,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-be988dee58ed,-33.57611,81.73624,450.0,gmrt,945.4,3362.2,1.17,2.6,0.051,50.5,50.5,1.23,,9999.0,321.7,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-2ef9ee9a9f3d,15.23162,135.03956,478.0,gmrt,668.3,4690.5,1.33,7.3,0.024,46.0,46.0,0.51,,9999.0,612.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-273c47364083,3.92012,-175.64911,782.0,gmrt,444.3,4821.3,1.33,4.9,0.009,29.0,29.0,0.39,,9999.0,2019.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-260815a7c2fa,-15.07298,-107.04888,450.0,gmrt,788.2,3694.5,1.56,2.8,0.025,57.9,57.9,0.73,,9999.0,464.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-1ab086dc9af8,18.40754,-111.27895,450.0,ncei,634.8,3110.8,1.4,4.1,0.026,30.9,30.9,0.45,,9999.0,263.3,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-c866eb0231dd,20.33085,124.47335,821.0,ncei,858.5,5720.1,1.75,4.7,0.045,25.7,25.7,1.06,,9999.0,343.6,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-e9fe3a3a7898,-28.84817,70.03764,614.0,gmrt,697.9,4263.3,1.46,6.6,0.036,29.3,29.3,0.51,,9999.0,304.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-42a611981e71,-43.77088,22.30522,834.0,gmrt,424.2,4859.7,1.19,4.2,0.019,36.6,36.6,1.07,,9999.0,836.4,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-4f9f578fbd86,-31.06827,68.69358,664.0,gmrt,1032.3,4613.4,1.57,2.3,0.026,23.9,23.9,0.79,,9999.0,448.9,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-523c7a68068c,-20.42007,-7.52892,450.0,ncei,670.4,4294.9,1.71,2.4,0.051,21.5,21.5,1.08,,9999.0,448.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-bf74e01f72b9,-47.10125,12.92139,568.0,gmrt,719.5,4725.8,1.8,3.3,0.01,28.4,28.4,0.64,,9999.0,540.6,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-f072fe46a75f,-26.52366,-154.04212,715.0,gmrt,708.8,5093.2,1.42,5.3,0.027,37.0,38.8,0.58,,9999.0,2076.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-ffce3073ee4b,30.05162,-49.45006,643.0,ncei,781.0,5094.7,1.46,2.8,0.045,23.3,23.3,0.69,,9999.0,570.0,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-6b38421d0472,4.06688,-97.95618,450.0,gmrt,664.3,3479.5,1.68,4.0,0.058,25.8,25.8,0.48,,9999.0,218.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-eaa5a7f88632,2.24068,-91.13485,450.0,ncei,714.7,2290.5,1.68,2.7,0.017,55.0,55.0,0.43,,9999.0,51.5,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-3c835a6b08c9,-24.89624,-75.80644,564.0,gmrt,1021.0,4282.1,1.25,2.6,0.017,54.2,54.2,0.81,,9999.0,432.1,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-8a188fb6888d,8.15338,-158.45365,467.0,gmrt,417.3,4537.9,1.52,4.6,0.004,26.2,26.2,0.32,,9999.0,3017.0,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-ef4cf8961d86,12.446,-39.96487,450.0,ncei,529.8,4936.7,1.23,6.7,0.021,24.0,24.0,0.92,,9999.0,221.3,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-b44f5b189eee,-30.48643,-95.24578,450.0,gmrt,751.9,3678.3,1.63,4.1,0.015,26.0,26.0,0.65,,9999.0,676.0,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-5937fc2962d4,6.37156,-29.96038,492.0,gmrt,981.3,3988.1,1.56,5.5,0.038,26.4,26.4,1.22,,9999.0,279.9,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-a6cfcaaddecb,27.94188,-33.83268,669.0,gmrt,775.7,5019.7,1.56,5.3,0.018,30.5,30.5,0.59,,9999.0,724.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-d7ed30d43f9a,-12.65433,103.45629,515.0,gmrt,575.0,4219.0,1.4,4.3,0.028,38.6,38.6,0.45,,9999.0,475.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-ec8f1a5a4b42,-21.54996,-148.1874,723.0,gmrt,718.7,4858.0,1.15,3.7,0.012,21.2,21.2,1.26,,9999.0,2574.3,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-be6866563f2d,-15.08457,-175.02259,450.0,ncei,729.4,2099.7,1.31,1.8,0.014,39.4,39.4,0.6,,9999.0,49.7,near_boundary,second_tier,offset/boundary/shape caveat
+B+,sm-d78c706774c1,-22.85774,57.51226,450.0,gmrt,1144.1,4668.5,1.34,4.7,0.052,23.9,23.9,0.5,,9999.0,751.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-88a29cc448ae,-34.60242,108.3793,460.0,gmrt,456.1,5027.8,1.39,5.6,0.029,71.5,71.5,1.33,,9999.0,1561.7,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-73315b834683,-36.01173,-142.80201,813.0,gmrt,676.5,5272.0,1.66,5.3,0.027,24.5,24.5,0.91,,9999.0,1989.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-31d63048c304,12.86416,165.64646,476.0,gmrt,941.1,4991.9,1.65,3.4,0.014,28.0,28.0,0.91,,9999.0,1959.8,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-ddba4a9fa525,-7.73636,129.97201,781.0,gmrt,1207.1,1207.1,1.41,11.1,0.049,46.3,46.3,0.23,,9999.0,124.7,intraplate,reject,shelf / small gap / low relief
+B+,sm-92827e69dc9d,15.06061,135.46058,458.0,gmrt,779.7,5003.4,1.2,2.8,0.026,83.2,83.2,0.41,,9999.0,568.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-424951bc5fe3,-9.88993,99.94681,807.0,gmrt,692.7,5327.2,1.63,2.9,0.018,31.7,32.2,0.54,,9999.0,406.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-fc0ab636bf53,-21.32016,-74.39252,596.0,gmrt,910.5,4794.4,1.22,2.9,0.02,80.7,80.7,0.89,,9999.0,324.7,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-788a49f39109,-14.27954,175.8519,450.0,gmrt,545.1,2985.4,1.1,3.4,0.008,33.7,33.7,1.12,,9999.0,73.1,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-5b36d7f306d2,19.37945,178.24207,625.0,gmrt,336.8,4791.9,1.41,3.8,0.015,26.5,26.5,1.07,,9999.0,3195.2,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-86bf94bcf6de,-6.75937,100.59577,575.0,gmrt,599.4,5250.1,1.58,4.7,0.043,47.8,47.8,0.54,,9999.0,119.7,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-57c991214a3e,-18.72615,-154.95222,504.0,gmrt,680.4,4704.6,1.66,5.6,0.017,30.6,30.6,0.73,,9999.0,1848.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-880979262d85,-22.26982,-0.04486,630.0,gmrt,696.5,5250.3,1.39,3.8,0.019,44.5,44.5,0.9,,9999.0,1211.9,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-97664b897721,-31.95893,-74.22656,506.0,gmrt,925.1,4077.1,1.37,2.4,0.039,32.4,32.4,0.91,,9999.0,143.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-1953dd497bf1,16.45993,-84.96685,450.0,gmrt,794.5,1464.4,1.53,5.8,0.059,74.5,74.5,0.6,,9999.0,72.2,transitional,reject,shelf / small gap / low relief
+B+,sm-624c3b6bf56b,3.14888,-25.1983,450.0,gmrt,597.2,4189.7,1.32,7.5,0.05,26.8,26.8,0.43,,9999.0,262.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-dba34a8a2231,-11.29146,80.67087,775.0,gmrt,1026.3,5007.4,1.04,2.5,0.012,76.4,76.5,1.44,,9999.0,742.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-a6f5aebeb097,-29.46785,-100.54589,450.0,gmrt,723.6,3522.7,1.13,3.6,0.019,23.1,23.1,0.56,,9999.0,729.3,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-c0fd6923f850,11.408,-36.31105,705.0,ncei,917.9,5288.5,1.6,4.5,0.011,45.0,45.0,0.92,,9999.0,419.4,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-d5583d2b203c,0.9118,135.8428,516.0,gmrt,709.4,4308.0,1.17,1.8,0.004,46.1,46.1,0.58,,9999.0,106.0,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-8d0f89e059e7,26.75957,-56.63906,1272.0,gmrt,812.6,6220.5,1.1,5.6,0.009,30.3,30.3,1.43,,9999.0,858.6,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-672e6f6de179,15.38909,-100.57341,450.0,ncei,818.4,3515.6,1.16,2.4,0.012,42.5,43.5,0.56,,9999.0,119.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-a0302fb3e1a3,5.38699,145.02,485.0,gmrt,386.2,4193.1,1.32,4.7,0.033,30.2,32.8,0.55,,9999.0,118.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-a1c568c38e34,-4.47227,60.35858,505.0,gmrt,372.1,3608.1,1.58,4.9,0.02,31.4,31.4,0.95,,9999.0,845.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-af7294cd1f3e,42.74566,173.85056,941.0,gmrt,537.8,5461.5,1.47,4.9,0.01,35.6,36.2,0.81,,9999.0,930.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-3a7b2a25e6e2,-11.18146,94.98354,879.0,ncei,1035.5,5223.0,1.11,2.5,0.026,40.0,41.3,0.6,,9999.0,907.3,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-ec85b8eaf897,15.74507,-100.07229,450.0,ncei,477.4,3617.9,1.18,2.6,0.014,65.9,65.9,0.37,,9999.0,67.8,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-f208a89f4ef2,43.05784,-26.34572,450.0,gmrt,641.3,3160.9,1.22,3.2,0.02,27.3,27.4,0.74,,9999.0,192.8,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-dce1ddd215b3,28.91264,-58.40301,1259.0,gmrt,1106.8,5948.5,1.23,4.3,0.02,22.3,22.3,0.95,,9999.0,1063.3,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-bd1f0c41fb7c,-29.47573,-74.50958,478.0,gmrt,437.8,4236.3,1.74,5.4,0.059,46.6,46.6,0.68,,9999.0,189.3,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-ebd1980954ed,-28.58217,-175.15403,809.0,gmrt,761.4,5907.6,1.51,3.6,0.01,27.4,27.4,1.11,,9999.0,79.8,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-04f8763e3bb4,10.50496,-88.18262,450.0,ncei,900.1,3219.1,1.41,1.9,0.02,35.6,35.6,0.82,,9999.0,102.5,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-3239ea3c8a14,-17.89316,60.8211,497.0,gmrt,386.9,3943.6,1.38,3.5,0.03,25.3,25.3,1.28,,9999.0,443.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-f2701dd4fb83,15.45712,-99.90705,450.0,ncei,650.0,3509.9,1.44,2.0,0.025,34.6,35.9,0.43,,9999.0,90.7,transitional,second_tier,offset/boundary/shape caveat
+B+,sm-1e8b5184b472,36.80151,135.46671,450.0,gmrt,538.8,1126.9,1.41,3.2,0.009,49.4,49.4,0.38,,9999.0,214.0,intraplate,reject,shelf / small gap / low relief
+B+,sm-450de23a78f8,16.17612,-42.41465,611.0,ncei,896.2,4533.8,1.41,1.8,0.023,29.0,29.0,0.69,,9999.0,307.7,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-b4b34dd9bf82,22.65562,-38.37903,768.0,gmrt,899.2,5612.8,1.33,5.7,0.015,21.0,21.0,0.75,,9999.0,678.1,intraplate,second_tier,offset/boundary/shape caveat
+B+,sm-94fadb32f231,-6.92766,55.25862,450.0,gmrt,561.1,3565.6,1.06,5.0,0.057,53.0,53.0,0.4,,9999.0,1276.8,intraplate,credible,clean shape + intraplate + catalog/GEBCO clear
+B+,sm-100397592e01,0.47289,133.32835,450.0,gmrt,816.0,3827.4,1.31,2.5,0.029,26.5,26.5,0.85,,9999.0,68.8,transitional,second_tier,offset/boundary/shape caveat
+A-second,sm-69823476ba90,-7.33166,-108.09314,450.0,ncei,,,,,,39.9,39.9,0.43,,,31.0,near_boundary,second_tier,clear
+A-second,sm-098c0691389d,-34.75162,32.25448,450.0,ncei,,,,,,21.9,21.9,0.56,,,129.0,intraplate,second_tier,possible_offset
+A-second,sm-d746467024b2,11.38602,-98.5093,450.0,ncei,,,,,,26.3,26.3,0.76,,,463.3,intraplate,second_tier,possible_offset
+A-second,sm-37ed2ca00450,-27.90543,-123.98216,450.0,ncei,,,,,,21.3,21.3,0.69,,,804.7,intraplate,second_tier,possible_offset
+A-second,sm-20e01bad35cf,-28.30032,-73.40003,450.0,ncei,,,,,,29.0,29.0,0.63,,,115.7,intraplate,second_tier,possible_offset
+A-second,sm-167127cf2d04,4.7886,-126.3323,450.0,ncei,,,,,,24.6,24.6,0.84,,,2387.8,intraplate,second_tier,possible_offset
+A-second,sm-c866eb0231dd,20.33085,124.47335,821.0,ncei,,,,,,25.7,25.7,1.06,,,343.6,intraplate,second_tier,possible_offset
+A-second,sm-eaa5a7f88632,2.24068,-91.13485,450.0,ncei,,,,,,55.0,55.0,0.43,,,51.5,transitional,second_tier,clear

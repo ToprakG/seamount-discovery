@@ -1,0 +1,61 @@
+{
+  "positives": 75,
+  "negatives_visual": 40,
+  "catalog_known_excluded": 65,
+  "auc": 0.8003,
+  "brier": 0.2268,
+  "ece": 0.2215,
+  "positive_score_median": 0.496,
+  "negative_score_median": 0.179,
+  "speed_curve": [
+    {
+      "threshold": 0.2,
+      "recall": 0.853,
+      "fp_rate": 0.45,
+      "precision": 0.78
+    },
+    {
+      "threshold": 0.25,
+      "recall": 0.733,
+      "fp_rate": 0.325,
+      "precision": 0.809
+    },
+    {
+      "threshold": 0.3,
+      "recall": 0.693,
+      "fp_rate": 0.25,
+      "precision": 0.839
+    },
+    {
+      "threshold": 0.35,
+      "recall": 0.653,
+      "fp_rate": 0.225,
+      "precision": 0.845
+    },
+    {
+      "threshold": 0.4,
+      "recall": 0.573,
+      "fp_rate": 0.125,
+      "precision": 0.896
+    },
+    {
+      "threshold": 0.45,
+      "recall": 0.533,
+      "fp_rate": 0.125,
+      "precision": 0.889
+    },
+    {
+      "threshold": 0.5,
+      "recall": 0.48,
+      "fp_rate": 0.05,
+      "precision": 0.947
+    },
+    {
+      "threshold": 0.6,
+      "recall": 0.44,
+      "fp_rate": 0.025,
+      "precision": 0.971
+    }
+  ],
+  "note": "Negatives are visual labels from 40 non-catalog province candidates; 65 catalog-known rows were excluded. This is a weak-label benchmark, not independent ground truth."
+}

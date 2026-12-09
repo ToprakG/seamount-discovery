@@ -1,0 +1,49 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Private research papers
+.research/
+
+# Run state and logs
+*.log
+data/*.pid
+data/server.pid
+data/seen_cells.json
+data/scan_history.jsonl
+data/live.json
+data/verification_cache.jsonl
+
+# Large inputs and grids
+data/*.nc
+data/*.tif
+data/*.sqlite3
+data/*.wav
+data/*.mp4
+data/sio/
+data/gebco/
+data/gmrt/
+data/globsed/
+data/catalogs/
+data/ncei/
+data/raw_mbes/
+data/raw_sonar/
+data/regional/
+
+# Derived renders
+data/video_frames/
+data/blender_frames/
+data/blender_frames_15s/
+data/blender_overlay/
+data/blender_probe/
+
+# Bulk scans and image sheets (summaries and CSVs stay)
+data/candidates/*.jsonl
+data/labels/sheets/
+data/labels/sonar_sheets/
+data/review/

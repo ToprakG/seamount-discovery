@@ -1,0 +1,16 @@
+{
+  "history_records": 40252,
+  "unique_candidates": 5785,
+  "radius_km": 5.0,
+  "resumed": 0,
+  "known_catalog": 51,
+  "verified": 5734,
+  "status_counts": {
+    "direct_tid": 1536,
+    "novel_candidate": 3903,
+    "sonar_covered": 295,
+    "known_catalog": 51
+  },
+  "output": "/Users/toprakgundogdu/Desktop/seamount-discovery/data/candidates/reconciled.jsonl",
+  "seen_cells": 5794
+}

@@ -1,0 +1,57 @@
+{
+  "id": "SMT-2026-000123",
+  "discovered_at": "2026-12-05T12:34:56Z",
+  "status": "novel_candidate",
+  "location": {
+    "lon": -110.93,
+    "lat": -18.24,
+    "h3_r6": "86b1c3d2fffffff",
+    "s2_l13": "3e0f1a2c"
+  },
+  "morphology": {
+    "height_m": 820,
+    "height_sigma_m": 190,
+    "sigma_km": 1.97,
+    "base_radius_km": 5.9,
+    "base_depth_m": -3480,
+    "summit_depth_m": -2660,
+    "volume_km3": 19.7,
+    "cone_volume_km3": 29.6,
+    "aspect_ratio": 1.2,
+    "azimuth_deg": 37,
+    "sediment_thickness_m": 120
+  },
+  "gravity": {
+    "vgg_peak_E": 28.4,
+    "vgg_background_E": 4.1,
+    "snr": 7.7,
+    "fit_r2": 0.91,
+    "model": "gaussian_3d_fft"
+  },
+  "confidence": 0.87,
+  "novelty": {
+    "nearest_catalog": "SIO-2023",
+    "catalog_distance_km": 18.4,
+    "tid_class": "indirect",
+    "direct_fraction": 0.0,
+    "sonar_coverage_fraction": 0.0,
+    "gazetteer_distance_km": 42.0
+  },
+  "context": {
+    "mpa_name": null,
+    "cable_distance_km": 310,
+    "shipping_density": "low"
+  },
+  "evidence": {
+    "vgg_thumbnail_url": "https://cdn.example.org/tiles/x.png",
+    "bathymetry_profile_url": "https://cdn.example.org/profiles/x.json",
+    "review_url": "https://review.example.org/SMT-2026-000123"
+  },
+  "provenance": {
+    "pipeline_version": "0.1.0",
+    "swot_version": "SWOT_06",
+    "gebco_version": "GEBCO_2026",
+    "run_id": "2026-12-05T02:00Z",
+    "manifest_hash": "sha256:abc"
+  }
+}

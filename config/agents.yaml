@@ -1,0 +1,78 @@
+# Agent roster. Each agent is a narrow, retryable unit of work.
+agents:
+  - id: source-watcher
+    description: Detect new releases, fetch readmes, checksum, write manifest.
+    inputs: [SIO, GEBCO, Zenodo, GMRT, catalogs]
+    outputs: [manifest.json]
+    retry: exponential
+    critical: true
+
+  - id: ingest
+    description: Download, validate, convert to Zarr/COG, quarantine bad files.
+    inputs: [manifest.json]
+    outputs: [zarr_store, cog_store]
+    retry: idempotent
+    critical: true
+
+  - id: tiler
+    description: Build 10-degree tiles with a 1-degree halo and queue tasks.
+    inputs: [zarr_store]
+    outputs: [tile_tasks]
+    retry: idempotent
+    critical: true
+
+  - id: detector
+    description: Smooth VGG, find peaks, contour, watershed, fit ellipses.
+    inputs: [tile vgg]
+    outputs: [candidates.parquet]
+    retry: per-tile
+    critical: true
+
+  - id: inverter
+    description: Forward-model fit for H, sigma, base depth, volume, uncertainty.
+    inputs: [candidates, gebco]
+    outputs: [inversions.parquet]
+    retry: per-candidate
+    critical: true
+
+  - id: deduper
+    description: Match SIO, SDUST, BathyCat, Gazetteer, and future Yu catalog.
+    inputs: [inversions, spatial_indexes]
+    outputs: [match_labels]
+    retry: cached index
+    critical: true
+
+  - id: sonar-verifier
+    description: Query GMRT, NCEI, IHO DCDB, and GEBCO TID; compute coverage.
+    inputs: [inversions, coverage_indexes]
+    outputs: [coverage_labels]
+    retry: conservative unknown on failure
+    critical: true
+
+  - id: scorer
+    description: Logistic confidence, calibration, evidence breakdown.
+    inputs: [inversions, match_labels, coverage_labels]
+    outputs: [scored.parquet]
+    retry: prior weights
+    critical: true
+
+  - id: curator
+    description: Human review UI, labels, active-learning queue.
+    inputs: [scored candidates]
+    outputs: [labels]
+    retry: manual
+    critical: false
+
+  - id: publisher
+    description: JSON schema validation, SSE/WebSocket, public API.
+    inputs: [scored candidates]
+    outputs: [public_feed, api]
+    retry: serve last good
+    critical: true
+
+  - id: auditor
+    description: Reproducibility, drift, lineage, release gate.
+    inputs: [manifests, outputs]
+    outputs: [audit_report]
+    retry: manual
+    critical: true
