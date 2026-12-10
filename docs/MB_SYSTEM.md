@@ -142,6 +142,24 @@ A broader pass over 122 candidates in 96 surveys is running with a 60-file and
 700 MB cap per survey. Large surveys above that cap still need a targeted
 per-file pull.
 
+### Queue dedup and the mosaic shortcut
+
+The raw queue is not deduplicated against sonar-confirmed candidates. Of the
+398 unprocessed rows:
+
+| Group | Count |
+|---|---:|
+| Already sonar-confirmed elsewhere | 29 |
+| Inside the NCEI mosaic (coverage ≥5%) | 61 |
+| Truly new, no mosaic coverage | 337 |
+
+A patch-only pass measured the 61 mosaic-covered rows in minutes: 16 confirmed,
+44 rejected, 1 no data. All 16 were already in `sonar_confirmed.jsonl`, so the
+pass added no new discovery but removed 44 dead leads without a download.
+
+The queue builder should exclude sonar-confirmed candidates and measure mosaic
+coverage before it schedules a raw download.
+
 ## JAMSTEC raw MBES — blocked
 
 The JAMSTEC DARWIN host is **network-unreachable from this machine**:

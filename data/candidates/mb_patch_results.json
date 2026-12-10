@@ -1,0 +1,26 @@
+{
+  "candidates": 61,
+  "status": {
+    "rejected_shape": 44,
+    "sonar_confirmed": 16,
+    "no_data": 1
+  },
+  "confirmed": [
+    "sm-187a430cdd9b",
+    "sm-a9e5389f3a0e",
+    "sm-d3671408ecdb",
+    "sm-1829244b72fc",
+    "sm-9cf8d60d4c3b",
+    "sm-3e29786feaf4",
+    "sm-3f3f30b57f03",
+    "sm-1b773071c292",
+    "sm-4150523eb2de",
+    "sm-de63a531ff11",
+    "sm-2bde33b8442f",
+    "sm-a230cc04f7ba",
+    "sm-aa2e501f3a81",
+    "sm-167127cf2d04",
+    "sm-fef953afe85a",
+    "sm-d540e34fe540"
+  ]
+}
