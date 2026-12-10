@@ -1,2 +1,0 @@
-source,feature_id,lat,lng,relief_m,offset_km,catalog_gap_km,sediment_m,plate_km,tier,evidence,note
-MB-System,sm-c18c442f7ce0,28.79855,-53.75562,867.0,6.3,39.6,166.0,881.5,B,MB-System raw multibeam,new 2026-12-10; nearest GEBCO name 442 km; offset 6.3 km passes kernel rule
