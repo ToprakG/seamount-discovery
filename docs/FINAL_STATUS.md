@@ -22,27 +22,29 @@
 
 ## Random audit — the defensible precision
 
-The 30.0% rate from the sonar subset is **not a global rate**.
+The 30.0% rate from the sonar subset is **not a global rate**. The audit was
+re-run on the ocean pool, because 83% of the original 9,442-row pool is land.
 
 | Metric | Result |
 |---|---:|
-| Random Tier-C sample | **1,500** |
-| Tier-B census | 15 |
-| Direct NCEI measurements | **56** |
-| Confirmed sonar edifices | **15** |
-| True-positive rate | **26.8%** (Wilson 95% CI 17.0–39.6%) |
-| Design-weighted direct coverage | **3.62%** |
-| Expected covered candidates | **~342** |
-| Expected confirmed, coverage-conditioned | **~89** (range 58–135) |
+| Ocean population | 1,701 |
+| Ocean sample | 1,500 |
+| Direct NCEI measurements | **264 (17.6%)** |
+| Legacy rule, confirmed | **54** |
+| Legacy precision | **20.5%** (95% CI 16.0–25.7) |
+| Radius-aware rule, confirmed | **42** |
+| Radius-aware precision | **15.9%** (95% CI 12.0–20.8) |
+| Expected directly verifiable | **~48** (range 36–62) |
+
+The radius-aware rule is `max(2 km, 3.6·H) + 2.6 km`. The 2.6 km term is one
+detection kernel. The literal geometric rule alone gives 8.0% and rejects real
+edifices.
 
 The non-sonar pool is 99.8% Tier C; the sonar subset is mostly Tier B. The
 2,828 projection assumes sonar coverage where none exists and should not be
-used. See [`RANDOM_AUDIT.md`](RANDOM_AUDIT.md).
-
-**Correction, 2026-12-10.** The 3.62% coverage is a whole-pool rate; 1,242 of
-the 1,500 samples are land. On the ocean domain, coverage is 22.5% and the
-expected confirmed count is 99 (weighted 120; range 63–147). The ~89 figure is
-conservative. See [`NEXT_STEPS.md`](NEXT_STEPS.md).
+used. The earlier ~89 estimate used a land-diluted denominator and a permissive
+8.9 km offset rule. Both are superseded. See
+[`RANDOM_AUDIT.md`](RANDOM_AUDIT.md) and [`NEXT_STEPS.md`](NEXT_STEPS.md).
 
 ## New audit survivors
 
@@ -167,8 +169,9 @@ confirmed discoveries**. See `docs/MB_SYSTEM.md`.
 - **JAMSTEC raw MBES is not pulled.** The DARWIN host `192.244.228.101` is
   unreachable on ports 21/22/80/443; NCEI has no 2013 YOKOSUKA survey. The
   Pacific transit cruise ID is not exposed.
-- **The random audit now has 56 direct measurements**, giving a usable
-  17–40% interval. A larger sample would tighten it further.
+- **The ocean audit now has 264 direct measurements**, giving a 12.0–20.8%
+  interval under the radius-aware rule. A larger sample is no longer the
+  bottleneck; coverage is.
 - **No true SWOT ascending/descending split.** VGG_34 is the independent
   altimetry cross-check.
 
@@ -176,13 +179,13 @@ confirmed discoveries**. See `docs/MB_SYSTEM.md`.
 
 Use:
 
-> The pipeline narrows 37,450 gravity candidates to 15 context-clean
-> multibeam finalists and a 222-candidate credible pool. A random audit of
-> 1,500 non-sonar candidates found 15/56 direct-sonar confirmations (26.8%;
-> 95% CI 17.0–39.6%) and ~3.62% direct coverage, implying ~89 directly
-> verifiable confirmed candidates, not 2,828. A targeted MB-System batch then
-> processed 102 high-value track leads and found 20 sonar-confirmed shapes, of
-> which 10 are catalog-clean and low-sediment review candidates.
+> The pipeline narrows 37,450 gravity candidates to a 222-candidate credible
+> pool. A random audit of the 1,701-candidate ocean pool (1,500 samples, 264
+> with direct NCEI data) gives 15.9% precision under a radius-aware offset rule
+> (95% CI 12.0–20.8%), implying ~48 directly verifiable confirmed candidates,
+> not 2,828. A targeted MB-System batch then processed 102 high-value track
+> leads and found 20 sonar-confirmed shapes, of which 10 are catalog-clean and
+> low-sediment review candidates.
 
 Do not use:
 

@@ -1,0 +1,6 @@
+feature_id,lat,lng,height_m,relief_m,peak_offset_deg,valid_fraction,status,reason
+sm-cb9d84b7f921,9.4795,-154.0747,492.0,799.9,0.016,0.513,sonar_confirmed,
+sm-204d91f48d23,32.02348,-142.85687,812.0,862.7,0.006,0.54,sonar_confirmed,
+sm-1838f395fdd6,-0.67722,-9.88202,450.0,804.1,0.034,0.412,sonar_confirmed,
+sm-672e6f6de179,15.38909,-100.57341,450.0,818.4,0.012,0.899,sonar_confirmed,
+sm-3a7b2a25e6e2,-11.18146,94.98354,879.0,1035.5,0.026,0.441,sonar_confirmed,

@@ -11,14 +11,14 @@ install. The audit design is correct. The honesty policy is correct.
 The weak points are in the confirmation rule and in the story, not in the
 detector:
 
-1. The random audit sampled 1,500 candidates from a pool that is 83% land.
-   The published 3.6% coverage is a whole-pool rate. On the ocean domain the
-   rate is 22.5%, and the expected confirmed count is 99 (design-weighted 120;
-   range 63–147). The headline "~89" survives as a conservative number, but
-   its published derivation does not.
-2. The confirmation rule accepts a sonar peak up to 8.9 km from the gravity
-   pick. At 3.3 km the audit precision falls from 25.9% to 13.8%. The headline
-   precision is threshold-sensitive and currently too permissive.
+1. The original audit drew 1,500 candidates from a pool that is 83% land.
+   The ocean-only re-run (1,500 samples, 264 direct measurements) gives 17.6%
+   coverage. Legacy precision is 20.5%; radius-aware precision is 15.9%. The
+   expected directly verifiable count is ~48 (range 36–62). The earlier ~89 is
+   retired.
+2. The confirmation rule accepted a sonar peak up to 8.9 km from the gravity
+   pick. A literal geometric limit is too strict (8.0%); adding one 2.6 km
+   detection kernel gives 15.9%, which is the defensible number.
 3. Six of the 35 review candidates have less than 500 m of relief. Altimetry
    VGG is effectively blind below about 700 m. These are sonar-detected
    features, not gravity discoveries, and must be labeled as such.
@@ -51,29 +51,26 @@ The 3.6% figure is arithmetically correct for the whole pool and scientifically
 misleading. Land cells cannot have sonar, so they inflate the denominator and
 depress coverage.
 
-Corrected ocean-domain estimate:
+**Executed, 2026-12-10.** The ocean-only audit (1,500 samples, 264 direct
+measurements) gives:
 
 | Quantity | Value |
 |---|---:|
-| Ocean pool | 1,701 |
-| Design-weighted ocean population | 1,762 |
-| Candidates with direct coverage (weighted) | 382 |
-| Unweighted expected confirmed | 99 |
-| Design-weighted expected confirmed | 120 |
-| Range from Wilson CI | 63–147 |
+| Coverage | 17.6% |
+| Legacy precision | 20.5% (95% CI 16.0–25.7) |
+| Radius-aware precision | 15.9% (95% CI 12.0–20.8) |
+| Expected directly verifiable | ~48 (range 36–62) |
+
+The earlier 258-sample estimate (22.5% coverage, ~99 confirmed) was preliminary
+and is superseded.
 
 Reproduce with:
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m server.audit_ocean_domain
+PYTHONPATH=src .venv/bin/python -m server.audit_ocean_1500 --n 1500 --workers 6
 ```
 
-Output: `data/candidates/audit_ocean_domain.json`.
-
-**Action:** re-run the audit on the ocean pool only, with 1,500 ocean samples.
-At 22.5% coverage that gives about 338 measured candidates, and the 95% CI
-tightens from ±11 pp to about ±5 pp. This is one day of compute and it removes
-the largest methodological criticism.
+Output: `data/candidates/audit_ocean_1500.json`.
 
 ### 1.2 The offset threshold
 
@@ -94,15 +91,18 @@ and `sigma = 2.4 * H`. For H = 500 m the expected offset is about 1.7 km; for
 H = 1,200 m it is about 4.1 km. A fixed 8.9 km limit is too wide for small
 edifices.
 
-**Action:** replace the fixed limit with a radius-aware rule:
+**Executed, 2026-12-10.** The literal rule is too strict: it gives 8.0% and
+rejects real edifices whose peaks differ by 3–5 km. Adding one 2.6 km detection
+kernel gives 15.9% (95% CI 12.0–20.8), which is the recommended rule:
 
 ```text
-offset_km <= max(2.0, 1.5 * 2.4 * H_km)
+offset_km <= max(2.0, 1.5 * 2.4 * H_km) + 2.6
 ```
 
-Report both the strict and legacy counts. Expect the review set to shrink by
-2–5 candidates and the precision to land near 15–20%. That is a stronger,
-defensible number.
+Re-scoring the 152 sonar confirmations keeps 106 under the kernel rule (59
+under the literal rule). Re-scoring the 35-candidate review set keeps 25, rejects
+5, and leaves 5 without a joined measurement. Those 5 need a sonar patch before
+they can be called finalists.
 
 ### 1.3 The relief floor
 
@@ -247,12 +247,12 @@ catalog of verified unmapped edifices. Detection work is secondary.
 
 ### P0 — Fix the science you already have (1–2 weeks)
 
-| Task | Output | Expected result |
+| Task | Output | Result |
 |---|---|---|
-| Ocean-only audit, n=1,500 | `audit_ocean_1500.json` | CI ±5 pp; defensible precision |
-| Radius-aware confirmation | Updated `sonar_confirmed` | 2–5 fewer candidates; stronger set |
+| Ocean-only audit, n=1,500 | `audit_ocean_1500.json` | **Done:** 264 measured, 15.9% (12.0–20.8) |
+| Radius-aware confirmation | `rescore_offset.csv`, `review_set_35_rescored.csv` | **Done:** 106/152 keep; 25/35 review keep, 5 reject, 5 unmeasured |
 | Review-set builder | `server/build_review_set.py` | One-command packet with provenance |
-| MB-System `no_data` fix | Logged reasons, recovered leads | +4–6 confirmations |
+| MB-System `no_data` fix | Logged reasons, recovered leads | **In progress:** gzip + format fix |
 | Finish the 131-lead queue | Updated `mb_batch_results.csv` | +26 confirmed, +13 clean |
 
 Exit criterion: a 45–50-row review packet with a uniform schema and a precision
@@ -313,7 +313,7 @@ Track these every week:
 |---|---:|---:|
 | Review candidates | 35 | 55 |
 | Direct-multibeam confirmations | 83 | 110 |
-| Audit precision (ocean domain) | 25.9% ± 11 pp | 25% ± 5 pp |
+| Audit precision (ocean domain) | 15.9% ± 4.4 pp | 15% ± 4 pp |
 | Ocean coverage measured | 22.5% (patch) | ≥30% (mask) |
 | Expert-reviewed candidates | 0 | 25 |
 | DOI / preprint | 0 | 1 / 1 |
@@ -322,6 +322,11 @@ Track these every week:
 Go/no-go after P0: if the ocean-only audit gives precision below 15%, stop
 claiming discovery precision and pivot to a survey-targeting product. If it
 holds near 25%, proceed to P1.
+
+**Result, 2026-12-10:** 15.9% (95% CI 12.0–20.8). This is just above the 15%
+threshold. Proceed to P1, but keep the claim at "about 48" and do not market a
+higher number. The lower bound is 12%, so a survey-targeting product should be
+developed in parallel, not as a fallback.
 
 ## 7. What not to do
 

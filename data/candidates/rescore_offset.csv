@@ -1,0 +1,198 @@
+source,feature_id,provider,height_m,relief_m,offset_km,limit_km,valid_fraction,old_status,literal_status,kernel_status,new_status,reason
+sonar_confirm,sm-d540e34fe540,ncei,1069.0,515.7,7.9,6.4,0.566,sonar_confirmed,reject,reject,reject,offset 7.9 > kernel 6.4 km
+sonar_confirm,sm-1b273663aba5,gmrt,535.0,489.1,6.2,4.6,0.997,sonar_confirmed,reject,reject,reject,offset 6.2 > kernel 4.6 km
+sonar_confirm,sm-9cf8d60d4c3b,ncei,769.0,941.8,5.8,5.4,0.49,sonar_confirmed,reject,reject,reject,offset 5.8 > kernel 5.4 km
+sonar_confirm,sm-a44d92672e7f,ncei,1516.0,998.5,5.3,8.1,0.533,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-b60efdc4686f,gmrt,450.0,640.9,2.2,4.6,0.997,sonar_confirmed,reject,pass,pass,offset 2.2 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-cf7f8a7c36b4,gmrt,1147.0,579.1,6.2,6.7,0.994,sonar_confirmed,reject,pass,pass,offset 6.2 > literal 4.1 km; inside kernel 6.7 km
+sonar_confirm,sm-d26b1345d165,gmrt,1551.0,671.8,5.2,8.2,0.997,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-10f39323e6dd,gmrt,1181.0,598.3,4.1,6.9,0.994,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-5ff3a7b4dbd2,ncei,803.0,853.6,8.4,5.5,0.508,sonar_confirmed,reject,reject,reject,offset 8.4 > kernel 5.5 km
+sonar_confirm,sm-ca48ca94732c,ncei,930.0,418.0,2.7,5.9,0.261,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-5a3dc4d08070,ncei,1348.0,2063.6,2.4,7.5,0.505,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-6e0a1b80c5e0,gmrt,708.0,691.2,6.9,5.1,0.994,sonar_confirmed,reject,reject,reject,offset 6.9 > kernel 5.1 km
+sonar_confirm,sm-31979d0d26c3,gmrt,1878.0,1386.2,6.0,9.4,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-93936a95c6bb,gmrt,2254.0,2099.8,1.2,10.7,0.917,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-8f54986f0c28,ncei,1694.0,1131.4,3.1,8.7,0.922,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-a2b653eac469,gmrt,1383.0,801.0,4.2,7.6,0.996,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-c24c80d6faef,ncei,450.0,343.0,3.4,4.6,0.297,sonar_confirmed,reject,pass,pass,offset 3.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-97954af2b0bf,ncei,450.0,1275.5,6.2,4.6,0.657,sonar_confirmed,reject,reject,reject,offset 6.2 > kernel 4.6 km
+sonar_confirm,sm-c7d6f1d66ea2,gmrt,988.0,419.3,3.2,6.2,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-1829244b72fc,ncei,450.0,748.3,8.8,4.6,0.265,sonar_confirmed,reject,reject,reject,offset 8.8 > kernel 4.6 km
+sonar_confirm,sm-1f160a7dca39,ncei,453.0,856.9,0.9,4.6,0.276,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-dee69af20b84,ncei,450.0,445.7,6.5,4.6,0.339,sonar_confirmed,reject,reject,reject,offset 6.5 > kernel 4.6 km
+sonar_confirm,sm-b20e50cc5776,gmrt,1227.0,762.0,4.3,7.0,0.999,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-d4550a70847f,gmrt,450.0,330.9,2.4,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 2.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-84538e7a9dea,ncei,1209.0,1100.7,5.7,7.0,0.324,sonar_confirmed,reject,pass,pass,offset 5.7 > literal 4.4 km; inside kernel 7.0 km
+sonar_confirm,sm-a7fcb9543f82,ncei,450.0,640.4,1.9,4.6,0.56,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-d3663cebd7e2,gmrt,488.0,596.3,1.8,4.6,0.996,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-8b004be09d05,gmrt,745.0,443.0,7.4,5.3,0.988,sonar_confirmed,reject,reject,reject,offset 7.4 > kernel 5.3 km
+sonar_confirm,sm-089ddd970be8,ncei,450.0,489.1,1.9,4.6,0.465,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-acfefc2fc851,gmrt,1671.0,933.3,7.7,8.6,0.995,sonar_confirmed,reject,pass,pass,offset 7.7 > literal 6.0 km; inside kernel 8.6 km
+sonar_confirm,sm-ebb67ebd2637,ncei,478.0,773.6,1.4,4.6,0.389,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-cb9d84b7f921,ncei,492.0,799.9,1.8,4.6,0.513,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-2bde33b8442f,ncei,450.0,576.1,1.1,4.6,0.284,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-94d136091426,ncei,548.0,766.8,1.2,4.6,0.344,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-3f3f30b57f03,ncei,586.0,528.6,1.0,4.7,0.285,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-1b4fd7ff6b23,ncei,1125.0,834.6,4.7,6.7,0.627,sonar_confirmed,reject,pass,pass,offset 4.7 > literal 4.0 km; inside kernel 6.7 km
+sonar_confirm,sm-3c6f6f51028f,ncei,1345.0,1302.1,3.3,7.4,0.473,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-78e5aac552c4,ncei,450.0,1217.4,2.0,4.6,0.634,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-aa2e501f3a81,ncei,2287.0,1197.6,8.0,10.8,0.788,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-fb2d43b62710,ncei,466.0,1234.1,5.1,4.6,0.634,sonar_confirmed,reject,reject,reject,offset 5.1 > kernel 4.6 km
+sonar_confirm,sm-4be6ac16b4c9,gmrt,583.0,823.4,1.0,4.7,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-187a430cdd9b,ncei,1637.0,2060.8,4.3,8.5,0.714,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-713643900ead,ncei,450.0,355.0,6.9,4.6,0.301,sonar_confirmed,reject,reject,reject,offset 6.9 > kernel 4.6 km
+sonar_confirm,sm-5eebd4ef938b,gmrt,772.0,925.2,1.3,5.4,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-46ccf28bb6ca,gmrt,450.0,816.4,3.3,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 3.3 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-7455f54a7f6e,gmrt,450.0,591.9,6.1,4.6,0.996,sonar_confirmed,reject,reject,reject,offset 6.1 > kernel 4.6 km
+sonar_confirm,sm-3022d5c7ba72,ncei,450.0,848.8,1.8,4.6,0.229,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-064e6c238403,ncei,565.0,762.5,1.2,4.6,0.311,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-6a4f57c15b2b,gmrt,472.0,302.3,2.0,4.6,0.999,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-a230cc04f7ba,ncei,450.0,953.1,0.1,4.6,0.646,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-5da8d167199d,ncei,484.0,918.4,1.2,4.6,0.996,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-1eb40ec28a7f,gmrt,793.0,321.7,1.6,5.5,0.812,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-3e30dad1cf03,ncei,470.0,985.1,3.1,4.6,0.634,sonar_confirmed,reject,pass,pass,offset 3.1 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-c35c160fe3b7,ncei,450.0,417.2,0.4,4.6,0.469,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-23da04dc56b2,gmrt,883.0,739.5,2.3,5.8,0.999,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-c133eaecef1f,gmrt,450.0,503.9,2.4,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 2.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-167127cf2d04,ncei,450.0,860.6,0.4,4.6,0.505,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-68b392ced445,gmrt,498.0,792.3,1.8,4.6,0.997,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-0fbabe299267,gmrt,455.0,609.7,3.4,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 3.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-01189b54908d,ncei,499.0,303.7,7.8,4.6,0.361,sonar_confirmed,reject,reject,reject,offset 7.8 > kernel 4.6 km
+sonar_confirm,sm-dab331a4a10e,gmrt,459.0,355.9,1.7,4.6,0.999,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-d285df3358de,gmrt,513.0,576.9,1.7,4.6,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-92d4556491e6,ncei,480.0,752.0,0.9,4.6,0.712,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-4acc813b8a92,ncei,450.0,667.8,0.8,4.6,0.719,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-2d9956839a11,ncei,652.0,447.9,5.2,4.9,0.392,sonar_confirmed,reject,reject,reject,offset 5.2 > kernel 4.9 km
+sonar_confirm,sm-b258d1f70808,ncei,769.0,494.2,7.2,5.4,0.435,sonar_confirmed,reject,reject,reject,offset 7.2 > kernel 5.4 km
+sonar_confirm,sm-b1d2eccacaa2,gmrt,450.0,354.8,1.9,4.6,0.997,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-ac761fd8ab8b,ncei,540.0,725.3,6.8,4.6,0.359,sonar_confirmed,reject,reject,reject,offset 6.8 > kernel 4.6 km
+sonar_confirm,sm-47b8d957a138,gmrt,450.0,520.5,2.7,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 2.7 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-d3ee6504d4ab,gmrt,578.0,310.3,5.3,4.7,0.995,sonar_confirmed,reject,reject,reject,offset 5.3 > kernel 4.7 km
+sonar_confirm,sm-795f557dbe76,gmrt,594.0,324.2,1.2,4.7,0.999,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-ea97fd3a42f9,gmrt,527.0,833.3,3.4,4.6,0.999,sonar_confirmed,reject,pass,pass,offset 3.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-20acc7758d0a,ncei,450.0,519.5,5.3,4.6,0.326,sonar_confirmed,reject,reject,reject,offset 5.3 > kernel 4.6 km
+sonar_confirm,sm-e8ca39d7ef26,gmrt,518.0,689.9,1.0,4.6,0.996,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-70200cf2fd00,gmrt,746.0,533.6,1.8,5.3,0.999,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-0df69a98b3be,ncei,450.0,846.0,1.8,4.6,0.821,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-4ae642d98866,gmrt,647.0,378.1,2.8,4.9,0.999,sonar_confirmed,reject,pass,pass,offset 2.8 > literal 2.3 km; inside kernel 4.9 km
+sonar_confirm,sm-d40ecaa8cee5,gmrt,450.0,754.4,3.9,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 3.9 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-47e8d7ab67f8,gmrt,450.0,552.3,2.3,4.6,0.997,sonar_confirmed,reject,pass,pass,offset 2.3 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-6c479b617603,gmrt,525.0,749.6,3.0,4.6,0.999,sonar_confirmed,reject,pass,pass,offset 3.0 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-57022bbf280e,gmrt,526.0,770.0,2.2,4.6,0.997,sonar_confirmed,reject,pass,pass,offset 2.2 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-2382b8b5030d,gmrt,793.0,805.8,3.0,5.5,0.997,sonar_confirmed,reject,pass,pass,offset 3.0 > literal 2.9 km; inside kernel 5.5 km
+sonar_confirm,sm-487a534db461,ncei,450.0,709.7,6.9,4.6,0.22,sonar_confirmed,reject,reject,reject,offset 6.9 > kernel 4.6 km
+sonar_confirm,sm-9d1452d9e43f,gmrt,1156.0,621.3,6.4,6.8,0.997,sonar_confirmed,reject,pass,pass,offset 6.4 > literal 4.2 km; inside kernel 6.8 km
+sonar_confirm,sm-cf78268bf308,gmrt,874.0,401.7,3.9,5.7,0.999,sonar_confirmed,reject,pass,pass,offset 3.9 > literal 3.1 km; inside kernel 5.7 km
+sonar_confirm,sm-f0c3b828bff2,gmrt,450.0,620.8,1.7,4.6,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-ede5edc30f33,gmrt,450.0,740.3,7.3,4.6,0.997,sonar_confirmed,reject,reject,reject,offset 7.3 > kernel 4.6 km
+sonar_confirm,sm-0b8a4ef597c3,ncei,872.0,462.1,3.4,5.7,0.915,sonar_confirmed,reject,pass,pass,offset 3.4 > literal 3.1 km; inside kernel 5.7 km
+sonar_confirm,sm-a1732b5160ea,ncei,1025.0,3149.7,7.5,6.3,0.226,sonar_confirmed,reject,reject,reject,offset 7.5 > kernel 6.3 km
+sonar_confirm,sm-3e29786feaf4,ncei,451.0,753.4,4.9,4.6,0.863,sonar_confirmed,reject,reject,reject,offset 4.9 > kernel 4.6 km
+sonar_confirm,sm-8614251aff54,gmrt,450.0,590.1,7.1,4.6,0.999,sonar_confirmed,reject,reject,reject,offset 7.1 > kernel 4.6 km
+sonar_confirm,sm-433c8e99a67e,ncei,450.0,693.3,3.9,4.6,0.912,sonar_confirmed,reject,pass,pass,offset 3.9 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-a8026d41efd3,ncei,450.0,395.0,7.1,4.6,0.549,sonar_confirmed,reject,reject,reject,offset 7.1 > kernel 4.6 km
+sonar_confirm,sm-54895aff5f96,gmrt,450.0,585.3,7.5,4.6,0.998,sonar_confirmed,reject,reject,reject,offset 7.5 > kernel 4.6 km
+sonar_confirm,sm-8a9c95a6a837,gmrt,528.0,860.4,2.0,4.6,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-6e1a8d7e91b0,ncei,450.0,382.9,1.6,4.6,0.465,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-540e060cb226,ncei,482.0,1134.5,2.8,4.6,0.359,sonar_confirmed,reject,pass,pass,offset 2.8 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-fef953afe85a,ncei,732.0,955.2,6.3,5.2,0.593,sonar_confirmed,reject,reject,reject,offset 6.3 > kernel 5.2 km
+sonar_confirm,sm-7318931f71fe,gmrt,450.0,492.9,1.9,4.6,0.997,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-540ec0df41e0,ncei,450.0,777.1,6.9,4.6,0.597,sonar_confirmed,reject,reject,reject,offset 6.9 > kernel 4.6 km
+sonar_confirm,sm-b7f4e5419f5b,gmrt,450.0,526.0,2.2,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 2.2 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-971a08bfeaac,gmrt,450.0,817.8,4.8,4.6,0.998,sonar_confirmed,reject,reject,reject,offset 4.8 > kernel 4.6 km
+sonar_confirm,sm-44c6aa5a6db1,gmrt,450.0,399.3,3.0,4.6,0.997,sonar_confirmed,reject,pass,pass,offset 3.0 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-c3aca9cf5ddd,ncei,450.0,480.4,0.8,4.6,0.668,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-a240ffe8a183,ncei,450.0,974.4,6.5,4.6,0.274,sonar_confirmed,reject,reject,reject,offset 6.5 > kernel 4.6 km
+sonar_confirm,sm-209fcfba4e71,ncei,450.0,843.7,3.7,4.6,0.541,sonar_confirmed,reject,pass,pass,offset 3.7 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-24b4e51bbba4,ncei,496.0,503.3,6.2,4.6,0.375,sonar_confirmed,reject,reject,reject,offset 6.2 > kernel 4.6 km
+sonar_confirm,sm-1b773071c292,ncei,578.0,946.7,1.2,4.7,0.908,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-89711efc6c94,gmrt,450.0,813.6,5.9,4.6,0.998,sonar_confirmed,reject,reject,reject,offset 5.9 > kernel 4.6 km
+sonar_confirm,sm-030bee78e784,gmrt,450.0,722.2,2.2,4.6,0.997,sonar_confirmed,reject,pass,pass,offset 2.2 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-455f2988f024,gmrt,450.0,478.8,4.3,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 4.3 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-c3285efedf5e,gmrt,450.0,750.9,4.9,4.6,0.996,sonar_confirmed,reject,reject,reject,offset 4.9 > kernel 4.6 km
+sonar_confirm,sm-a9fd65dd3dac,ncei,1303.0,645.5,8.5,7.3,0.337,sonar_confirmed,reject,reject,reject,offset 8.5 > kernel 7.3 km
+sonar_confirm,sm-f03faf3624fc,ncei,450.0,470.2,2.1,4.6,0.228,sonar_confirmed,reject,pass,pass,offset 2.1 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-acd1c612619f,gmrt,450.0,432.4,1.6,4.6,0.998,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-f2f928936ae0,ncei,450.0,461.5,2.1,4.6,0.664,sonar_confirmed,reject,pass,pass,offset 2.1 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-a9e5389f3a0e,ncei,772.0,854.5,5.4,5.4,0.246,sonar_confirmed,reject,reject,reject,offset 5.4 > kernel 5.4 km
+sonar_confirm,sm-4f96f9803749,ncei,481.0,735.3,3.9,4.6,0.612,sonar_confirmed,reject,pass,pass,offset 3.9 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-48d721d9663e,ncei,450.0,424.8,7.2,4.6,0.294,sonar_confirmed,reject,reject,reject,offset 7.2 > kernel 4.6 km
+sonar_confirm,sm-adb521ffb708,gmrt,450.0,823.0,2.4,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 2.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-fdb278016e14,gmrt,450.0,678.2,8.3,4.6,0.996,sonar_confirmed,reject,reject,reject,offset 8.3 > kernel 4.6 km
+sonar_confirm,sm-4150523eb2de,ncei,450.0,644.7,3.7,4.6,0.393,sonar_confirmed,reject,pass,pass,offset 3.7 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-1d08cd58eaa3,gmrt,450.0,363.1,1.3,4.6,0.996,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-b9d064bfc0ba,gmrt,1045.0,937.2,4.0,6.4,0.998,sonar_confirmed,reject,pass,pass,offset 4.0 > literal 3.8 km; inside kernel 6.4 km
+sonar_confirm,sm-d07980612990,gmrt,935.0,454.7,6.1,6.0,0.999,sonar_confirmed,reject,reject,reject,offset 6.1 > kernel 6.0 km
+sonar_confirm,sm-de63a531ff11,ncei,585.0,672.9,0.8,4.7,0.51,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-c39637eb7098,ncei,1024.0,470.5,1.6,6.3,0.335,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-d778d1c6d229,gmrt,645.0,402.6,3.2,4.9,0.999,sonar_confirmed,reject,pass,pass,offset 3.2 > literal 2.3 km; inside kernel 4.9 km
+sonar_confirm,sm-c80353c11a5b,ncei,450.0,563.8,3.1,4.6,0.348,sonar_confirmed,reject,pass,pass,offset 3.1 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-1c453f5506c3,ncei,450.0,771.5,2.6,4.6,0.58,sonar_confirmed,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-4989741942ff,ncei,450.0,350.6,4.7,4.6,0.989,sonar_confirmed,reject,reject,reject,offset 4.7 > kernel 4.6 km
+sonar_confirm,sm-956527bd50fc,gmrt,535.0,432.5,2.6,4.6,0.998,sonar_confirmed,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-14d581267f5d,gmrt,607.0,377.7,3.0,4.8,0.999,sonar_confirmed,reject,pass,pass,offset 3.0 > literal 2.2 km; inside kernel 4.8 km
+sonar_confirm,sm-d3dc0298dce4,ncei,669.0,699.8,4.4,5.0,0.99,sonar_confirmed,reject,pass,pass,offset 4.4 > literal 2.4 km; inside kernel 5.0 km
+sonar_confirm,sm-b5fdf57dbe81,ncei,450.0,510.7,8.4,4.6,0.427,sonar_confirmed,reject,reject,reject,offset 8.4 > kernel 4.6 km
+sonar_confirm,sm-87dd2ac5a477,gmrt,450.0,687.5,1.7,4.6,0.997,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-e05ce236778b,gmrt,683.0,397.2,4.6,5.1,0.998,sonar_confirmed,reject,pass,pass,offset 4.6 > literal 2.5 km; inside kernel 5.1 km
+sonar_confirm,sm-2df209493bc0,ncei,828.0,549.1,2.7,5.6,0.299,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-220c56ebafc0,gmrt,538.0,514.4,6.3,4.6,0.999,sonar_confirmed,reject,reject,reject,offset 6.3 > kernel 4.6 km
+sonar_confirm,sm-d3671408ecdb,ncei,450.0,1096.0,7.4,4.6,0.95,sonar_confirmed,reject,reject,reject,offset 7.4 > kernel 4.6 km
+sonar_confirm,sm-a6d1488c7ce6,gmrt,450.0,363.8,6.4,4.6,0.999,sonar_confirmed,reject,reject,reject,offset 6.4 > kernel 4.6 km
+sonar_confirm,sm-e80d970af421,gmrt,450.0,438.2,6.0,4.6,0.998,sonar_confirmed,reject,reject,reject,offset 6.0 > kernel 4.6 km
+sonar_confirm,sm-bc08b8b69455,ncei,450.0,359.6,4.2,4.6,0.308,sonar_confirmed,reject,pass,pass,offset 4.2 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-0fd5cc222df6,ncei,919.0,846.9,3.9,5.9,0.411,sonar_confirmed,reject,pass,pass,offset 3.9 > literal 3.3 km; inside kernel 5.9 km
+sonar_confirm,sm-193009039897,ncei,1225.0,508.2,7.5,7.0,0.503,sonar_confirmed,reject,reject,reject,offset 7.5 > kernel 7.0 km
+sonar_confirm,sm-c2b4ca0080be,ncei,450.0,578.1,8.7,4.6,0.511,sonar_confirmed,reject,reject,reject,offset 8.7 > kernel 4.6 km
+sonar_confirm,sm-783663f7f6e1,ncei,450.0,360.5,3.4,4.6,0.354,sonar_confirmed,reject,pass,pass,offset 3.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-47f1eedb4f90,ncei,450.0,566.3,5.2,4.6,0.586,sonar_confirmed,reject,reject,reject,offset 5.2 > kernel 4.6 km
+sonar_confirm,sm-506d5e8cc2f1,ncei,568.0,367.6,3.4,4.6,0.499,sonar_confirmed,reject,pass,pass,offset 3.4 > literal 2.0 km; inside kernel 4.6 km
+sonar_confirm,sm-b15e1078b2ac,ncei,450.0,487.6,1.8,4.6,0.35,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-5762c20adf94,ncei,450.0,508.8,1.3,4.6,0.273,sonar_confirmed,pass,pass,pass,
+sonar_confirm,sm-a259b6f51999,ncei,490.0,836.0,2.3,4.6,0.814,sonar_confirmed,reject,pass,pass,offset 2.3 > literal 2.0 km; inside kernel 4.6 km
+audit_survivor,sm-00f7478069cd,ncei,450.0,1313.2,4.3,4.6,0.727,sonar_confirmed,reject,pass,pass,offset 4.3 > literal 2.0 km; inside kernel 4.6 km
+audit_survivor,sm-788038436498,ncei,684.0,1087.1,4.3,5.1,0.527,sonar_confirmed,reject,pass,pass,offset 4.3 > literal 2.5 km; inside kernel 5.1 km
+audit_survivor,sm-633915477111,ncei,464.0,842.6,2.6,4.6,0.359,sonar_confirmed,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+audit_survivor,sm-a06faa6692ee,ncei,450.0,722.6,2.6,4.6,0.558,sonar_confirmed,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+audit_survivor,sm-3a115c98a489,ncei,635.0,486.7,8.0,4.9,0.452,sonar_confirmed,reject,reject,reject,offset 8.0 > kernel 4.9 km
+mb_system,sm-a00ffd8ed9dd,mb_system,540.0,809.5,4.4,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 4.4 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-8f54986f0c28,mb_system,1694.0,2032.2,4.2,8.7,1.0,sonar_confirmed,pass,pass,pass,
+mb_system,sm-dd4bb63c550b,mb_system,450.0,678.5,4.5,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 4.5 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-10dff36a221f,mb_system,450.0,733.8,1.4,4.6,1.0,sonar_confirmed,pass,pass,pass,
+mb_system,sm-be6866563f2d,mb_system,450.0,572.4,1.6,4.6,1.0,sonar_confirmed,pass,pass,pass,
+mb_system,sm-4f96f9803749,mb_system,481.0,403.2,4.5,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 4.5 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-fb599d0b07f0,mb_system,450.0,902.9,3.1,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 3.1 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-5950284d5870,mb_system,450.0,306.9,3.2,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 3.2 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-71c0f8791775,mb_system,620.0,1032.2,5.1,4.8,1.0,sonar_confirmed,reject,reject,reject,offset 5.1 > kernel 4.8 km
+mb_system,sm-014cdc537457,mb_system,450.0,1058.8,2.8,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 2.8 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-f4aeb5eaa553,mb_system,450.0,844.2,5.3,4.6,1.0,sonar_confirmed,reject,reject,reject,offset 5.3 > kernel 4.6 km
+mb_system,sm-5256dedbc775,mb_system,450.0,826.1,1.6,4.6,1.0,sonar_confirmed,pass,pass,pass,
+mb_system,sm-520b56d12146,mb_system,529.0,586.5,5.5,4.6,1.0,sonar_confirmed,reject,reject,reject,offset 5.5 > kernel 4.6 km
+mb_system,sm-d21bc6ecca14,mb_system,450.0,606.9,7.9,4.6,1.0,sonar_confirmed,reject,reject,reject,offset 7.9 > kernel 4.6 km
+mb_system,sm-d684b7f4842f,mb_system,450.0,605.6,2.4,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 2.4 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-4aa6062a8e68,mb_system,450.0,601.5,3.7,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 3.7 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-70ecc35d9d68,mb_system,450.0,523.2,2.6,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-c7bab53fa0b2,mb_system,1191.0,1327.2,6.6,6.9,1.0,sonar_confirmed,reject,pass,pass,offset 6.6 > literal 4.3 km; inside kernel 6.9 km
+mb_system,sm-13a0376d0ea8,mb_system,450.0,470.8,2.9,4.6,1.0,sonar_confirmed,reject,pass,pass,offset 2.9 > literal 2.0 km; inside kernel 4.6 km
+mb_system,sm-7a5496c09623,mb_system,450.0,942.6,5.6,4.6,1.0,sonar_confirmed,reject,reject,reject,offset 5.6 > kernel 4.6 km
+review:random_audit,sm-00f7478069cd,direct NCEI multibeam,450.0,1313.2,4.3,4.6,,review_candidate,reject,pass,pass,offset 4.3 > literal 2.0 km; inside kernel 4.6 km
+review:random_audit,sm-788038436498,direct NCEI multibeam,684.0,1087.1,4.3,5.1,,review_candidate,reject,pass,pass,offset 4.3 > literal 2.5 km; inside kernel 5.1 km
+review:random_audit,sm-633915477111,direct NCEI multibeam,464.0,842.6,2.6,4.6,,review_candidate,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+review:random_audit,sm-a06faa6692ee,direct NCEI multibeam,450.0,722.6,2.6,4.6,,review_candidate,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+review:random_audit,sm-3a115c98a489,direct NCEI multibeam,635.0,486.7,8.0,4.9,,review_candidate,reject,reject,reject,offset 8.0 > kernel 4.9 km
+review:EMODnet,sm-cc1e6544d5b3,EMODnet high-resolution grid,0.0,1023.0,2.5,4.6,,review_candidate,reject,reject,reject,relief/height outside 0.4-4
+review:MB-System,sm-7a5496c09623,MB-System raw multibeam,450.0,942.6,5.6,4.6,,review_candidate,reject,reject,reject,offset 5.6 > kernel 4.6 km
+review:MB-System,sm-014cdc537457,MB-System raw multibeam,450.0,1058.8,2.8,4.6,,review_candidate,reject,pass,pass,offset 2.8 > literal 2.0 km; inside kernel 4.6 km
+review:MB-System,sm-d684b7f4842f,MB-System raw multibeam,450.0,605.6,2.4,4.6,,review_candidate,reject,pass,pass,offset 2.4 > literal 2.0 km; inside kernel 4.6 km
+review:MB-System,sm-5256dedbc775,MB-System raw multibeam,450.0,826.1,1.6,4.6,,review_candidate,pass,pass,pass,
+review:MB-System,sm-520b56d12146,MB-System raw multibeam,529.0,586.5,5.5,4.6,,review_candidate,reject,reject,reject,offset 5.5 > kernel 4.6 km
+review:MB-System,sm-d21bc6ecca14,MB-System raw multibeam,450.0,606.9,7.9,4.6,,review_candidate,reject,reject,reject,offset 7.9 > kernel 4.6 km
+review:MB-System,sm-10dff36a221f,MB-System raw multibeam,450.0,733.8,1.4,4.6,,review_candidate,pass,pass,pass,
+review:MB-System,sm-4f96f9803749,MB-System raw multibeam,481.0,403.2,4.5,4.6,,review_candidate,reject,pass,pass,offset 4.5 > literal 2.0 km; inside kernel 4.6 km
+review:MB-System,sm-fb599d0b07f0,MB-System raw multibeam,450.0,902.9,3.1,4.6,,review_candidate,reject,pass,pass,offset 3.1 > literal 2.0 km; inside kernel 4.6 km
+review:MB-System,sm-70ecc35d9d68,MB-System raw multibeam,450.0,523.2,2.6,4.6,,review_candidate,reject,pass,pass,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+review:GA/NIWA,sm-ec8f5a2fa42c,GA regional grid,0.0,329.0,5.7,4.6,,review_candidate,reject,reject,reject,relief/height outside 0.4-4
+review:GA/NIWA,sm-ac0f11cffc44,GA regional grid,0.0,444.0,3.3,4.6,,review_candidate,reject,reject,reject,relief/height outside 0.4-4
+review:GA/NIWA,sm-d450c5742d57,GA regional grid,0.0,381.0,3.3,4.6,,review_candidate,reject,reject,reject,relief/height outside 0.4-4
+review:GA/NIWA,sm-88a29cc448ae,GA regional grid,0.0,401.0,2.7,4.6,,review_candidate,reject,reject,reject,relief/height outside 0.4-4

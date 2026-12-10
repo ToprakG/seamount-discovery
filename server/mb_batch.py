@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import gzip
 import json
 import re
 import shutil
@@ -62,16 +63,78 @@ def raw_links(page_url: str) -> list[str]:
     return sorted(set(out))
 
 
+def _probe_format(fmt: int, path: Path, cwd: Path) -> int | None:
+    """Return the record count if this format parses to plausible coordinates."""
+    try:
+        r = _run(["mbinfo", f"-F{fmt}", "-I", str(path)], cwd, timeout=60)
+    except Exception:
+        return None
+    out = r.stdout or ""
+
+    def num(label: str) -> float | None:
+        m = re.search(rf"{label}:\s+(-?[\d.]+)", out)
+        return float(m.group(1)) if m else None
+
+    rec = re.search(r"Number of Records:\s+(\d+)", out)
+    if not rec or int(rec.group(1)) < 100:
+        return None
+    lon0, lon1 = num("Minimum Longitude"), num("Maximum Longitude")
+    lat0, lat1 = num("Minimum Latitude"), num("Maximum Latitude")
+    dep0, dep1 = num("Minimum Depth"), num("Maximum Depth")
+    hours = num("Total Time")
+    year = re.search(r"Time:\s+\d+\s+\d+\s+(\d{4})", out)
+    if None in (lon0, lon1, lat0, lat1, dep0, dep1):
+        return None
+    if not (-360 <= lon0 <= 360 and -360 <= lon1 <= 360):
+        return None
+    if not (-90 <= lat0 <= 90 and -90 <= lat1 <= 90):
+        return None
+    if lat1 < lat0 or lon1 < lon0:
+        return None
+    if not (0 <= dep0 <= 12000 and 0 <= dep1 <= 12000):
+        return None
+    if dep1 - dep0 > 11000:  # raw 16-bit garbage, e.g. 1..32766
+        return None
+    if lon1 - lon0 > 90 or lat1 - lat0 > 90:
+        return None
+    if hours is not None and not (0 < hours < 100000):
+        return None
+    if year and not (1950 <= int(year.group(1)) <= 2027):
+        return None
+    return int(rec.group(1))
+
+
 def detect_format(survey_dir: Path, first: Path) -> int | None:
-    for fmt in (32, 16, 31, 41, 42, 11, 12, 13, 14, 15, 33):
+    """Detect the MB-System format and reject parsers that emit garbage."""
+    hint = None
+    m = re.search(r"\.(?:mb|m)?(\d{2})", first.name)
+    if m:
+        hint = int(m.group(1))
+    order = [32, 24, 22, 23, 25, 26, 11, 16, 31, 41, 42, 15, 33, 58]
+    if hint in order:
+        order.remove(hint)
+        order.insert(0, hint)
+    best = None
+    for fmt in order:
+        n = _probe_format(fmt, first, survey_dir)
+        if n and (best is None or n > best[1]):
+            best = (fmt, n)
+        if hint == fmt and n:
+            return fmt
+    return best[0] if best else None
+
+
+def _decompress(folder: Path) -> None:
+    for p in folder.glob("*.gz"):
+        out = p.with_suffix("")
+        if out.exists():
+            continue
         try:
-            r = _run(["mbinfo", f"-F{fmt}", "-I", str(first)], survey_dir, timeout=60)
+            with gzip.open(p, "rb") as src, out.open("wb") as dst:
+                shutil.copyfileobj(src, dst)
         except Exception:
             continue
-        m = re.search(r"Number of Records:\s+(\d+)", r.stdout or "")
-        if m and int(m.group(1)) > 0:
-            return fmt
-    return None
+
 
 
 def download_survey(page_url: str, folder: Path, max_files: int, max_mb: int) -> tuple[list[Path], str]:
@@ -97,11 +160,20 @@ def download_survey(page_url: str, folder: Path, max_files: int, max_mb: int) ->
         files.append(p)
     if not files:
         return [], "no downloadable raw files"
-    return files, ""
+    _decompress(folder)
+    resolved = []
+    for p in files:
+        q = p.with_suffix("") if p.suffix == ".gz" else p
+        if q.exists() and q.stat().st_size > 0:
+            resolved.append(q)
+    if not resolved:
+        return [], "no decompressed raw files"
+    return resolved, ""
 
 
 def process_survey(page_url: str, rows: list[dict], cache: dict[str, dict],
-                   cache_path: Path, max_files: int, max_mb: int) -> list[dict]:
+                   cache_path: Path, max_files: int, max_mb: int,
+                   retry: set[str] | None = None) -> list[dict]:
     name = survey_name(page_url)
     folder = RAW / name
     files, err = download_survey(page_url, folder, max_files, max_mb)
@@ -124,9 +196,10 @@ def process_survey(page_url: str, rows: list[dict], cache: dict[str, dict],
                 for r0 in rows]
 
     out = []
+    retry = retry or set()
     for row in rows:
         fid = row["feature_id"]
-        if fid in cache:
+        if fid in cache and cache[fid].get("status") not in retry:
             out.append(cache[fid])
             continue
         lat, lng = float(row["lat"]), float(row["lng"])
@@ -136,7 +209,7 @@ def process_survey(page_url: str, rows: list[dict], cache: dict[str, dict],
         res = {
             "feature_id": fid, "survey": name, "platform": row.get("platform", ""),
             "nearest_track_km": row.get("nearest_track_km"), "file_count": row.get("file_count"),
-            "format": fmt, "status": "no_data", "error": "",
+            "format": fmt, "status": "no_data", "error": "", "reason": "",
             "relief_m": None, "relief_ratio": None, "peak_offset_km": None,
             "valid_fraction": None, "base_m": None, "summit_m": None,
         }
@@ -171,10 +244,12 @@ def main() -> None:
     ap.add_argument("--max-track-km", type=float, default=5.0)
     ap.add_argument("--min-score", type=float, default=0.75)
     ap.add_argument("--min-gap-km", type=float, default=20.0)
-    ap.add_argument("--max-file-count", type=int, default=50)
-    ap.add_argument("--max-surveys", type=int, default=20)
-    ap.add_argument("--max-files", type=int, default=80)
-    ap.add_argument("--max-mb", type=int, default=300)
+    ap.add_argument("--max-file-count", type=int, default=200)
+    ap.add_argument("--max-surveys", type=int, default=40)
+    ap.add_argument("--max-files", type=int, default=150)
+    ap.add_argument("--max-mb", type=int, default=1500)
+    ap.add_argument("--retry", default="", help="comma list of statuses to re-process, e.g. no_data,error")
+    ap.add_argument("--only-cached", action="store_true", help="process only surveys already on disk")
     ap.add_argument("--cache", default=str(CAND / "mb_batch_results.jsonl"))
     ap.add_argument("--out", default=str(CAND / "mb_batch_results.csv"))
     args = ap.parse_args()
@@ -199,6 +274,9 @@ def main() -> None:
     for r in picked:
         groups[r.get("download_url") or ""].append(r)
     urls = [u for u in groups if u][: args.max_surveys]
+    if args.only_cached:
+        urls = [u for u in urls if (RAW / survey_name(u)).exists()]
+    retry = {s.strip() for s in args.retry.split(",") if s.strip()}
     print(f"{len(picked)} candidates in {len(groups)} surveys; processing {len(urls)}", flush=True)
 
     cache: dict[str, dict] = {}
@@ -215,13 +293,13 @@ def main() -> None:
     for i, url in enumerate(urls, 1):
         print(f"[{i}/{len(urls)}] {survey_name(url)}", flush=True)
         process_survey(url, groups[url], cache, cache_path,
-                       args.max_files, args.max_mb)
+                       args.max_files, args.max_mb, retry)
 
     results = list(cache.values())
 
     fields = ["feature_id", "survey", "platform", "nearest_track_km", "file_count", "format",
               "status", "base_m", "summit_m", "relief_m", "relief_ratio", "peak_offset_km",
-              "valid_fraction", "error"]
+              "valid_fraction", "error", "reason"]
     with open(args.out, "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
         w.writeheader()

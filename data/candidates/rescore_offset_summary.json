@@ -1,0 +1,68 @@
+{
+  "rows": 197,
+  "by_source": {
+    "audit_survivor": {
+      "total": 5,
+      "literal_pass": 0,
+      "kernel_pass": 4,
+      "reject": 1
+    },
+    "mb_system": {
+      "total": 20,
+      "literal_pass": 4,
+      "kernel_pass": 15,
+      "reject": 5
+    },
+    "review": {
+      "total": 20,
+      "literal_pass": 2,
+      "kernel_pass": 11,
+      "reject": 9
+    },
+    "sonar_confirm": {
+      "total": 152,
+      "literal_pass": 59,
+      "kernel_pass": 106,
+      "reject": 46
+    }
+  },
+  "by_provider": {
+    "EMODnet high-resolution grid": {
+      "total": 1,
+      "literal_pass": 0,
+      "kernel_pass": 0
+    },
+    "GA regional grid": {
+      "total": 4,
+      "literal_pass": 0,
+      "kernel_pass": 0
+    },
+    "MB-System raw multibeam": {
+      "total": 10,
+      "literal_pass": 2,
+      "kernel_pass": 7
+    },
+    "direct NCEI multibeam": {
+      "total": 5,
+      "literal_pass": 0,
+      "kernel_pass": 4
+    },
+    "gmrt": {
+      "total": 69,
+      "literal_pass": 26,
+      "kernel_pass": 53
+    },
+    "mb_system": {
+      "total": 20,
+      "literal_pass": 4,
+      "kernel_pass": 15
+    },
+    "ncei": {
+      "total": 88,
+      "literal_pass": 33,
+      "kernel_pass": 57
+    }
+  },
+  "rule_literal": "offset_km <= max(2.0, 1.5*2.4*H_km)",
+  "rule_kernel": "offset_km <= max(2.0, 1.5*2.4*H_km + 2.6)"
+}

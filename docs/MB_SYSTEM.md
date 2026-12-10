@@ -108,6 +108,40 @@ Files: `data/candidates/mb_batch_results.csv`,
 `data/candidates/mb_batch_context.csv`,
 `data/candidates/mb_system_survivors.csv`.
 
+## Root cause of the `no_data` cases (2026-12-10)
+
+Two engineering bugs, not missing data:
+
+1. **gzip.** The downloader saved `*.gz` files and wrote those paths into the
+   `mb-1` datalist. MB-System does not read gzip, so every compressed entry
+   parsed as garbage. `mbinfo` on a 30-file gzip datalist reported 138,014
+   records with longitude −1,839 to 2,978.
+2. **Format detection.** `detect_format` accepted the first format with a
+   nonzero record count. On `34n9601.m24.gz` (decompressed), format 11 reported
+   61,449 records with longitude ±4.7×10¹⁵; the correct format was 24, with
+   8,435 records and coordinates −39.05 to −36.24, 34.63 to 37.53.
+
+Fix: decompress after download, validate `mbinfo` coordinates/depth/time before
+accepting a format, prefer the extension hint, and log a reason for every
+`no_data` case. Code: `server/mb_batch.py`.
+
+Retry of the downloaded surveys:
+
+| Outcome | Before | After |
+|---|---:|---:|
+| Sonar-confirmed | 20 | **23** |
+| Rejected shape | 18 | **20** |
+| No data | 64 | **59** |
+
+Five cases moved: three became confirmed (`sm-39b982d4d86c`, GENE01RR,
+1,522 m relief; `sm-0cd68f3cbabc`, B00022, 566 m; `sm-055020ce7423`, B00065,
+319 m) and two became rejected shapes. The remaining 59 are mostly genuine
+coverage gaps: 37 empty grids and 22 with fewer than 10 soundings within 15 km.
+
+A broader pass over 122 candidates in 96 surveys is running with a 60-file and
+700 MB cap per survey. Large surveys above that cap still need a targeted
+per-file pull.
+
 ## JAMSTEC raw MBES — blocked
 
 The JAMSTEC DARWIN host is **network-unreachable from this machine**:

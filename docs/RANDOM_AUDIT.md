@@ -58,29 +58,34 @@ discoveries. File: `data/candidates/audit_survivors.csv`.
 - The sonar subset was selected *because* it had coverage; the random pool
   mostly does not.
 
-### Correction, 2026-12-10 — land dilution
+### Ocean-only audit, 2026-12-10
 
-The 1,500-row sample is **1,242 land / 258 ocean**. The published 3.6% coverage
-is a whole-pool rate, and land cannot have sonar. On the ocean domain:
+The original sample was 1,242 land / 258 ocean. Land cannot have sonar, so we
+re-ran the full design on the 1,701-candidate ocean pool with 1,500 samples.
 
 | Quantity | Value |
 |---|---:|
-| Ocean sample | 258 |
-| Measured | 58 |
-| Confirmed | 15 |
-| Coverage | **22.5%** |
-| Precision | **25.9%** (95% CI 16.4–38.4%) |
-| Weighted candidates with coverage | 382 |
-| Expected confirmed, unweighted | **99** |
-| Expected confirmed, weighted | **120** (range 63–147) |
+| Ocean population | 1,701 |
+| Sample | 1,500 |
+| Direct NCEI measurements | 264 (17.6%) |
+| Legacy rule, confirmed | 54 |
+| Legacy precision | 20.5% (95% CI 16.0–25.7) |
+| Radius-aware rule, confirmed | 42 |
+| Radius-aware precision | 15.9% (95% CI 12.0–20.8) |
+| Expected directly verifiable | ~48 (range 36–62) |
 
-The ~89 headline is conservative and remains inside the range. The derivation
-below is kept for provenance, but the ocean-domain numbers replace it.
+The radius-aware rule is `max(2 km, 3.6·H) + 2.6 km`. The 2.6 km term is one
+detection kernel (sigma = 1.4 arcmin). The literal geometric rule alone gives
+8.0% and rejects real edifices.
+
+The earlier 258-sample estimate (22.5% coverage, ~99 confirmed) used a smaller
+ocean subset and a permissive offset rule. The 1,500-sample run supersedes it.
+The ~89 whole-pool headline is retired.
 
 Reproduce:
 
 ```bash
-PYTHONPATH=src .venv/bin/python -m server.audit_ocean_domain
+PYTHONPATH=src .venv/bin/python -m server.audit_ocean_1500 --n 1500 --workers 6
 ```
 
 ### Comparison with the 30% sonar-subset rate

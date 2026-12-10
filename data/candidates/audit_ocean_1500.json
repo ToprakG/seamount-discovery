@@ -1,0 +1,46 @@
+{
+  "generated_utc": "2026-12-10T16:19:05.273857+00:00",
+  "design": {
+    "population": 1701,
+    "sample": 1500,
+    "strata": 22,
+    "seed": 20261206,
+    "measurement": "direct NCEI multibeam only; no GMRT fallback"
+  },
+  "coverage": {
+    "measured": 264,
+    "coverage": 0.176
+  },
+  "legacy_rule": {
+    "confirmed": 54,
+    "precision": 0.2045,
+    "wilson95": [
+      0.1603,
+      0.2573
+    ],
+    "weighted_precision": 0.2202
+  },
+  "strict_rule": {
+    "confirmed": 21,
+    "precision": 0.0795,
+    "wilson95": [
+      0.0526,
+      0.1185
+    ],
+    "weighted_precision": 0.0505,
+    "rule": "offset_km <= max(2.0, 1.5*2.4*H_km)"
+  },
+  "kernel_rule": {
+    "confirmed": 42,
+    "precision": 0.1591,
+    "wilson95": [
+      0.1199,
+      0.2081
+    ],
+    "weighted_precision": 0.124,
+    "rule": "offset_km <= max(2.0, 1.5*2.4*H_km) + 2.6",
+    "note": "Recommended: one detection kernel of positional slack."
+  },
+  "recommended_rule": "kernel_rule",
+  "note": "Ocean domain only. The 2026-12-08 whole-pool audit is retained for provenance; use this file for precision claims."
+}

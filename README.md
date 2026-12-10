@@ -13,7 +13,7 @@ discovery.**
 |---|---|
 | The pipeline processed 37,450 gravity candidates. | “2,828 verified seamounts” |
 | 35 candidates have sonar evidence and a review packet. | “35 discoveries” |
-| A random audit implies about 89 directly verifiable candidates (range 58–135). | “99% confirmation” |
+| A random audit implies about 48 directly verifiable candidates (range 36–62). | “99% confirmation” |
 
 ## Results at the final pass
 
@@ -145,31 +145,29 @@ pool. The 33 strict targets are geophysical. They are not sonar-verified.
 
 ## Random audit
 
-The 30.0% precision of the sonar subset is not a global rate. The audit sampled
-non-sonar candidates at random. We grouped the sample by basin and latitude.
+The sonar-subset precision is not a global rate. We re-ran the audit on the
+ocean pool only, because 83% of the original 9,442-row pool is land.
 
-Design: we sampled 1,500 candidates and added a census of the 15 Tier-B
-candidates.
+Design: 1,500 samples from 1,701 ocean candidates, grouped by basin and
+latitude. Each sample gets a direct NCEI multibeam patch. There is no GMRT
+fallback.
 
 | Metric | Result |
 |---|---:|
-| Direct NCEI measurements | 56 |
-| Confirmed edifices | 15 |
-| True-positive rate | 26.8% (Wilson 95% CI 17.0–39.6%) |
-| Design-weighted direct coverage | 3.62% |
-| Expected directly covered candidates | ~342 |
-| Expected confirmed, coverage-conditioned | ~89 (range 58–135) |
+| Direct NCEI measurements | 264 / 1,500 (17.6%) |
+| Legacy rule, confirmed | 54 |
+| Legacy precision | 20.5% (95% CI 16.0–25.7) |
+| Radius-aware rule, confirmed | 42 |
+| Radius-aware precision | 15.9% (95% CI 12.0–20.8) |
+| Expected directly verifiable | ~48 (range 36–62) |
 
-The non-sonar pool is 99.8% Tier C. The sonar subset is mostly Tier B. The old
-2,828 projection assumes sonar coverage where none exists.
+The radius-aware rule allows `max(2 km, 3.6·H) + 2.6 km` of peak offset. The
+2.6 km term is one detection kernel. The literal geometric rule alone rejects
+real edifices and gives 8.0%.
 
-**Correction, 2026-12-10.** The 3.62% coverage is a whole-pool rate. 83% of that
-pool is land, and land cannot have sonar. On the ocean domain (258 of the 1,500
-samples), coverage is **22.5%** and the expected confirmed count is **99**
-(design-weighted **120**, range **63–147**). The ~89 figure is conservative, but
-its published derivation is wrong. Reproduce with
-`server/audit_ocean_domain.py`; see
-[`docs/NEXT_STEPS.md`](docs/NEXT_STEPS.md).
+The old 2,828 projection assumed sonar coverage where none exists. The earlier
+~89 estimate used a land-diluted denominator and a permissive 8.9 km offset
+rule. Both are superseded.
 
 ## Regional sonar archives
 
@@ -202,8 +200,13 @@ MB-System processed 102 high-value Tier-B track leads.
 
 | Result | Count |
 |---|---:|
-| Sonar-confirmed shapes | 20 |
+| Sonar-confirmed shapes | 23 |
 | Catalog-clean and low-sediment | 10 |
+
+A 2026-12-10 retry fixed two batch bugs: MB-System could not read gzip files,
+and format detection accepted garbage coordinates. The retry recovered three
+confirmations. The clean subset is being re-checked; the table keeps 10 until
+that check finishes.
 
 A catalog-clean candidate has no catalog match. A low-sediment candidate has
 less than 200 m of sediment cover.
@@ -260,6 +263,9 @@ server/random_audit.py             Random stratified audit
 server/audit_b.py                  Tier-B census
 server/audit_combine.py            Combined audit summary
 server/audit_ocean_domain.py       Ocean-domain audit correction
+server/audit_ocean_1500.py         Ocean-only audit, 1,500 samples
+server/rescore_offset.py           Radius-aware confirmation re-score
+server/rescore_review.py           Review-set re-score
 server/regional_archives.py        Regional archive adapters
 server/regional_probe.py           Regional batch runner
 server/regional_measure.py         EMODnet grid measurement
