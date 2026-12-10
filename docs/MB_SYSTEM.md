@@ -129,22 +129,23 @@ Retry of the downloaded surveys:
 
 | Outcome | Before | After retry | After batches |
 |---|---:|---:|---:|
-| Sonar-confirmed | 20 | **23** | **27** |
-| Rejected shape | 18 | **20** | **21** |
-| No data | 64 | **59** | **54** |
+| Sonar-confirmed | 20 | **23** | **29** |
+| Rejected shape | 18 | **20** | **24** |
+| No data | 64 | **59** | **49** |
 
 Five cases moved in the first retry: three became confirmed (`sm-39b982d4d86c`,
 GENE01RR, 1,522 m relief; `sm-0cd68f3cbabc`, B00022, 566 m; `sm-055020ce7423`,
 B00065, 319 m) and two became rejected shapes. Later passes added
 `sm-c18c442f7ce0` (AII4L2, 867 m), `sm-a502f681a9f0` (RP15SU83, 792 m),
-`sm-2502eef8bd4a` (RC2506, 1,275 m), and `sm-cd769163c6d7` (B00022, 501 m).
-The remaining 54 are mostly genuine coverage gaps: 35 empty grids and 19 with
+`sm-2502eef8bd4a` (RC2506, 1,275 m), `sm-cd769163c6d7` (B00022, 501 m),
+`sm-b8c4f35a27b5` (RITS93A, 586 m), and `sm-4a389fce62cb` (KN172L17, 608 m).
+The remaining 49 are mostly genuine coverage gaps: 35 empty grids and 14 with
 fewer than 10 soundings within 15 km.
 
-The four later confirmations fail context: `sm-2502eef8bd4a` has 6,910 m of
-sediment and a GEBCO name 1 km away; `sm-cd769163c6d7` has a 7.8 km peak
-offset; `sm-a502f681a9f0` is 9 km from a plate boundary; `sm-39b982d4d86c` is
-23 km from one. A gap/plate/sediment/relief screen
+One new confirmation passes every criterion: `sm-4a389fce62cb` — 608 m relief,
+0.3 km peak offset, 29 km catalog gap, 215 km from a plate boundary, 211 m
+sediment, nearest GEBCO name 323 km. The others fail context: sediment, a named
+feature, a near plate boundary, or an offset outside the detection kernel. A gap/plate/sediment/relief screen
 of all 25 gives 14 that pass; 10 are already in the review set, and 4 are new
 candidates pending the GEBCO name check:
 
@@ -165,12 +166,13 @@ If all four pass the name check, the review set grows from 35 to 39, not to
 | `sm-055020ce7423` | Astoria | 46.0 km | inside 50 km, reject |
 | `sm-c18c442f7ce0` | Lynch | 441.9 km | **clear** |
 
-Only `sm-c18c442f7ce0` passes the name check, but it fails the offset rule:
-6.3 km against a 5.1 km limit for its 690 m gravity height. None of the four
-new clean candidates passes every criterion. **The review set stays at 35**
-(29 pass the radius-aware rule, 6 reject). The earlier +13 projection was too
-optimistic: the remaining queue is dominated by named features, near-boundary
-settings, and offsets outside the detection kernel.
+The four earlier clean candidates fail the full screen: `sm-71c0f8791775` is
+1.1 km from “Northeast”, `sm-4aa6062a8e68` is 8.5 km from “Morgan”,
+`sm-055020ce7423` is 46 km from “Astoria”, and `sm-c18c442f7ce0` has a 6.3 km
+offset against a 5.1 km limit. `sm-4a389fce62cb` passes, so the review set grows
+from 35 to **36** (30 valid under the radius rule, 6 reject). The earlier +13
+projection was too optimistic: most new confirmations are named, near a plate
+boundary, or outside the detection kernel.
 
 A broader pass over 122 candidates in 96 surveys is running with a 60-file and
 700 MB cap per survey. Large surveys above that cap still need a targeted

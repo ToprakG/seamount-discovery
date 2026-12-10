@@ -100,9 +100,9 @@ offset_km <= max(2.0, 1.5 * 2.4 * H_km) + 2.6
 ```
 
 Re-scoring the 152 sonar confirmations keeps 106 under the kernel rule (59
-under the literal rule). Re-scoring the 35-candidate review set keeps 25, rejects
-5, and leaves 5 without a joined measurement. Those 5 need a sonar patch before
-they can be called finalists.
+under the literal rule). Re-scoring the frozen 35-candidate review set keeps 29
+and rejects 6. One new MB-System candidate (`sm-4a389fce62cb`) passes every
+test and brings the working set to 36.
 
 ### 1.3 The relief floor
 

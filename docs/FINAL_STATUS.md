@@ -17,7 +17,7 @@
 | Tier-B raw queue | **500** candidates, **233** with an NCEI track within 15 km, **86** within 5 km |
 | Tests | **36 passing** |
 | MB-System | installed; **102** track leads processed, **20** sonar-confirmed, **10** context-clean survivors |
-| Total review set | **35** (15 finalists + 5 audit + 1 EMODnet + 10 MB-System + 4 GA/NIWA) |
+| Total review set | **36** (15 finalists + 5 audit + 1 EMODnet + 11 MB-System + 4 GA/NIWA) |
 | Multi-physics targets | **33** strict ocean targets (from 1,701 ocean candidates) |
 
 ## Random audit — the defensible precision

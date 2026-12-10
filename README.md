@@ -12,7 +12,7 @@ discovery.**
 | Safe claim | Unsafe claim |
 |---|---|
 | The pipeline processed 37,450 gravity candidates. | “2,828 verified seamounts” |
-| 35 candidates have sonar evidence and a review packet. | “35 discoveries” |
+| 36 candidates have sonar evidence and a review packet. | “35 discoveries” |
 | A random audit implies about 48 directly verifiable candidates (range 36–62). | “99% confirmation” |
 
 ## Results at the final pass
@@ -27,20 +27,20 @@ Pass date: 2026-12-06/07.
 | Tier A / B / C | 132 / 3,777 / 9,467 |
 | Strict finalists | 15 |
 | Credible pool | 222 |
-| Sonar-backed review set | 35 |
+| Sonar-backed review set | 36 |
 | Expert-confirmed discoveries | 0 |
 
 The tiers rank evidence strength. Tier A holds the strictest, context-clean
 candidates. Tier C holds weak or incomplete evidence.
 
-The review set of 35 has five parts:
+The review set of 36 has five parts:
 
 | Source | Count |
 |---|---:|
 | Strict finalists | 15 |
 | Audit survivors | 5 |
 | EMODnet measurement | 1 |
-| MB-System batch | 10 |
+| MB-System batch | 11 |
 | GA / NIWA sampling | 4 |
 
 ## How the pipeline works
@@ -200,13 +200,14 @@ MB-System processed 102 high-value Tier-B track leads.
 
 | Result | Count |
 |---|---:|
-| Sonar-confirmed shapes | 27 |
-| Catalog-clean and low-sediment | 10 |
+| Sonar-confirmed shapes | 29 |
+| Catalog-clean and low-sediment | 11 |
 
 A 2026-12-10 retry fixed two batch bugs: MB-System could not read gzip files,
 and format detection accepted garbage coordinates. The retry and later passes
-recovered seven confirmations. The clean subset is being re-checked; the table
-keeps 10 until that check finishes.
+recovered nine confirmations; one (`sm-4a389fce62cb`) passes every context test
+and joins the review set. The frozen CSV stays at 35; the addition is in
+`data/candidates/review_additions_2026-12-10.csv`.
 
 A catalog-clean candidate has no catalog match. A low-sediment candidate has
 less than 200 m of sediment cover.
