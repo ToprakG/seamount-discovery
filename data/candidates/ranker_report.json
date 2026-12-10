@@ -1,0 +1,51 @@
+{
+  "train": {
+    "n": 713,
+    "positive": 152
+  },
+  "audit": {
+    "n": 264,
+    "positive": 42
+  },
+  "cv_auc_mean": 0.6086,
+  "cv_auc_folds": [
+    0.6658,
+    0.5942,
+    0.6135,
+    0.5776,
+    0.5917
+  ],
+  "external_auc_model": 0.5434,
+  "external_auc_hand": 0.6854,
+  "precision_at_20": {
+    "model": 0.15,
+    "hand": 0.2
+  },
+  "precision_at_42": {
+    "model": 0.1905,
+    "hand": 0.2619
+  },
+  "calibration": [
+    {
+      "bin": "0.8-1.0",
+      "n": 264,
+      "pred": 1.0,
+      "obs": 0.159
+    }
+  ],
+  "weights": {
+    "log_h": -0.3533,
+    "log_vgg": -0.1006,
+    "vgg_snr": 0.0,
+    "vgg_off": 0.0,
+    "log_sed": 0.0,
+    "plate": 0.0,
+    "log_mag": 0.0002,
+    "mag_off": 0.0,
+    "depth_km": 0.0,
+    "log_gap": -0.0002,
+    "score": 0.2633
+  },
+  "intercept": -1.3602,
+  "note": "Trained on sonar-measured candidates; tested on the independent audit."
+}
