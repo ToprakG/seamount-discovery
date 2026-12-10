@@ -163,6 +163,14 @@ candidates.
 The non-sonar pool is 99.8% Tier C. The sonar subset is mostly Tier B. The old
 2,828 projection assumes sonar coverage where none exists.
 
+**Correction, 2026-12-10.** The 3.62% coverage is a whole-pool rate. 83% of that
+pool is land, and land cannot have sonar. On the ocean domain (258 of the 1,500
+samples), coverage is **22.5%** and the expected confirmed count is **99**
+(design-weighted **120**, range **63–147**). The ~89 figure is conservative, but
+its published derivation is wrong. Reproduce with
+`server/audit_ocean_domain.py`; see
+[`docs/NEXT_STEPS.md`](docs/NEXT_STEPS.md).
+
 ## Regional sonar archives
 
 The project implements six regional adapters: EMODnet, JAMSTEC DARWIN, USGS
@@ -240,6 +248,7 @@ docs/STATISTICAL_VERIFICATION.md   Precision and cross-grid checks
 docs/RANDOM_AUDIT.md               Random audit and B census
 docs/REGIONAL_ARCHIVES.md          Regional archive results
 docs/FINAL_STATUS.md               Final state, audit, blockers
+docs/NEXT_STEPS.md                 Research strategy and prioritized roadmap
 docs/MB_SYSTEM.md                  MB-System install and 102-lead batch
 frontend/index.html                Single-file live console
 frontend/video.html                Deterministic WebGL animatic
@@ -250,6 +259,7 @@ server/catalog.py                  SIO/KW catalog index
 server/random_audit.py             Random stratified audit
 server/audit_b.py                  Tier-B census
 server/audit_combine.py            Combined audit summary
+server/audit_ocean_domain.py       Ocean-domain audit correction
 server/regional_archives.py        Regional archive adapters
 server/regional_probe.py           Regional batch runner
 server/regional_measure.py         EMODnet grid measurement

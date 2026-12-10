@@ -39,6 +39,11 @@ The non-sonar pool is 99.8% Tier C; the sonar subset is mostly Tier B. The
 2,828 projection assumes sonar coverage where none exists and should not be
 used. See [`RANDOM_AUDIT.md`](RANDOM_AUDIT.md).
 
+**Correction, 2026-12-10.** The 3.62% coverage is a whole-pool rate; 1,242 of
+the 1,500 samples are land. On the ocean domain, coverage is 22.5% and the
+expected confirmed count is 99 (weighted 120; range 63–147). The ~89 figure is
+conservative. See [`NEXT_STEPS.md`](NEXT_STEPS.md).
+
 ## New audit survivors
 
 | Feature | Tier | Relief | Nearest GEBCO | SIO/SDUST | Sediment | Plate |

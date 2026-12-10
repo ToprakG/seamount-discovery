@@ -58,6 +58,31 @@ discoveries. File: `data/candidates/audit_survivors.csv`.
 - The sonar subset was selected *because* it had coverage; the random pool
   mostly does not.
 
+### Correction, 2026-12-10 — land dilution
+
+The 1,500-row sample is **1,242 land / 258 ocean**. The published 3.6% coverage
+is a whole-pool rate, and land cannot have sonar. On the ocean domain:
+
+| Quantity | Value |
+|---|---:|
+| Ocean sample | 258 |
+| Measured | 58 |
+| Confirmed | 15 |
+| Coverage | **22.5%** |
+| Precision | **25.9%** (95% CI 16.4–38.4%) |
+| Weighted candidates with coverage | 382 |
+| Expected confirmed, unweighted | **99** |
+| Expected confirmed, weighted | **120** (range 63–147) |
+
+The ~89 headline is conservative and remains inside the range. The derivation
+below is kept for provenance, but the ocean-domain numbers replace it.
+
+Reproduce:
+
+```bash
+PYTHONPATH=src .venv/bin/python -m server.audit_ocean_domain
+```
+
 ### Comparison with the 30% sonar-subset rate
 
 | Estimate | Rate | Interval |

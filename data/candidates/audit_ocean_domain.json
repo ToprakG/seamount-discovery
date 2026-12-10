@@ -1,0 +1,92 @@
+{
+  "population": {
+    "published_non_sonar_pool": 9442,
+    "ocean_pool": 1701,
+    "audit_sample": 1500,
+    "audit_sample_ocean": 258,
+    "audit_sample_land": 1242
+  },
+  "ocean_domain": {
+    "measured": 58,
+    "confirmed": 15,
+    "coverage": 0.2248,
+    "precision": 0.2586,
+    "wilson95": [
+      0.1635,
+      0.3838
+    ],
+    "design_weighted_precision": 0.3148,
+    "weighted_ocean_population": 1762.0,
+    "weighted_candidates_with_coverage": 382.2,
+    "expected_confirmed_unweighted": 98.9,
+    "expected_confirmed_weighted": 120.3,
+    "expected_confirmed_range": [
+      62.5,
+      146.7
+    ]
+  },
+  "offset_sensitivity": {
+    "0.02": {
+      "km": 2.2,
+      "confirmed": 2,
+      "precision": 0.0345,
+      "wilson95": [
+        0.0095,
+        0.1173
+      ]
+    },
+    "0.03": {
+      "km": 3.3,
+      "confirmed": 8,
+      "precision": 0.1379,
+      "wilson95": [
+        0.0716,
+        0.2493
+      ]
+    },
+    "0.04": {
+      "km": 4.4,
+      "confirmed": 10,
+      "precision": 0.1724,
+      "wilson95": [
+        0.0964,
+        0.2891
+      ]
+    },
+    "0.05": {
+      "km": 5.6,
+      "confirmed": 10,
+      "precision": 0.1724,
+      "wilson95": [
+        0.0964,
+        0.2891
+      ]
+    },
+    "0.06": {
+      "km": 6.7,
+      "confirmed": 11,
+      "precision": 0.1897,
+      "wilson95": [
+        0.1093,
+        0.3085
+      ]
+    },
+    "0.08": {
+      "km": 8.9,
+      "confirmed": 15,
+      "precision": 0.2586,
+      "wilson95": [
+        0.1635,
+        0.3838
+      ]
+    }
+  },
+  "relief_sensitivity": {
+    "300": 0.2586,
+    "400": 0.2586,
+    "500": 0.2414,
+    "600": 0.2069,
+    "800": 0.1034
+  },
+  "note": "Land rows are not a valid target for sonar verification. The published 3.6% coverage is a whole-pool rate; the ocean-domain rate is ~22%. The headline ~89 estimate survives, but its published derivation does not."
+}
