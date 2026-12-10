@@ -246,6 +246,7 @@ def main() -> None:
     ap.add_argument("--min-gap-km", type=float, default=20.0)
     ap.add_argument("--max-file-count", type=int, default=200)
     ap.add_argument("--max-surveys", type=int, default=40)
+    ap.add_argument("--skip-surveys", type=int, default=0)
     ap.add_argument("--max-files", type=int, default=150)
     ap.add_argument("--max-mb", type=int, default=1500)
     ap.add_argument("--retry", default="", help="comma list of statuses to re-process, e.g. no_data,error")
@@ -273,9 +274,10 @@ def main() -> None:
     groups: dict[str, list[dict]] = defaultdict(list)
     for r in picked:
         groups[r.get("download_url") or ""].append(r)
-    urls = [u for u in groups if u][: args.max_surveys]
+    urls = [u for u in groups if u]
     if args.only_cached:
         urls = [u for u in urls if (RAW / survey_name(u)).exists()]
+    urls = urls[args.skip_surveys: args.skip_surveys + args.max_surveys]
     retry = {s.strip() for s in args.retry.split(",") if s.strip()}
     print(f"{len(picked)} candidates in {len(groups)} surveys; processing {len(urls)}", flush=True)
 

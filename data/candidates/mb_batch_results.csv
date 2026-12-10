@@ -17,7 +17,7 @@ sm-b047e6975b2a,RP13SU82,NOAA Ship SURVEYOR (S132),3.4,11,11,no_data,,,,,,0.0,,f
 sm-e0c17bf01a87,EW9511,Maurice Ewing,2.4,34,11,no_data,,,,,,0.0,,fewer than 10 valid soundings within 15 km
 sm-fb599d0b07f0,WEST14MV,Melville,3.5,5,32,sonar_confirmed,-3416.8,-2513.9,902.9,2.01,3.1,1.0,,
 sm-5950284d5870,VANC08MV,Melville,5.1,29,32,sonar_confirmed,-2307.7,-2000.8,306.9,0.68,3.2,1.0,,
-sm-a502f681a9f0,RP15SU83,NOAA Ship SURVEYOR (S132),6.2,36,11,no_data,,,,,,,,empty grid
+sm-a502f681a9f0,RP15SU83,NOAA Ship SURVEYOR (S132),6.2,36,15,sonar_confirmed,-2870.7,-2079.2,791.5,1.76,3.7,1.0,,
 sm-2502eef8bd4a,RC2506,Robert D. Conrad,6.5,29,11,no_data,,,,,,,,empty grid
 sm-71c0f8791775,BONZ02WT,Thomas Washington,6.6,9,11,sonar_confirmed,-1469.6,-437.4,1032.2,1.66,5.1,1.0,,
 sm-cd769163c6d7,B00022,NOAA Ship SURVEYOR (S132),6.5,28,11,no_data,,,,,,,,empty grid
@@ -40,7 +40,7 @@ sm-ea08642425a6,EW9011,Maurice Ewing,5.1,39,11,no_data,,,,,,,,empty grid
 sm-2215d8d31cb6,EW9903,Maurice Ewing,5.5,34,11,no_data,,,,,,,,empty grid
 sm-546b6a94aa92,RITS93A,NOAA Ship SURVEYOR (S132),9.0,36,11,no_data,,,,,,0.0,,fewer than 10 valid soundings within 15 km
 sm-5135a654ac09,RC2608,Robert D. Conrad,14.5,46,11,no_data,,,,,,,,empty grid
-sm-c18c442f7ce0,AII4L2,Atlantis II,14.1,64,11,no_data,,,,,,,,empty grid
+sm-c18c442f7ce0,AII4L2,Atlantis II,14.1,64,15,sonar_confirmed,-5375.4,-4508.4,867.0,1.26,6.3,1.0,,
 sm-541b32c53c2c,AMLR94,NOAA Ship SURVEYOR (S132),5.9,78,11,no_data,,,,,,,,empty grid
 sm-c303164c8f37,AMLR94,NOAA Ship SURVEYOR (S132),10.7,78,11,no_data,,,,,,,,empty grid
 sm-af41045f4a38,EW9606,Maurice Ewing,14.1,36,11,no_data,,,,,,,,empty grid
@@ -91,7 +91,7 @@ sm-318ee25beb95,RC2614,Robert D. Conrad,20.4,28,11,no_data,,,,,,,,empty grid
 sm-679304349ebd,RC2614,Robert D. Conrad,16.3,28,11,no_data,,,,,,,,empty grid
 sm-30ed54c75f54,MRTN15WT,Thomas Washington,26.5,20,16,no_data,,,,,,0.0,,fewer than 10 valid soundings within 15 km
 sm-1df412782a96,COOK22MV,Melville,27.0,13,32,no_data,,,,,,0.0,,fewer than 10 valid soundings within 15 km
-sm-985bd616510c,KN162L13,Knorr,21.7,19,11,no_data,,,,,,1.0,,fewer than 10 valid soundings within 15 km
+sm-985bd616510c,KN162L13,Knorr,21.7,19,41,rejected_shape,-3021.1,-2754.6,266.5,0.59,9.1,1.0,,relief < 300 m; peak offset > 0.08 deg
 sm-8e23086fd211,EW9106,Maurice Ewing,25.4,82,11,no_data,,,,,,,,empty grid
 sm-68918f1a58a7,ARIA03WT,Thomas Washington,27.1,44,11,no_data,,,,,,0.0,,fewer than 10 valid soundings within 15 km
 sm-7a5496c09623,GLOR03MV,Melville,30.0,28,32,sonar_confirmed,-3419.2,-2476.7,942.6,2.09,5.6,1.0,,

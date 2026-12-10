@@ -127,16 +127,21 @@ accepting a format, prefer the extension hint, and log a reason for every
 
 Retry of the downloaded surveys:
 
-| Outcome | Before | After |
-|---|---:|---:|
-| Sonar-confirmed | 20 | **23** |
-| Rejected shape | 18 | **20** |
-| No data | 64 | **59** |
+| Outcome | Before | After retry | After broader pass |
+|---|---:|---:|---:|
+| Sonar-confirmed | 20 | **23** | **25** |
+| Rejected shape | 18 | **20** | **21** |
+| No data | 64 | **59** | **56** |
 
-Five cases moved: three became confirmed (`sm-39b982d4d86c`, GENE01RR,
-1,522 m relief; `sm-0cd68f3cbabc`, B00022, 566 m; `sm-055020ce7423`, B00065,
-319 m) and two became rejected shapes. The remaining 59 are mostly genuine
-coverage gaps: 37 empty grids and 22 with fewer than 10 soundings within 15 km.
+Five cases moved in the first retry: three became confirmed (`sm-39b982d4d86c`,
+GENE01RR, 1,522 m relief; `sm-0cd68f3cbabc`, B00022, 566 m; `sm-055020ce7423`,
+B00065, 319 m) and two became rejected shapes. The broader pass added
+`sm-c18c442f7ce0` (AII4L2, 867 m) and `sm-a502f681a9f0` (RP15SU83, 792 m).
+The remaining 56 are mostly genuine coverage gaps: 35 empty grids and 21 with
+fewer than 10 soundings within 15 km.
+
+The five new confirmations still need sediment, plate, and name context before
+they can join the 35-candidate review set.
 
 A broader pass over 122 candidates in 96 surveys is running with a 60-file and
 700 MB cap per survey. Large surveys above that cap still need a targeted
