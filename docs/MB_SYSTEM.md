@@ -153,8 +153,19 @@ candidates pending the GEBCO name check:
 | `sm-055020ce7423` | 319 m | 30 km | 56 km | 114 m |
 
 If all four pass the name check, the review set grows from 35 to 39, not to
-45–50. The extra yield is smaller than the earlier projection because most new
-confirmations sit near plate boundaries or under thick sediment.
+45–50. The GEBCO name check removes three:
+
+| Feature | Nearest GEBCO name | Distance | Result |
+|---|---|---:|---|
+| `sm-71c0f8791775` | Northeast | 1.1 km | named, reject |
+| `sm-4aa6062a8e68` | Morgan | 8.5 km | named, reject |
+| `sm-055020ce7423` | Astoria | 46.0 km | inside 50 km, reject |
+| `sm-c18c442f7ce0` | Lynch | 441.9 km | **clear** |
+
+Only `sm-c18c442f7ce0` (867 m relief, 40 km catalog gap, 882 km from a plate
+boundary, 166 m sediment) joins the review set. The set grows from 35 to **36**,
+not 45–50. The earlier +13 projection was too optimistic: most new confirmations
+are already named or sit near a plate boundary.
 
 A broader pass over 122 candidates in 96 surveys is running with a 60-file and
 700 MB cap per survey. Large surveys above that cap still need a targeted
