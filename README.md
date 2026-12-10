@@ -43,6 +43,15 @@ The review set of 36 has five parts:
 | MB-System batch | 11 |
 | GA / NIWA sampling | 4 |
 
+Rebuild the packet with provenance:
+
+```bash
+PYTHONPATH=src .venv/bin/python -m server.build_review_packet
+```
+
+It writes `data/candidates/review_packet.csv`, `review_packet.json`, and a
+SHA-256 manifest for every input.
+
 ## How the pipeline works
 
 1. Read a 5° SWOT gravity tile.
@@ -267,6 +276,9 @@ server/audit_ocean_domain.py       Ocean-domain audit correction
 server/audit_ocean_1500.py         Ocean-only audit, 1,500 samples
 server/rescore_offset.py           Radius-aware confirmation re-score
 server/rescore_review.py           Review-set re-score
+server/build_raw_queue.py          Dedup + mosaic-first raw queue
+server/mb_targeted.py              Probe-then-target pull for large surveys
+server/build_review_packet.py      Uniform 36-row packet + manifest
 server/regional_archives.py        Regional archive adapters
 server/regional_probe.py           Regional batch runner
 server/regional_measure.py         EMODnet grid measurement

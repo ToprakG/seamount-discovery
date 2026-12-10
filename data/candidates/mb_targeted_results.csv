@@ -1,0 +1,10 @@
+feature_id,survey,platform,file_count,method,files_used,status,relief_m,peak_offset_km,valid_fraction,reason,error
+sm-eca7b64fb293,YK1999,Yokosuka,668,track_fraction=0.907,4,no_data,,,,empty grid,
+sm-d344d3e6659c,AT03L46,Atlantis,265,track_fraction=0.591,4,no_data,,,,empty grid,
+sm-972e6bcb9ebd,NT05-03,Natsushima,206,track_fraction=0.606,0,no_data,,,,format not detected,
+sm-1a958dff1e47,AT15-31,Atlantis,428,track_fraction=0.571,0,no_data,,,,format not detected,
+sm-c9300dae79d4,FK007,Falkor,452,probe_dist=61.2km,5,no_data,,,,empty grid,
+sm-2aea148be0cd,MGL1701,Marcus G. Langseth,868,probe_dist=0.0km,3,no_data,,,,empty grid,
+sm-bc156bd4f771,Zone3,Bligh,2308,probe,0,no_data,,,,no probe bbox,
+sm-e860f5966372,MGLN31MV,Melville,543,probe,0,no_data,,,,no probe bbox,
+sm-5ee7ed97a748,EW0109,Maurice Ewing,2000,probe,0,no_data,,,,no probe bbox,

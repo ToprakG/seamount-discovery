@@ -1,0 +1,37 @@
+feature_id,source,provider,lat,lng,height_m,relief_m,offset_km,limit_km,valid_fraction,catalog_gap_km,sediment_m,plate_km,evidence,status,literal_status,reason
+sm-fde99d5f6ca2,finalist,ncei,29.7772,-55.1016,450.0,1907.7,2.4,4.6,0.865,39.8,,1046.3,direct multibeam,reject,reject,relief/height outside 0.4-4
+sm-2de073b73e80,finalist,ncei,8.37632,-105.73085,450.0,1111.8,0.2,4.6,1.0,36.1,,162.3,direct multibeam,pass,pass,
+sm-16c692cc9006,finalist,ncei,25.25115,-140.32274,696.0,819.5,0.7,5.1,0.599,52.1,,2062.2,direct multibeam,pass,pass,
+sm-1c453f5506c3,finalist,ncei,47.6219,172.2363,450.0,771.5,2.6,4.6,0.58,72.9,,444.1,direct multibeam,pass,reject,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+sm-0df69a98b3be,finalist,ncei,39.3289,-135.8839,450.0,846.0,1.8,4.6,0.821,21.0,,709.5,direct multibeam,pass,pass,
+sm-5d1bf660187c,finalist,ncei,-24.49867,177.0936,671.0,634.1,2.0,5.0,0.393,33.5,,360.1,direct multibeam,pass,pass,
+sm-74be59eea489,finalist,ncei,15.0147,-39.67063,1385.0,1155.3,1.9,7.6,0.489,46.2,,494.5,direct multibeam,pass,pass,
+sm-0fba3de1c34f,finalist,ncei,-1.06932,-166.26235,669.0,967.4,1.8,5.0,0.823,32.6,,1695.5,direct multibeam,pass,pass,
+sm-ebb67ebd2637,finalist,ncei,-1.0293,-99.5435,478.0,773.6,1.4,4.6,0.389,67.9,,313.6,direct multibeam,pass,pass,
+sm-c80353c11a5b,finalist,ncei,29.9078,-118.7209,450.0,563.8,3.1,4.6,0.348,43.4,,426.6,direct multibeam,pass,reject,offset 3.1 > literal 2.0 km; inside kernel 4.6 km
+sm-cb9d84b7f921,finalist,NCEI multibeam,9.4795,-154.0747,492.0,799.9,1.8,4.6,0.513,36.2,,3413.5,direct NCEI patch,pass,pass,
+sm-204d91f48d23,finalist,NCEI multibeam,32.02348,-142.85687,812.0,862.7,0.7,5.5,0.54,48.3,,1652.8,direct NCEI patch,pass,pass,
+sm-1838f395fdd6,finalist,NCEI multibeam,-0.67722,-9.88202,450.0,804.1,3.8,4.6,0.412,48.5,,290.2,direct NCEI patch,pass,reject,offset 3.8 > literal 2.0 km; inside kernel 4.6 km
+sm-672e6f6de179,finalist,NCEI multibeam,15.38909,-100.57341,450.0,818.4,1.3,4.6,0.899,43.5,,119.8,direct NCEI patch,pass,pass,
+sm-3a7b2a25e6e2,finalist,NCEI multibeam,-11.18146,94.98354,879.0,1035.5,2.9,5.8,0.441,41.3,,907.3,direct NCEI patch,pass,pass,
+sm-00f7478069cd,audit,NCEI multibeam,-14.9361,-137.536,450.0,1313.2,4.3,4.6,0.727,20.9,100.0,2468.8,random-audit patch,pass,reject,offset 4.3 > literal 2.0 km; inside kernel 4.6 km
+sm-788038436498,audit,NCEI multibeam,12.2764,-156.5022,684.0,1087.1,4.3,5.1,0.527,62.1,197.0,3519.3,random-audit patch,pass,reject,offset 4.3 > literal 2.5 km; inside kernel 5.1 km
+sm-633915477111,audit,NCEI multibeam,10.3052,-98.5945,464.0,842.6,2.6,4.6,0.359,31.8,99.0,523.8,random-audit patch,pass,reject,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+sm-a06faa6692ee,audit,NCEI multibeam,15.2571,-108.6816,450.0,722.6,2.6,4.6,0.558,33.6,18.0,358.0,random-audit patch,pass,reject,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+sm-3a115c98a489,audit,NCEI multibeam,-62.5613,-142.7108,635.0,486.7,8.0,4.9,0.452,24.4,77.0,518.6,random-audit patch,reject,reject,offset 8.0 > kernel 4.9 km
+sm-cc1e6544d5b3,emodnet,EMODnet,,,450.0,1023.0,2.5,4.6,0.289,,,,regional grid,pass,reject,offset 2.5 > literal 2.0 km; inside kernel 4.6 km
+sm-7a5496c09623,mb_system,MB-System,-18.60837,-117.44743,450.0,942.6,5.6,4.6,1.0,31.4,24.0,409.2,raw multibeam,reject,reject,offset 5.6 > kernel 4.6 km
+sm-014cdc537457,mb_system,MB-System,-20.02762,88.562,450.0,1058.8,2.8,4.6,1.0,39.3,191.0,1703.6,raw multibeam,pass,reject,offset 2.8 > literal 2.0 km; inside kernel 4.6 km
+sm-d684b7f4842f,mb_system,MB-System,19.9369,-110.56,450.0,605.6,2.4,4.6,1.0,36.6,53.0,116.4,raw multibeam,pass,reject,offset 2.4 > literal 2.0 km; inside kernel 4.6 km
+sm-5256dedbc775,mb_system,MB-System,-17.15486,-135.82366,450.0,826.1,1.6,4.6,1.0,49.0,120.0,2190.8,raw multibeam,pass,pass,
+sm-520b56d12146,mb_system,MB-System,43.46252,-152.07851,529.0,586.5,5.5,4.6,1.0,40.6,97.0,1258.5,raw multibeam,reject,reject,offset 5.5 > kernel 4.6 km
+sm-d21bc6ecca14,mb_system,MB-System,32.14392,-121.75258,450.0,606.9,7.9,4.6,1.0,27.6,137.0,387.2,raw multibeam,reject,reject,offset 7.9 > kernel 4.6 km
+sm-10dff36a221f,mb_system,MB-System,-16.14052,-175.73252,450.0,733.8,1.4,4.6,1.0,33.1,136.0,96.6,raw multibeam,pass,pass,
+sm-4f96f9803749,mb_system,MB-System,3.0757,-95.2024,481.0,403.2,4.5,4.6,1.0,38.7,137.0,63.2,raw multibeam,pass,reject,offset 4.5 > literal 2.0 km; inside kernel 4.6 km
+sm-fb599d0b07f0,mb_system,MB-System,14.32779,-102.23416,450.0,902.9,3.1,4.6,1.0,27.0,55.0,237.8,raw multibeam,pass,reject,offset 3.1 > literal 2.0 km; inside kernel 4.6 km
+sm-70ecc35d9d68,mb_system,MB-System,-16.33008,-76.068,450.0,523.2,2.6,4.6,1.0,45.3,195.0,68.1,raw multibeam,pass,reject,offset 2.6 > literal 2.0 km; inside kernel 4.6 km
+sm-ec8f5a2fa42c,ga_niwa,GA/NIWA,-46.18246,141.70239,565.0,329.0,5.7,4.6,1.0,32.2,317.0,480.3,regional grid,reject,reject,offset 5.7 > kernel 4.6 km
+sm-ac0f11cffc44,ga_niwa,GA/NIWA,-8.69926,102.29563,468.0,444.0,3.3,4.6,1.0,109.2,618.0,154.6,regional grid,pass,reject,offset 3.3 > literal 2.0 km; inside kernel 4.6 km
+sm-d450c5742d57,ga_niwa,GA/NIWA,-47.62316,157.7452,601.0,381.0,3.3,4.8,1.0,43.1,390.0,478.3,regional grid,pass,reject,offset 3.3 > literal 2.2 km; inside kernel 4.8 km
+sm-88a29cc448ae,ga_niwa,GA/NIWA,-34.60242,108.3793,460.0,401.0,2.7,4.6,1.0,71.5,474.0,1561.7,regional grid,pass,reject,offset 2.7 > literal 2.0 km; inside kernel 4.6 km
+sm-4a389fce62cb,mb_system,MB-System,35.09784,-20.92105,738.0,607.5,0.3,5.3,0.5,29.2,211.0,214.8,raw multibeam,pass,pass,

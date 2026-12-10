@@ -1,0 +1,15 @@
+{
+  "input": 500,
+  "actions": {
+    "download": 152,
+    "measure_mosaic": 44,
+    "skip_confirmed": 61,
+    "skip_done": 70,
+    "targeted_pull": 173
+  },
+  "confirmed_removed": 131,
+  "mosaic_covered": 44,
+  "targeted": 173,
+  "direct_download": 152,
+  "large_file_threshold": 200
+}

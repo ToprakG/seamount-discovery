@@ -251,9 +251,10 @@ catalog of verified unmapped edifices. Detection work is secondary.
 |---|---|---|
 | Ocean-only audit, n=1,500 | `audit_ocean_1500.json` | **Done:** 264 measured, 15.9% (12.0–20.8) |
 | Radius-aware confirmation | `rescore_offset.csv`, `review_set_35_rescored.csv` | **Done:** 106/152 keep; 25/35 review keep, 5 reject, 5 unmeasured |
-| Review-set builder | `server/build_review_set.py` | One-command packet with provenance |
-| MB-System `no_data` fix | Logged reasons, recovered leads | **In progress:** gzip + format fix |
-| Finish the 131-lead queue | Updated `mb_batch_results.csv` | +26 confirmed, +13 clean |
+| Review-set builder | `review_packet.csv` + manifest | **Done:** 36 rows, 30 pass, 6 reject |
+| Queue dedup + mosaic filter | `raw_queue_v2.csv` | **Done:** 131 removed, 44 mosaic, 173 targeted |
+| MB-System `no_data` fix | Logged reasons, recovered leads | **Done:** 20 → 29 confirmed |
+| Finish the 131-lead queue | Updated `mb_batch_results.csv` | **Partial:** large surveys need targeted pulls |
 
 Exit criterion: a 45–50-row review packet with a uniform schema and a precision
 estimate whose derivation a reviewer cannot break.

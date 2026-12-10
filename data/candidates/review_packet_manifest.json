@@ -1,0 +1,60 @@
+{
+  "generated_by": "server/build_review_packet.py",
+  "inputs": [
+    {
+      "file": "review_set_35.csv",
+      "bytes": 4188,
+      "sha256": "50d2f5731805f1affe5934dce97909ddf1a18a2b6bb526229c6a62f3dd14ee11"
+    },
+    {
+      "file": "final_15.csv",
+      "bytes": 1450,
+      "sha256": "05eb8ca45b51c438d6fbd92fd50618f4b18061c147e329e1e7455a9c0efb1ef4"
+    },
+    {
+      "file": "final_review.csv",
+      "bytes": 17498,
+      "sha256": "3133b63eea1c2060d21ebe8e8e1a959b8e270f0de9c26c2f0c91b30311e31b78"
+    },
+    {
+      "file": "finalist_patch_fill.csv",
+      "bytes": 467,
+      "sha256": "8b7d09d57e2031342bf518aa2d22c257bb24aee3496b646d5749b411868c61a2"
+    },
+    {
+      "file": "audit_survivors.csv",
+      "bytes": 732,
+      "sha256": "941616ee599fb289f329f668a07dda7f43dcf5bcaacd77c078e64b0940630b14"
+    },
+    {
+      "file": "mb_batch_results.csv",
+      "bytes": 10773,
+      "sha256": "abf1c484209681659fc7f2d9dd557c4e4c58cfb1dc2f0859795663feb27f5fef"
+    },
+    {
+      "file": "mb_batch_context.csv",
+      "bytes": 2205,
+      "sha256": "00685ea4755c3d76765ad9b48f79d4c8ad3f0dc9cadcc4f95c6ed76d2d38ab7d"
+    },
+    {
+      "file": "review_additions_2026-12-10.csv",
+      "bytes": 277,
+      "sha256": "40b6efdcfec8b1ed1c34d70f1f6fea5e8556bc3d626f7fe93d9ac1c2e7d97894"
+    },
+    {
+      "file": "regional_measurements_ga_niwa.csv",
+      "bytes": 1626,
+      "sha256": "00002300efa2b833184480150651b3df9f5beab2485f91b40db296d8e43710ef"
+    },
+    {
+      "file": "regional_measurements.csv",
+      "bytes": 863,
+      "sha256": "94fdf0b6fbd41853503ca764a7a1e30df558fc79a8f961d351b1ba8a40653907"
+    },
+    {
+      "file": "global_geophysics.csv",
+      "bytes": 1744591,
+      "sha256": "5e89af1094e19af20e8dafae60469e410465bc3c0f52e1111f50b6abc20d9d1b"
+    }
+  ]
+}

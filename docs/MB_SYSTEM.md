@@ -193,8 +193,21 @@ A patch-only pass measured the 61 mosaic-covered rows in minutes: 16 confirmed,
 44 rejected, 1 no data. All 16 were already in `sonar_confirmed.jsonl`, so the
 pass added no new discovery but removed 44 dead leads without a download.
 
-The queue builder should exclude sonar-confirmed candidates and measure mosaic
-coverage before it schedules a raw download.
+The rebuilt queue (`raw_queue_v2.csv`) applies both filters before scheduling:
+
+| Action | Rows |
+|---|---:|
+| Already sonar-confirmed | 61 |
+| Already processed (non-confirmed) | 70 |
+| Measure from NCEI mosaic | 44 |
+| Targeted pull (>200 files) | 173 |
+| Direct download (≤200 files) | 152 |
+
+The targeted pull uses probe-then-target: sample 8 files across the survey, read
+their true bounding boxes with `mbinfo`, then download the closest probe plus
+two neighbours. In a 9-candidate test it produced 0 confirmations: several
+surveys returned no probe bbox, and others had the candidate between swaths.
+The method is bounded and honest, but the mosaic-first path is the reliable one.
 
 ## JAMSTEC raw MBES — blocked
 

@@ -1,0 +1,29 @@
+{
+  "rows": 36,
+  "status": {
+    "reject": 6,
+    "pass": 30
+  },
+  "by_source": {
+    "audit": {
+      "pass": 4,
+      "reject": 1
+    },
+    "emodnet": {
+      "pass": 1
+    },
+    "finalist": {
+      "reject": 1,
+      "pass": 14
+    },
+    "ga_niwa": {
+      "reject": 1,
+      "pass": 3
+    },
+    "mb_system": {
+      "reject": 3,
+      "pass": 8
+    }
+  },
+  "rule": "offset_km <= max(2.0, 1.5*2.4*H_km) + 2.6"
+}
