@@ -200,12 +200,12 @@ MB-System processed 102 high-value Tier-B track leads.
 
 | Result | Count |
 |---|---:|
-| Sonar-confirmed shapes | 25 |
+| Sonar-confirmed shapes | 27 |
 | Catalog-clean and low-sediment | 10 |
 
 A 2026-12-10 retry fixed two batch bugs: MB-System could not read gzip files,
-and format detection accepted garbage coordinates. The retry and a broader pass
-recovered five confirmations. The clean subset is being re-checked; the table
+and format detection accepted garbage coordinates. The retry and later passes
+recovered seven confirmations. The clean subset is being re-checked; the table
 keeps 10 until that check finishes.
 
 A catalog-clean candidate has no catalog match. A low-sediment candidate has

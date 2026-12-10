@@ -127,21 +127,24 @@ accepting a format, prefer the extension hint, and log a reason for every
 
 Retry of the downloaded surveys:
 
-| Outcome | Before | After retry | After broader pass |
+| Outcome | Before | After retry | After batches |
 |---|---:|---:|---:|
-| Sonar-confirmed | 20 | **23** | **25** |
+| Sonar-confirmed | 20 | **23** | **27** |
 | Rejected shape | 18 | **20** | **21** |
-| No data | 64 | **59** | **56** |
+| No data | 64 | **59** | **54** |
 
 Five cases moved in the first retry: three became confirmed (`sm-39b982d4d86c`,
 GENE01RR, 1,522 m relief; `sm-0cd68f3cbabc`, B00022, 566 m; `sm-055020ce7423`,
-B00065, 319 m) and two became rejected shapes. The broader pass added
-`sm-c18c442f7ce0` (AII4L2, 867 m) and `sm-a502f681a9f0` (RP15SU83, 792 m).
-The remaining 56 are mostly genuine coverage gaps: 35 empty grids and 21 with
+B00065, 319 m) and two became rejected shapes. Later passes added
+`sm-c18c442f7ce0` (AII4L2, 867 m), `sm-a502f681a9f0` (RP15SU83, 792 m),
+`sm-2502eef8bd4a` (RC2506, 1,275 m), and `sm-cd769163c6d7` (B00022, 501 m).
+The remaining 54 are mostly genuine coverage gaps: 35 empty grids and 19 with
 fewer than 10 soundings within 15 km.
 
-The five new confirmations still need sediment, plate, and name context before
-they can join the 35-candidate review set. A gap/plate/sediment/relief screen
+The four later confirmations fail context: `sm-2502eef8bd4a` has 6,910 m of
+sediment and a GEBCO name 1 km away; `sm-cd769163c6d7` has a 7.8 km peak
+offset; `sm-a502f681a9f0` is 9 km from a plate boundary; `sm-39b982d4d86c` is
+23 km from one. A gap/plate/sediment/relief screen
 of all 25 gives 14 that pass; 10 are already in the review set, and 4 are new
 candidates pending the GEBCO name check:
 

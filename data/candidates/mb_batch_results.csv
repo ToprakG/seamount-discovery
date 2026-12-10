@@ -18,9 +18,9 @@ sm-e0c17bf01a87,EW9511,Maurice Ewing,2.4,34,11,no_data,,,,,,0.0,,fewer than 10 v
 sm-fb599d0b07f0,WEST14MV,Melville,3.5,5,32,sonar_confirmed,-3416.8,-2513.9,902.9,2.01,3.1,1.0,,
 sm-5950284d5870,VANC08MV,Melville,5.1,29,32,sonar_confirmed,-2307.7,-2000.8,306.9,0.68,3.2,1.0,,
 sm-a502f681a9f0,RP15SU83,NOAA Ship SURVEYOR (S132),6.2,36,15,sonar_confirmed,-2870.7,-2079.2,791.5,1.76,3.7,1.0,,
-sm-2502eef8bd4a,RC2506,Robert D. Conrad,6.5,29,11,no_data,,,,,,,,empty grid
+sm-2502eef8bd4a,RC2506,Robert D. Conrad,6.5,29,15,sonar_confirmed,-3432.3,-2157.1,1275.2,1.59,6.4,1.0,,
 sm-71c0f8791775,BONZ02WT,Thomas Washington,6.6,9,11,sonar_confirmed,-1469.6,-437.4,1032.2,1.66,5.1,1.0,,
-sm-cd769163c6d7,B00022,NOAA Ship SURVEYOR (S132),6.5,28,11,no_data,,,,,,,,empty grid
+sm-cd769163c6d7,B00022,NOAA Ship SURVEYOR (S132),6.5,28,15,sonar_confirmed,-1634.1,-1133.4,500.7,1.06,7.8,1.0,,
 sm-9d0ac3041f44,SOJN04MV,Melville,9.1,34,32,rejected_shape,-4599.0,-3873.0,726.0,1.61,12.8,1.0,,peak offset > 0.08 deg
 sm-014cdc537457,SOJN04MV,Melville,5.3,34,32,sonar_confirmed,-3626.8,-2568.0,1058.8,2.35,2.8,1.0,,
 sm-f4aeb5eaa553,AVON09MV,Melville,7.1,26,32,sonar_confirmed,-2046.5,-1202.3,844.2,1.88,5.3,1.0,,
@@ -44,7 +44,7 @@ sm-c18c442f7ce0,AII4L2,Atlantis II,14.1,64,15,sonar_confirmed,-5375.4,-4508.4,86
 sm-541b32c53c2c,AMLR94,NOAA Ship SURVEYOR (S132),5.9,78,11,no_data,,,,,,,,empty grid
 sm-c303164c8f37,AMLR94,NOAA Ship SURVEYOR (S132),10.7,78,11,no_data,,,,,,,,empty grid
 sm-af41045f4a38,EW9606,Maurice Ewing,14.1,36,11,no_data,,,,,,,,empty grid
-sm-377a3a49e555,EW9101,Maurice Ewing,12.7,58,11,no_data,,,,,,,,empty grid
+sm-377a3a49e555,EW9101,Maurice Ewing,12.7,58,25,no_data,,,,,,,"ValueError(""could not convert string 'grd2xyz' to float64 at row 0, column 1."")",
 sm-d70c67aaa679,AMLR92T,NOAA Ship SURVEYOR (S132),13.9,73,11,no_data,,,,,,,,empty grid
 sm-d684b7f4842f,WEST14MV,Melville,11.6,5,32,sonar_confirmed,-3211.9,-2606.4,605.6,1.35,2.4,1.0,,
 sm-401a98c4be61,RC2511,Robert D. Conrad,11.8,30,11,no_data,,,,,,,,empty grid
