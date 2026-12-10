@@ -141,7 +141,20 @@ The remaining 56 are mostly genuine coverage gaps: 35 empty grids and 21 with
 fewer than 10 soundings within 15 km.
 
 The five new confirmations still need sediment, plate, and name context before
-they can join the 35-candidate review set.
+they can join the 35-candidate review set. A gap/plate/sediment/relief screen
+of all 25 gives 14 that pass; 10 are already in the review set, and 4 are new
+candidates pending the GEBCO name check:
+
+| Feature | Relief | SUDST gap | Plate | Sediment |
+|---|---:|---:|---:|---:|
+| `sm-71c0f8791775` | 1,032 m | 38 km | 284 km | 228 m |
+| `sm-c18c442f7ce0` | 867 m | 40 km | 882 km | 166 m |
+| `sm-4aa6062a8e68` | 602 m | 81 km | 221 km | 249 m |
+| `sm-055020ce7423` | 319 m | 30 km | 56 km | 114 m |
+
+If all four pass the name check, the review set grows from 35 to 39, not to
+45–50. The extra yield is smaller than the earlier projection because most new
+confirmations sit near plate boundaries or under thick sediment.
 
 A broader pass over 122 candidates in 96 surveys is running with a 60-file and
 700 MB cap per survey. Large surveys above that cap still need a targeted
