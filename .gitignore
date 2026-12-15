@@ -47,3 +47,6 @@ data/candidates/*.jsonl
 data/labels/sheets/
 data/labels/sonar_sheets/
 data/review/
+
+# R2R navigation products (large)
+data/r2r_nav/

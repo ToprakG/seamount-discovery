@@ -1,0 +1,174 @@
+feature_id,survey,cruise,priority,has_nav,nav_fileset,nav_size,nav_url,ncei_url
+sm-eca7b64fb293,1612,YK1999,1.841,False,,,,
+sm-d344d3e6659c,4341,AT03L46,1.68,False,,,,
+sm-972e6bcb9ebd,2195,NT05-03,1.575,False,,,,
+sm-1a958dff1e47,2592,AT15-31,1.56,True,620465,188.9 MB,https://service.rvdata.us/data/cruise/AT15-31/fileset/620465,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/AT15-31_620465_r2rnav/
+sm-c9300dae79d4,213,FK007,1.548,True,603184,126.1 MB,https://service.rvdata.us/data/cruise/FK007/fileset/603184,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/FK007_603184_r2rnav/
+sm-2aea148be0cd,4236,MGL1701,1.507,True,603741,253.2 MB,https://service.rvdata.us/data/cruise/MGL1701/fileset/603741,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MGL1701_603741_r2rnav/
+sm-bc156bd4f771,2154,Zone3,1.506,False,,,,
+sm-e860f5966372,2874,MGLN31MV,1.504,True,603763,135.0 MB,https://service.rvdata.us/data/cruise/MGLN31MV/fileset/603763,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MGLN31MV_603763_r2rnav/
+sm-5ee7ed97a748,1827,EW0109,1.481,False,,,,
+sm-3d99b75fb6f3,2888,NBP9507,1.459,False,,,,
+sm-58f0ee6828a7,2592,AT15-31,1.455,True,620465,188.9 MB,https://service.rvdata.us/data/cruise/AT15-31/fileset/620465,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/AT15-31_620465_r2rnav/
+sm-88b56d6f937f,397,AT20,1.442,False,,,,
+sm-9655ac4d1ded,3378,NBP1305,1.43,False,,,,
+sm-dcc253c3c8b0,1827,EW0109,1.404,False,,,,
+sm-03b3cc02c161,3690,EQT190013,1.365,False,,,,
+sm-977f70c44ea5,785,AT42-01,1.363,True,607854,153.2 MB,https://service.rvdata.us/data/cruise/AT42-01/fileset/607854,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/AT42-01_607854_r2rnav/
+sm-e9337826bbcb,1827,EW0109,1.332,False,,,,
+sm-cc12406e878c,2571,KN204-02,1.308,True,603627,2.2 MB,https://service.rvdata.us/data/cruise/KN204-02/fileset/603627,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN204-02_603627_r2rnav/
+sm-a30b73dfa36c,3079,RR1313,1.282,True,608330,142.3 MB,https://service.rvdata.us/data/cruise/RR1313/fileset/608330,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1313_608330_r2rnav/
+sm-632a3f3c6d8e,1521,GENE03RR,1.265,False,,,,
+sm-076c7123be74,809,FK200126,1.26,True,610431,210.5 MB,https://service.rvdata.us/data/cruise/FK200126/fileset/610431,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/FK200126_610431_r2rnav/
+sm-8ecb84392974,4484,NBP1808,1.257,False,,,,
+sm-b5121868484b,1521,GENE03RR,1.243,False,,,,
+sm-bf7d9072fd44,1989,EW0210,1.239,False,,,,
+sm-f836c3178fe1,4983,NBP2303,1.221,True,619925,242.2 MB,https://service.rvdata.us/data/cruise/NBP2303/fileset/619925,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/NBP2303_619925_r2rnav/
+sm-fc215fa4ddb3,3265,KM0419,1.214,False,,,,
+sm-719135992475,2498,610710_p_100,1.211,False,,,,
+sm-113a558dd753,2592,AT15-31,1.203,True,620465,188.9 MB,https://service.rvdata.us/data/cruise/AT15-31/fileset/620465,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/AT15-31_620465_r2rnav/
+sm-ae637cd49ad3,2534,KN192-05,1.184,False,,,,
+sm-5bd5237b3417,3380,NBP1103,1.182,False,,,,
+sm-e90a73f1bd29,1827,EW0109,1.166,False,,,,
+sm-bd696a927167,4844,TAN2206,1.164,False,,,,
+sm-ce5b1fb475ee,1703,CNTL13RR,1.163,False,,,,
+sm-e209c04eeb5c,3079,RR1313,1.156,True,608330,142.3 MB,https://service.rvdata.us/data/cruise/RR1313/fileset/608330,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1313_608330_r2rnav/
+sm-76dc45a49312,807,AT40-03,1.15,True,607852,221.2 MB,https://service.rvdata.us/data/cruise/AT40-03/fileset/607852,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/AT40-03_607852_r2rnav/
+sm-16f4f3eff564,1654,EW0306,1.137,False,,,,
+sm-66d2ec103345,3749,TN350,1.134,True,608728,101.4 MB,https://service.rvdata.us/data/cruise/TN350/fileset/608728,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/TN350_608728_r2rnav/
+sm-587fc08d204f,3690,EQT190013,1.106,False,,,,
+sm-c6468861fa4c,2419,KNOX05RR,1.103,True,603669,211.1 MB,https://service.rvdata.us/data/cruise/KNOX05RR/fileset/603669,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KNOX05RR_603669_r2rnav/
+sm-d34794c715f6,2491,MGL1206,1.101,True,603701,167.1 MB,https://service.rvdata.us/data/cruise/MGL1206/fileset/603701,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MGL1206_603701_r2rnav/
+sm-18a3de8bbdb7,2146,ZHNG02RR,1.101,True,604891,259.0 MB,https://service.rvdata.us/data/cruise/ZHNG02RR/fileset/604891,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/ZHNG02RR_604891_r2rnav/
+sm-cc5f153a3da0,1989,EW0210,1.1,False,,,,
+sm-1840a17a50c6,3681,MSM88,1.1,False,,,,
+sm-b9c61003436f,1427,KN154,1.098,False,,,,
+sm-eb016873c222,4594,RR1515,1.098,True,604212,165.9 MB,https://service.rvdata.us/data/cruise/RR1515/fileset/604212,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1515_604212_r2rnav/
+sm-dc9872465c62,3743,RR1816,1.089,True,608490,57.2 MB,https://service.rvdata.us/data/cruise/RR1816/fileset/608490,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1816_608490_r2rnav/
+sm-35ae637bdb9a,1830,EW0113,1.065,False,,,,
+sm-10c2325e36a0,3228,NBP1403,1.062,False,,,,
+sm-50a9e06be596,1964,NBP0207,1.06,False,,,,
+sm-3a7b2a25e6e2,3468,RR1604,1.058,True,604216,214.2 MB,https://service.rvdata.us/data/cruise/RR1604/fileset/604216,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1604_604216_r2rnav/
+sm-0b2f1f221981,2146,ZHNG02RR,1.057,True,604891,259.0 MB,https://service.rvdata.us/data/cruise/ZHNG02RR/fileset/604891,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/ZHNG02RR_604891_r2rnav/
+sm-3b8565ca6579,2195,NT05-03,1.052,False,,,,
+sm-e284689a6506,1435,KN161L06,1.051,False,,,,
+sm-4f5ddd0199ab,1964,NBP0207,1.037,False,,,,
+sm-728081791529,2360,MV1001,1.035,True,608081,216.0 MB,https://service.rvdata.us/data/cruise/MV1001/fileset/608081,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV1001_608081_r2rnav/
+sm-d610db377f93,3344,ZHNG03RR,1.028,True,604892,171.4 MB,https://service.rvdata.us/data/cruise/ZHNG03RR/fileset/604892,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/ZHNG03RR_604892_r2rnav/
+sm-afd330dc6e75,1419,KN145L16,1.026,False,,,,
+sm-2d9e15a65098,1427,KN154,1.026,False,,,,
+sm-08b2de5c86b1,1706,DELV02RR,1.023,False,,,,
+sm-c0fd6923f850,2473,AT21-03,1.021,True,602871,4.2 MB,https://service.rvdata.us/data/cruise/AT21-03/fileset/602871,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/AT21-03_602871_r2rnav/
+sm-02b3c78e90af,3038,KN223,1.016,True,603663,244.7 MB,https://service.rvdata.us/data/cruise/KN223/fileset/603663,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN223_603663_r2rnav/
+sm-58d11f3c3fa2,3038,KN223,1.008,True,603663,244.7 MB,https://service.rvdata.us/data/cruise/KN223/fileset/603663,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN223_603663_r2rnav/
+sm-ad2385422ed9,2668,RR0901,1.006,True,608277,254.5 MB,https://service.rvdata.us/data/cruise/RR0901/fileset/608277,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR0901_608277_r2rnav/
+sm-df2e45e66d1a,3293,TN272,0.987,True,604645,53.7 MB,https://service.rvdata.us/data/cruise/TN272/fileset/604645,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/TN272_604645_r2rnav/
+sm-1838f395fdd6,4235,MGL1602,0.987,True,603738,155.6 MB,https://service.rvdata.us/data/cruise/MGL1602/fileset/603738,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MGL1602_603738_r2rnav/
+sm-21117c788407,2255,NBP0506,0.982,False,,,,
+sm-9983896c67af,2352,KM0625,0.969,False,,,,
+sm-45268cc865ea,2580,KN200-06,0.961,True,603618,5.4 MB,https://service.rvdata.us/data/cruise/KN200-06/fileset/603618,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN200-06_603618_r2rnav/
+sm-9778d95b9005,1989,EW0210,0.959,False,,,,
+sm-4605aa6c769b,1435,KN161L06,0.957,False,,,,
+sm-5b44b2d58ce1,3280,2006_Amundsen,0.951,False,,,,
+sm-bd7fb07c1aab,3824,KM0418,0.949,False,,,,
+sm-54fde5f2ea8b,3755,KN209-02,0.949,True,603636,4.8 MB,https://service.rvdata.us/data/cruise/KN209-02/fileset/603636,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN209-02_603636_r2rnav/
+sm-851756e5c16a,1521,GENE03RR,0.948,False,,,,
+sm-05c0f00cd00a,4952,NA154,0.948,False,,,,
+sm-759ca91693cc,3840,KM1609,0.946,True,607171,453.4 MB,https://service.rvdata.us/data/cruise/KM1609/fileset/607171,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KM1609_607171_r2rnav/
+sm-838c2514aea7,3228,NBP1403,0.94,False,,,,
+sm-a5caacd94bab,1827,EW0109,0.94,False,,,,
+sm-cd81b74554d4,3840,KM1609,0.937,True,607171,453.4 MB,https://service.rvdata.us/data/cruise/KM1609/fileset/607171,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KM1609_607171_r2rnav/
+sm-96a7661e386a,1466,NBP9707,0.934,False,,,,
+sm-70d16d4cc4ab,4336,KN162L09,0.933,False,,,,
+sm-add8d61ca607,1768,EW0114,0.921,False,,,,
+sm-f997b3a9847f,2107,CNTL09RR,0.92,False,,,,
+sm-50ecae9a1c1f,1827,EW0109,0.916,False,,,,
+sm-001303975c61,3038,KN223,0.915,True,603663,244.7 MB,https://service.rvdata.us/data/cruise/KN223/fileset/603663,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN223_603663_r2rnav/
+sm-58d68e6c02fb,2606,KM0805,0.911,True,620187,68.5 MB,https://service.rvdata.us/data/cruise/KM0805/fileset/620187,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KM0805_620187_r2rnav/
+sm-db40b3ddb6a7,3298,NBP1408,0.909,False,,,,
+sm-c43aac780858,3749,TN350,0.906,True,608728,101.4 MB,https://service.rvdata.us/data/cruise/TN350/fileset/608728,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/TN350_608728_r2rnav/
+sm-8204f755bcc9,1565,SO108,0.899,False,,,,
+sm-02c6422a54f0,2996,RR1504,0.893,True,604201,34.5 MB,https://service.rvdata.us/data/cruise/RR1504/fileset/604201,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1504_604201_r2rnav/
+sm-115298e81899,3137,MV1305,0.89,True,608124,230.6 MB,https://service.rvdata.us/data/cruise/MV1305/fileset/608124,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV1305_608124_r2rnav/
+sm-d43bbccb8e51,2874,MGLN31MV,0.877,True,603763,135.0 MB,https://service.rvdata.us/data/cruise/MGLN31MV/fileset/603763,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MGLN31MV_603763_r2rnav/
+sm-00d86b8df0ab,3380,NBP1103,0.87,False,,,,
+sm-4e9ee611db98,2560,KN200-02,0.851,True,603614,6.4 MB,https://service.rvdata.us/data/cruise/KN200-02/fileset/603614,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN200-02_603614_r2rnav/
+sm-a92f71332620,1520,KIWI05RR,0.85,False,,,,
+sm-5122b5b17826,3681,MSM88,0.847,False,,,,
+sm-d900fff161b5,4882,NA176,0.847,True,616464,261.4 MB,https://service.rvdata.us/data/cruise/NA176/fileset/616464,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/NA176_616464_r2rnav/
+sm-be0ab22b84f0,1445,KN145L18,0.838,False,,,,
+sm-3dce671c4bdf,3185,MV1101,0.836,True,608096,214.2 MB,https://service.rvdata.us/data/cruise/MV1101/fileset/608096,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV1101_608096_r2rnav/
+sm-075d44a91cc3,1692,DRFT08RR,0.822,False,,,,
+sm-bfdb0f4bb028,1427,KN154,0.808,False,,,,
+sm-626e84188646,4904,TAN2412,0.797,False,,,,
+sm-c654612ac958,1679,NBP0304,0.796,False,,,,
+sm-bce3dbaf4088,4603,NBP1511,0.788,False,,,,
+sm-315f60013471,2588,KM0703,0.774,False,,,,
+sm-ee794e7f1421,3344,ZHNG03RR,0.768,True,604892,171.4 MB,https://service.rvdata.us/data/cruise/ZHNG03RR/fileset/604892,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/ZHNG03RR_604892_r2rnav/
+sm-f38edd95c6cb,1938,KNOX18RR,0.763,True,603677,197.0 MB,https://service.rvdata.us/data/cruise/KNOX18RR/fileset/603677,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KNOX18RR_603677_r2rnav/
+sm-2b7b85f7064f,2298,MV0911,0.752,True,608080,269.4 MB,https://service.rvdata.us/data/cruise/MV0911/fileset/608080,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV0911_608080_r2rnav/
+sm-f8c08acd0878,4717,NA138,0.749,True,614438,254.5 MB,https://service.rvdata.us/data/cruise/NA138/fileset/614438,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/NA138_614438_r2rnav/
+sm-b36e6e5a4f6f,3382,NBP1107,0.738,False,,,,
+sm-58f8593d5cff,2318,RB0302,0.712,False,,,,
+sm-ecc14e523c1b,2782,KM0507,0.704,False,,,,
+sm-5cacd5b248f7,2280,NBP0606,0.703,False,,,,
+sm-794f555d2d68,2395,MV0905,0.699,True,608075,38.7 MB,https://service.rvdata.us/data/cruise/MV0905/fileset/608075,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV0905_608075_r2rnav/
+sm-2fa9ca0e87b4,2973,KN210-04,0.697,True,603640,291.8 MB,https://service.rvdata.us/data/cruise/KN210-04/fileset/603640,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN210-04_603640_r2rnav/
+sm-207a46611bac,677,NA110,0.694,True,609098,200.9 MB,https://service.rvdata.us/data/cruise/NA110/fileset/609098,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/NA110_609098_r2rnav/
+sm-eec78ca04458,1419,KN145L16,0.692,False,,,,
+sm-daf51bcb46ac,1907,COOK07MV,0.674,False,,,,
+sm-f24054a20f33,810,FK200802,0.674,True,610437,196.5 MB,https://service.rvdata.us/data/cruise/FK200802/fileset/610437,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/FK200802_610437_r2rnav/
+sm-d4d2d91d6ffe,1941,EW0310,0.672,False,,,,
+sm-7d59f8bde008,1706,DELV02RR,0.659,False,,,,
+sm-125f76fa9e9c,171,FK150523,0.653,True,603204,199.7 MB,https://service.rvdata.us/data/cruise/FK150523/fileset/603204,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/FK150523_603204_r2rnav/
+sm-b48f61bf799b,1827,EW0109,0.637,False,,,,
+sm-a020442033f4,1521,GENE03RR,0.631,False,,,,
+sm-5243a8ca9f68,4904,TAN2412,0.597,False,,,,
+sm-98491998215e,3582,NBP0805,0.593,False,,,,
+sm-167218daaec3,1768,EW0114,0.587,False,,,,
+sm-93555be54e6a,4614,TN377,0.585,True,610730,121.0 MB,https://service.rvdata.us/data/cruise/TN377/fileset/610730,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/TN377_610730_r2rnav/
+sm-ddb88ed652d1,3840,KM1609,0.584,True,607171,453.4 MB,https://service.rvdata.us/data/cruise/KM1609/fileset/607171,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KM1609_607171_r2rnav/
+sm-1393c0b1e027,1967,HLY0001,0.577,False,,,,
+sm-6b0b95776074,3186,MV1203,0.576,True,603775,287.0 MB,https://service.rvdata.us/data/cruise/MV1203/fileset/603775,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV1203_603775_r2rnav/
+sm-4324e24a1ac4,3373,NBP1105,0.559,False,,,,
+sm-1ea9f8ba918f,3755,KN209-02,0.556,True,603636,4.8 MB,https://service.rvdata.us/data/cruise/KN209-02/fileset/603636,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN209-02_603636_r2rnav/
+sm-10cc3421fc82,810,FK200802,0.551,True,610437,196.5 MB,https://service.rvdata.us/data/cruise/FK200802/fileset/610437,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/FK200802_610437_r2rnav/
+sm-6e6aa9662d30,4041,MGL1804,0.547,True,609254,123.0 MB,https://service.rvdata.us/data/cruise/MGL1804/fileset/609254,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MGL1804_609254_r2rnav/
+sm-4435fc723520,1892,EW0201,0.532,False,,,,
+sm-115d98a092d1,3824,KM0418,0.516,False,,,,
+sm-141bfc3e9542,2445,RR1114,0.512,True,604184,154.2 MB,https://service.rvdata.us/data/cruise/RR1114/fileset/604184,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1114_604184_r2rnav/
+sm-cd9945add423,719,AT39-06,0.481,True,607142,160.2 MB,https://service.rvdata.us/data/cruise/AT39-06/fileset/607142,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/AT39-06_607142_r2rnav/
+sm-dc9681512c43,696,FK190726,0.47,True,609112,211.9 MB,https://service.rvdata.us/data/cruise/FK190726/fileset/609112,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/FK190726_609112_r2rnav/
+sm-90e90888d91b,2009,HLY05TE,0.439,True,603226,38.6 MB,https://service.rvdata.us/data/cruise/HLY05TE/fileset/603226,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/HLY05TE_603226_r2rnav/
+sm-92f7ccc6462c,2254,NBP0406,0.43,False,,,,
+sm-34984a6589ee,376,EX1004,0.429,False,,,,
+sm-6cdf764af5bd,3863,RB-20-02,0.41,False,,,,
+sm-0453c9e799e0,2095,COOK04MV,0.403,False,,,,
+sm-ec3ebd64ac67,4990,RR2204,0.4,True,613414,256.6 MB,https://service.rvdata.us/data/cruise/RR2204/fileset/613414,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR2204_613414_r2rnav/
+sm-244e78f92b85,3863,RB-20-02,0.355,False,,,,
+sm-f980d005da0b,2009,HLY05TE,0.341,True,603226,38.6 MB,https://service.rvdata.us/data/cruise/HLY05TE/fileset/603226,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/HLY05TE_603226_r2rnav/
+sm-ae6268763f62,1429,KN151L4,0.338,False,,,,
+sm-8afcc7c6446d,1956,KRUS03RR,0.269,False,,,,
+sm-e534b6241f6d,2397,MV0903,0.241,True,608073,122.6 MB,https://service.rvdata.us/data/cruise/MV0903/fileset/608073,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV0903_608073_r2rnav/
+sm-2de73682af20,2885,HNRO07RR,0.236,False,,,,
+sm-8efef3da71b6,1088,OPRP001,0.231,False,,,,
+sm-84089da67921,3659,MSM12-3,0.203,False,,,,
+sm-873605f4cfc8,3186,MV1203,0.199,True,603775,287.0 MB,https://service.rvdata.us/data/cruise/MV1203/fileset/603775,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV1203_603775_r2rnav/
+sm-c9507ee6b634,3228,NBP1403,0.195,False,,,,
+sm-f01528a92fec,3450,KN209-01,0.175,True,603635,6.5 MB,https://service.rvdata.us/data/cruise/KN209-01/fileset/603635,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KN209-01_603635_r2rnav/
+sm-c40163dd8ab0,3890,RB-21-03,0.167,False,,,,
+sm-1bb8f9bbc4e3,497,RR1706,0.162,True,604225,28.9 MB,https://service.rvdata.us/data/cruise/RR1706/fileset/604225,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1706_604225_r2rnav/
+sm-514c87f461b4,4990,RR2204,0.139,True,613414,256.6 MB,https://service.rvdata.us/data/cruise/RR2204/fileset/613414,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR2204_613414_r2rnav/
+sm-a0f0366f5594,2414,MV1111,0.126,True,603774,120.2 MB,https://service.rvdata.us/data/cruise/MV1111/fileset/603774,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV1111_603774_r2rnav/
+sm-209af0b6414d,3585,TN359,0.121,True,608733,190.8 MB,https://service.rvdata.us/data/cruise/TN359/fileset/608733,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/TN359_608733_r2rnav/
+sm-8bc61ddeb7ed,2352,KM0625,0.12,False,,,,
+sm-03c4bee97ada,2885,HNRO07RR,0.116,False,,,,
+sm-b82f197b6d6f,4989,RR2301,0.108,True,613986,136.8 MB,https://service.rvdata.us/data/cruise/RR2301/fileset/613986,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR2301_613986_r2rnav/
+sm-f699099ebe41,3334,KNOX06RR,0.108,True,603670,293.6 MB,https://service.rvdata.us/data/cruise/KNOX06RR/fileset/603670,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/KNOX06RR_603670_r2rnav/
+sm-d7eaa91b3aaa,1426,KN147L2,0.107,False,,,,
+sm-e1892c045845,1892,EW0201,0.104,False,,,,
+sm-e419581ac4df,2885,HNRO07RR,0.099,False,,,,
+sm-540011243fa2,2406,MV1104,0.096,True,608099,170.3 MB,https://service.rvdata.us/data/cruise/MV1104/fileset/608099,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/MV1104_608099_r2rnav/
+sm-ad31d6c7e407,3152,RR1702,0.094,True,604221,106.8 MB,https://service.rvdata.us/data/cruise/RR1702/fileset/604221,https://www.ncei.noaa.gov/archive/accession/0181416/data/0-data/RR1702_604221_r2rnav/
+sm-1a73e33518b8,1692,DRFT08RR,0.092,False,,,,
+sm-b8c8a8246069,3260,KM0311,0.09,False,,,,

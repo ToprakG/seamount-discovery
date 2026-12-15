@@ -263,6 +263,8 @@ docs/REGIONAL_ARCHIVES.md          Regional archive results
 docs/FINAL_STATUS.md               Final state, audit, blockers
 docs/NEXT_STEPS.md                 Research strategy and prioritized roadmap
 docs/RESEARCH_LOG.md               Experiments, results, and negative findings
+docs/TRANSIT_PROPOSAL.md           Ship / USV transit ask for the 30 pass candidates
+docs/ARCHIVE_NAV_STATUS.md         R2R navigation manifest and swath-archive status
 docs/MB_SYSTEM.md                  MB-System install and 102-lead batch
 frontend/index.html                Single-file live console
 frontend/video.html                Deterministic WebGL animatic
@@ -285,6 +287,8 @@ server/validate_fit.py             Fit validation on 264 audit patches
 server/ranker_experiment.py        Hand score vs logistic ranker
 server/sonar_recenter.py           Sonar-first recovery test (rejected)
 server/mb_mosaic_pass.py           Mosaic-covered queue pass
+server/r2r_nav_manifest.py         R2R navigation manifest for targeted rows
+server/r2r_nav.py                  R2R GeoCSV nav -> per-file positions
 server/regional_archives.py        Regional archive adapters
 server/regional_probe.py           Regional batch runner
 server/regional_measure.py         EMODnet grid measurement
