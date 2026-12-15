@@ -1,0 +1,158 @@
+{
+  "candidates": 29,
+  "with_mgds": 25,
+  "within_20km": 22,
+  "within_50km": 25,
+  "hits": [
+    {
+      "feature_id": "sm-4f96f9803749",
+      "nearest_km": 0.3,
+      "entry": "MV1105",
+      "file": "0554_20110513_033004_melvillep.mb59"
+    },
+    {
+      "feature_id": "sm-70ecc35d9d68",
+      "nearest_km": 0.6,
+      "entry": "GENE03RR",
+      "file": "SIOGDC_GENE03RR_20070726155323615_20070726155323615_sb2100_vf.19970401-0800pp.mb41"
+    },
+    {
+      "feature_id": "sm-2de073b73e80",
+      "nearest_km": 1.1,
+      "entry": "AT37-05",
+      "file": "0020_20161111_015144_Atlantisp.mb59"
+    },
+    {
+      "feature_id": "sm-0df69a98b3be",
+      "nearest_km": 1.6,
+      "entry": "CNTL14RR",
+      "file": "SIOGDC_CNTL14RR_20070726130357087_20070726130357087_0044_20030830_175406pp.mb57"
+    },
+    {
+      "feature_id": "sm-5d1bf660187c",
+      "nearest_km": 1.8,
+      "entry": "MGLN07MV",
+      "file": "SBmrg.2006sep22pp.mb32"
+    },
+    {
+      "feature_id": "sm-1838f395fdd6",
+      "nearest_km": 1.8,
+      "entry": "MGL1602",
+      "file": "0201_20160309_045644_Langsethp.mb59"
+    },
+    {
+      "feature_id": "sm-a06faa6692ee",
+      "nearest_km": 1.8,
+      "entry": "GLOR09MV",
+      "file": "SBfixavg.93aug01p.mb32"
+    },
+    {
+      "feature_id": "sm-16c692cc9006",
+      "nearest_km": 2.3,
+      "entry": "EW9709",
+      "file": "9709hs.d353p.mb71"
+    },
+    {
+      "feature_id": "sm-d450c5742d57",
+      "nearest_km": 2.6,
+      "entry": "NBP0406",
+      "file": "0659_20040825_094729_raw.all"
+    },
+    {
+      "feature_id": "sm-fb599d0b07f0",
+      "nearest_km": 2.7,
+      "entry": "TN320",
+      "file": "0222_20150411_130917_TGTp.mb59"
+    },
+    {
+      "feature_id": "sm-672e6f6de179",
+      "nearest_km": 2.8,
+      "entry": "WEST13MV",
+      "file": "SIOGDC_WEST13MV_20070727133112021_20070727133112021_SBdespike.95jun21.truep.mb32"
+    },
+    {
+      "feature_id": "sm-1c453f5506c3",
+      "nearest_km": 2.9,
+      "entry": "SO201-1b",
+      "file": "0002_20090526_000553_raw.allp.mb57"
+    },
+    {
+      "feature_id": "sm-ebb67ebd2637",
+      "nearest_km": 3.0,
+      "entry": "MGL0808",
+      "file": "0059_20080429_085911_Marcus_G_Langseth.all"
+    },
+    {
+      "feature_id": "sm-c80353c11a5b",
+      "nearest_km": 4.4,
+      "entry": "NA089",
+      "file": "0005_20171005_000452_Nautilus-EM302.gsf"
+    },
+    {
+      "feature_id": "sm-d684b7f4842f",
+      "nearest_km": 6.0,
+      "entry": "NA089",
+      "file": "0002_20171016_191859_Nautilus-EM302.gsf"
+    },
+    {
+      "feature_id": "sm-4a389fce62cb",
+      "nearest_km": 7.9,
+      "entry": "KN172-17",
+      "file": "kn172l17.sb.20030828.rawpp.mb41"
+    },
+    {
+      "feature_id": "sm-cb9d84b7f921",
+      "nearest_km": 8.8,
+      "entry": "RR1610",
+      "file": "1801_20160920_214428_revelle_EM122.gsf"
+    },
+    {
+      "feature_id": "sm-5256dedbc775",
+      "nearest_km": 9.2,
+      "entry": "WEST01MV",
+      "file": "SBdespike.93dec27p.mb32"
+    },
+    {
+      "feature_id": "sm-0fba3de1c34f",
+      "nearest_km": 9.7,
+      "entry": "NA163",
+      "file": "0122_20240803_022200_Nautilus_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-10dff36a221f",
+      "nearest_km": 12.8,
+      "entry": "KM0417",
+      "file": "KMmbb042891729.d01"
+    },
+    {
+      "feature_id": "sm-204d91f48d23",
+      "nearest_km": 16.6,
+      "entry": "NECR02RR",
+      "file": "SIOGDC_NECR02RR_20070727112829125_sb2100_vf.20000819-0700.rbcorrppp.mb41"
+    },
+    {
+      "feature_id": "sm-00f7478069cd",
+      "nearest_km": 17.0,
+      "entry": "GLOR04MV",
+      "file": "SBfixavg.93jan29p.mb32"
+    },
+    {
+      "feature_id": "sm-88a29cc448ae",
+      "nearest_km": 24.2,
+      "entry": "BMRG06MV",
+      "file": "SIOGDC_BMRG06MV_20070726124210015_20070726124210015_SBedit.96feb23.truepp.mb32"
+    },
+    {
+      "feature_id": "sm-633915477111",
+      "nearest_km": 26.3,
+      "entry": "MV1105",
+      "file": "0828_20110519_065627_melvillep.mb59"
+    },
+    {
+      "feature_id": "sm-014cdc537457",
+      "nearest_km": 37.8,
+      "entry": "KNOX06RR",
+      "file": "0502_20070721_113538_raw.mb57"
+    }
+  ]
+}

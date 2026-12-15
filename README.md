@@ -289,6 +289,7 @@ server/sonar_recenter.py           Sonar-first recovery test (rejected)
 server/mb_mosaic_pass.py           Mosaic-covered queue pass
 server/r2r_nav_manifest.py         R2R navigation manifest for targeted rows
 server/r2r_nav.py                  R2R GeoCSV nav -> per-file positions
+server/mgds_adapter.py             MGDS FileServer per-file swath adapter
 server/regional_archives.py        Regional archive adapters
 server/regional_probe.py           Regional batch runner
 server/regional_measure.py         EMODnet grid measurement
