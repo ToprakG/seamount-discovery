@@ -100,13 +100,18 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", default=str(CAND / "review_packet.csv"))
     ap.add_argument("--status", default="pass")
+    ap.add_argument("--filter-col", default="")
+    ap.add_argument("--filter-val", default="")
+    ap.add_argument("--out-prefix", default="mgds_coverage")
     ap.add_argument("--half", type=float, default=0.35)
     ap.add_argument("--workers", type=int, default=6)
     args = ap.parse_args()
 
     rows = []
     for r in csv.DictReader(Path(args.input).open()):
-        if args.status and r.get("status") != args.status:
+        if args.status and "status" in r and r.get("status") != args.status:
+            continue
+        if args.filter_col and r.get(args.filter_col) != args.filter_val:
             continue
         if not r.get("lat") or not r.get("lng"):
             continue
@@ -142,10 +147,10 @@ def main() -> None:
             print(f"  {r['feature_id']} hits={len(hits)} nearest={best['distance_km'] if best else None}", flush=True)
 
     cov.sort(key=lambda c: (c["nearest_km"] is None, c["nearest_km"] or 9e9))
-    with (CAND / "mgds_coverage.csv").open("w", newline="", encoding="utf-8") as fh:
+    with (CAND / f"{args.out_prefix}.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(cov[0]) if cov else [])
         w.writeheader(); w.writerows(cov)
-    with (CAND / "mgds_files.csv").open("w", newline="", encoding="utf-8") as fh:
+    with (CAND / f"{args.out_prefix}_files.csv").open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=list(files[0]) if files else [])
         w.writeheader(); w.writerows(files)
 
@@ -160,7 +165,7 @@ def main() -> None:
             for c in cov if c["MGDS_files"] > 0
         ],
     }
-    (CAND / "mgds_coverage.json").write_text(json.dumps(summary, indent=2) + "\n")
+    (CAND / f"{args.out_prefix}.json").write_text(json.dumps(summary, indent=2) + "\n")
     print(json.dumps({k: v for k, v in summary.items() if k != "hits"}, indent=2))
 
 

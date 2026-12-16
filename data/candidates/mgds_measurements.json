@@ -1,0 +1,55 @@
+{
+  "tested": 3,
+  "confirmed": [
+    "sm-4f96f9803749",
+    "sm-70ecc35d9d68",
+    "sm-2de073b73e80"
+  ],
+  "rows": [
+    {
+      "feature_id": "sm-4f96f9803749",
+      "data_uid": "736540",
+      "entry": "MV1105",
+      "file": "0554_20110513_033004_melvillep.mb59",
+      "mgds_km": "0.3",
+      "ncei_relief_m": "403.2",
+      "ncei_offset_km": "4.5",
+      "height_m": 481.0,
+      "status": "sonar_confirmed",
+      "reason": "",
+      "relief_m": 467.0,
+      "offset_km": 3.8,
+      "valid_fraction": 1.0
+    },
+    {
+      "feature_id": "sm-70ecc35d9d68",
+      "data_uid": "1165726",
+      "entry": "GENE03RR",
+      "file": "SIOGDC_GENE03RR_20070726155323615_20070726155323615_sb2100_vf.19970401-0800pp.mb41",
+      "mgds_km": "0.6",
+      "ncei_relief_m": "523.2",
+      "ncei_offset_km": "2.6",
+      "height_m": 450.0,
+      "status": "sonar_confirmed",
+      "reason": "",
+      "relief_m": 473.9,
+      "offset_km": 2.7,
+      "valid_fraction": 1.0
+    },
+    {
+      "feature_id": "sm-2de073b73e80",
+      "data_uid": "2858204",
+      "entry": "AT37-05",
+      "file": "0020_20161111_015144_Atlantisp.mb59",
+      "mgds_km": "1.1",
+      "ncei_relief_m": "1111.8",
+      "ncei_offset_km": "0.2",
+      "height_m": 450.0,
+      "status": "sonar_confirmed",
+      "reason": "",
+      "relief_m": 1179.1,
+      "offset_km": 0.1,
+      "valid_fraction": 1.0
+    }
+  ]
+}

@@ -22,18 +22,21 @@ Files:
 - `server/r2r_nav.py` — downloads a product, parses the GeoCSV, maps every raw
   file timestamp to a position, and ranks files by distance to the candidate.
 
-Blocker: the R2R download redirects to
-`https://www.ncei.noaa.gov/archive/accession/0181416/...`, which returned HTTP
-503 on 2026-12-16. The manifest and parser are ready; rerun when the archive is
-back:
+Resolved: the R2R download redirects through the NCEI archive and needs a
+cookie jar. With cookies it resolves to an NCEI directory containing GeoCSV
+files (`*_1min.geoCSV`, `*_bestres.geoCSV`). `server/r2r_nav.py` now follows
+the listing, downloads the GeoCSV, and maps raw-file timestamps to positions.
 
-```bash
-PYTHONPATH=src .venv/bin/python -m server.r2r_nav --cruise FK140307 \
-  --fileset 603191 --candidate-lat 18.0 --candidate-lng -160.0
-```
+Live test, `KN204-02` (fileset 603627):
+
+- 16,564 nav points over 11.5 days
+- 376 raw files ranked by distance to `sm-cc12406e878c`
+- nearest file `sb20111218212720.xse.mb94.gz` at **7.1 km**
+- the file was downloaded, format 94 detected, and gridded: 655 m relief,
+  9.1 km offset → rejected shape (the file's edifice is not the candidate)
 
 The 99 rows without R2R navigation are older non-US cruises (JAMSTEC, Scripps
-legacy). They need per-file navigation from the raw files or a direct request.
+legacy). They still need per-file navigation from the raw files or a request.
 
 ## Swath archives checked
 
@@ -79,10 +82,34 @@ Top hits:
 
 Files: `mgds_coverage.csv`, `mgds_files.csv`, `mgds_coverage.json`.
 
-Blocker: the FileDownloadServer redirects to
-`api.marine-geo.org/tools/search/download_file_service.php?...`, which returned
-HTTP 404 for the tested UID (736540). The coverage manifest is usable now; the
-measurement step waits on a working download path.
+Resolved: the working download is a POST to
+`https://api.marine-geo.org/services/download/download_accept.php` with
+`client=DataLink`, `force_download=1`, `data_uids=<uid>`, `purpose=Research`.
+It returns a tar with the `.mb*.gz` file. `server/mgds_measure.py` downloads,
+decompresses, grids with MB-System, and measures.
+
+Three nearest candidates were independently replicated:
+
+| Feature | MGDS survey | MGDS relief / offset | NCEI relief / offset | Result |
+|---|---|---|---:|---|
+| `sm-4f96f9803749` | MV1105 | 467 m / 3.8 km | 403 m / 4.5 km | **confirmed** |
+| `sm-70ecc35d9d68` | GENE03RR | 474 m / 2.7 km | 523 m / 2.6 km | **confirmed** |
+| `sm-2de073b73e80` | AT37-05 | 1,179 m / 0.1 km | 1,112 m / 0.2 km | **confirmed** |
+
+Files: `data/candidates/mgds_measurements.csv/.json`.
+
+The same adapter over the **173 targeted rows** found:
+
+| Metric | Count |
+|---|---:|
+| Targeted rows | 173 |
+| With MGDS MBSystem files | **154** |
+| Nearest file within 20 km | **114** |
+| Nearest file within 50 km | 141 |
+
+Files: `mgds_targeted_coverage.csv`, `mgds_targeted_files.csv`,
+`mgds_targeted_coverage.json`. The `.mb59` and `.mb94` formats were added to
+the detector.
 
 ## Ship / USV ask
 

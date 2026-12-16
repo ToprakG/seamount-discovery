@@ -1,0 +1,4 @@
+feature_id,data_uid,entry,file,mgds_km,ncei_relief_m,ncei_offset_km,height_m,status,reason,relief_m,offset_km,valid_fraction
+sm-4f96f9803749,736540,MV1105,0554_20110513_033004_melvillep.mb59,0.3,403.2,4.5,481.0,sonar_confirmed,,467.0,3.8,1.0
+sm-70ecc35d9d68,1165726,GENE03RR,SIOGDC_GENE03RR_20070726155323615_20070726155323615_sb2100_vf.19970401-0800pp.mb41,0.6,523.2,2.6,450.0,sonar_confirmed,,473.9,2.7,1.0
+sm-2de073b73e80,2858204,AT37-05,0020_20161111_015144_Atlantisp.mb59,1.1,1111.8,0.2,450.0,sonar_confirmed,,1179.1,0.1,1.0

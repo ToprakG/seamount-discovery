@@ -50,3 +50,6 @@ data/review/
 
 # R2R navigation products (large)
 data/r2r_nav/
+
+# MGDS downloaded swaths
+data/mgds/

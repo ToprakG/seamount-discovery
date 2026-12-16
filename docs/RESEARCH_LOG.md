@@ -101,12 +101,35 @@ mosaic leftovers were rejected shapes; no new confirmations.
 Files: `server/mb_batch.py`, `build_raw_queue.py`, `mb_mosaic_pass.py`,
 `raw_queue_v2.csv`.
 
+## 6. MGDS independent replication — accepted (2026-12-16)
+
+The MGDS FileServer exposes per-file MBSystem records with start/stop
+coordinates. Downloading the nearest file for three passing candidates and
+re-measuring them gives a second, independent survey:
+
+| Feature | MGDS survey | MGDS relief / offset | NCEI relief / offset |
+|---|---|---|---:|
+| `sm-4f96f9803749` | MV1105 | 467 m / 3.8 km | 403 m / 4.5 km |
+| `sm-70ecc35d9d68` | GENE03RR | 474 m / 2.7 km | 523 m / 2.6 km |
+| `sm-2de073b73e80` | AT37-05 | 1,179 m / 0.1 km | 1,112 m / 0.2 km |
+
+Relief agrees within ~10–15%, offsets within 1 km. These three candidates are
+now **independently replicated** (still not expert-confirmed). The same adapter
+covers 154 of the 173 targeted rows (114 within 20 km), and R2R navigation now
+maps raw files to positions for the 74 targeted rows with R2R nav products.
+
+Files: `server/mgds_adapter.py`, `server/mgds_measure.py`,
+`mgds_measurements.csv`, `mgds_targeted_coverage.csv`.
+
+
 ## Bottom line
 
 The binding constraint is sonar coverage, not detection or ranking. With direct
 coverage on 17.6% of the ocean pool, the defensible expectation is ~48
-verifiable candidates. The review set is 36 (30 pass the radius rule, 6 reject).
-No new discovery is justified by the current data.
+verifiable candidates. The review set is 36 (30 pass the radius rule, 6
+reject). Three of the 30 are now independently replicated by MGDS surveys
+(`sm-4f96f9803749`, `sm-70ecc35d9d68`, `sm-2de073b73e80`). No expert-confirmed
+discovery is justified yet.
 
 The most valuable next step is not another model. It is more independent sonar:
 a targeted pull with per-file navigation, or a ship/USV transit over the top

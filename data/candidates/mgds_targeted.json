@@ -1,0 +1,932 @@
+{
+  "candidates": 173,
+  "with_mgds": 154,
+  "within_20km": 114,
+  "within_50km": 141,
+  "hits": [
+    {
+      "feature_id": "sm-e284689a6506",
+      "nearest_km": 0.1,
+      "entry": "KN161-06",
+      "file": "sb200004071626pp.mb41"
+    },
+    {
+      "feature_id": "sm-21117c788407",
+      "nearest_km": 0.1,
+      "entry": "NBP0506",
+      "file": "0266_20050807_120111_raw.all"
+    },
+    {
+      "feature_id": "sm-f24054a20f33",
+      "nearest_km": 0.1,
+      "entry": "FK200930",
+      "file": "0037_20201001_124018_FK200429_EM302_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-c9300dae79d4",
+      "nearest_km": 0.2,
+      "entry": "FK007",
+      "file": "0127_20130318_204811_FK007_EM710p.mb59"
+    },
+    {
+      "feature_id": "sm-54fde5f2ea8b",
+      "nearest_km": 0.2,
+      "entry": "KN209-02",
+      "file": "sb20121103225522p.mb94"
+    },
+    {
+      "feature_id": "sm-8ecb84392974",
+      "nearest_km": 0.3,
+      "entry": "NBP1808",
+      "file": "0104_20181026_124315_NBP1808.all"
+    },
+    {
+      "feature_id": "sm-10cc3421fc82",
+      "nearest_km": 0.3,
+      "entry": "FK200429",
+      "file": "0121_20200510_231332_FK200429_EM302_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-cc5f153a3da0",
+      "nearest_km": 0.4,
+      "entry": "DANA07RR",
+      "file": "0013_20040321_141455_raw.all"
+    },
+    {
+      "feature_id": "sm-9778d95b9005",
+      "nearest_km": 0.4,
+      "entry": "AT15-31",
+      "file": "sb200805021625p.mb41"
+    },
+    {
+      "feature_id": "sm-92f7ccc6462c",
+      "nearest_km": 0.4,
+      "entry": "NBP0406",
+      "file": "0245_20040808_110013p.mb57"
+    },
+    {
+      "feature_id": "sm-8204f755bcc9",
+      "nearest_km": 0.5,
+      "entry": "TN279",
+      "file": "0197_20120428_234028_TGTp.mb59"
+    },
+    {
+      "feature_id": "sm-d344d3e6659c",
+      "nearest_km": 0.7,
+      "entry": "AT03-46",
+      "file": "sb200001200809.mb41"
+    },
+    {
+      "feature_id": "sm-cc12406e878c",
+      "nearest_km": 0.7,
+      "entry": "KN204-02",
+      "file": "sb20111218204853p.mb94"
+    },
+    {
+      "feature_id": "sm-851756e5c16a",
+      "nearest_km": 0.7,
+      "entry": "GENE03RR",
+      "file": "SIOGDC_GENE03RR_20070726154847150_20070726154847150_sb2100_vf.19970305-1800pp.mb41"
+    },
+    {
+      "feature_id": "sm-daf51bcb46ac",
+      "nearest_km": 0.7,
+      "entry": "FK161129",
+      "file": "0077_20161130_092658_FK161129_EM302p.mb59"
+    },
+    {
+      "feature_id": "sm-88b56d6f937f",
+      "nearest_km": 0.8,
+      "entry": "AT20",
+      "file": "0518_20120416_221905_Atlantisp.mb59"
+    },
+    {
+      "feature_id": "sm-bce3dbaf4088",
+      "nearest_km": 0.8,
+      "entry": "NBP1511",
+      "file": "0225_20151229_191357_NBP1511.all"
+    },
+    {
+      "feature_id": "sm-db40b3ddb6a7",
+      "nearest_km": 0.9,
+      "entry": "NBP1408",
+      "file": "0493_20141017_160509_NBP.all"
+    },
+    {
+      "feature_id": "sm-ee794e7f1421",
+      "nearest_km": 0.9,
+      "entry": "ZHNG03RR",
+      "file": "0524_20050324_193205_raw.allp.mb57"
+    },
+    {
+      "feature_id": "sm-50ecae9a1c1f",
+      "nearest_km": 1.1,
+      "entry": "RC2507",
+      "file": "cb84jul02.r00p.mb15"
+    },
+    {
+      "feature_id": "sm-e860f5966372",
+      "nearest_km": 1.3,
+      "entry": "MGLN31MV",
+      "file": "0014_20080110_024918_melville.allp.mb57"
+    },
+    {
+      "feature_id": "sm-076c7123be74",
+      "nearest_km": 1.3,
+      "entry": "FK200126",
+      "file": "0055_20200127_145825_FK200126_EM302_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-113a558dd753",
+      "nearest_km": 1.3,
+      "entry": "MOCE05MV",
+      "file": "SBunflagfixavg.99oct12.tadjp.mb32"
+    },
+    {
+      "feature_id": "sm-ce5b1fb475ee",
+      "nearest_km": 1.5,
+      "entry": "FK140502",
+      "file": "fkmba14150185652.d01"
+    },
+    {
+      "feature_id": "sm-838c2514aea7",
+      "nearest_km": 1.7,
+      "entry": "NBP1403",
+      "file": "0730_20140419_053557_raw.all"
+    },
+    {
+      "feature_id": "sm-d900fff161b5",
+      "nearest_km": 1.7,
+      "entry": "NA176",
+      "file": "0241_20251011_161051_Nautilus.gsf"
+    },
+    {
+      "feature_id": "sm-c9507ee6b634",
+      "nearest_km": 1.7,
+      "entry": "RS9401",
+      "file": "mr1940270000.bnt"
+    },
+    {
+      "feature_id": "sm-977f70c44ea5",
+      "nearest_km": 1.8,
+      "entry": "KN180-02",
+      "file": "kn180l02.sb.20041212.rawpp.mb41"
+    },
+    {
+      "feature_id": "sm-1838f395fdd6",
+      "nearest_km": 1.8,
+      "entry": "MGL1602",
+      "file": "0201_20160309_045644_Langsethp.mb59"
+    },
+    {
+      "feature_id": "sm-bf7d9072fd44",
+      "nearest_km": 1.9,
+      "entry": "DANA07RR",
+      "file": "0022_20040321_223019_raw.all"
+    },
+    {
+      "feature_id": "sm-1a958dff1e47",
+      "nearest_km": 2.2,
+      "entry": "FK210922",
+      "file": "0153_20211011_041120_FK210922_EM302p.mb59"
+    },
+    {
+      "feature_id": "sm-728081791529",
+      "nearest_km": 2.2,
+      "entry": "MV1001",
+      "file": "0016_20100106_103846_melvillep.mb59"
+    },
+    {
+      "feature_id": "sm-9655ac4d1ded",
+      "nearest_km": 2.4,
+      "entry": "KN182-08",
+      "file": "kn182l08.sb.20051014.rawp.mb41"
+    },
+    {
+      "feature_id": "sm-001303975c61",
+      "nearest_km": 2.4,
+      "entry": "KN223",
+      "file": "sb20141101052547p.mb94"
+    },
+    {
+      "feature_id": "sm-9983896c67af",
+      "nearest_km": 2.5,
+      "entry": "KM0625",
+      "file": "em120-244-010223-0113.mb56p.mb57"
+    },
+    {
+      "feature_id": "sm-2fa9ca0e87b4",
+      "nearest_km": 2.5,
+      "entry": "KN210-04",
+      "file": "sb20130411232703p.mb94"
+    },
+    {
+      "feature_id": "sm-eb016873c222",
+      "nearest_km": 2.6,
+      "entry": "RR1515",
+      "file": "1261_20151107_053821_revellep.mb59"
+    },
+    {
+      "feature_id": "sm-eec78ca04458",
+      "nearest_km": 2.7,
+      "entry": "KN145-16",
+      "file": "swi9624.m41"
+    },
+    {
+      "feature_id": "sm-a5caacd94bab",
+      "nearest_km": 2.8,
+      "entry": "RC2507",
+      "file": "cb84may25.r00p.mb15"
+    },
+    {
+      "feature_id": "sm-0b2f1f221981",
+      "nearest_km": 2.9,
+      "entry": "ZHNG02RR",
+      "file": "SIOGDC_ZHNG02RR_20070727133603409_20070727133603409_0032_20050113_074527pppp.mb57"
+    },
+    {
+      "feature_id": "sm-f01528a92fec",
+      "nearest_km": 2.9,
+      "entry": "KN209-01",
+      "file": "sb20121005124857p.mb94"
+    },
+    {
+      "feature_id": "sm-3d99b75fb6f3",
+      "nearest_km": 3.1,
+      "entry": "EW9101",
+      "file": "hs91_048.r00p.mb25"
+    },
+    {
+      "feature_id": "sm-719135992475",
+      "nearest_km": 3.1,
+      "entry": "610710_p_100",
+      "file": "61mbo10307_p_100.d18.mb121"
+    },
+    {
+      "feature_id": "sm-794f555d2d68",
+      "nearest_km": 3.1,
+      "entry": "MGL0908",
+      "file": "0857_20090712_160416_Langsethp.mb59"
+    },
+    {
+      "feature_id": "sm-afd330dc6e75",
+      "nearest_km": 3.2,
+      "entry": "KNOX14RR",
+      "file": "0369_20080219_131046_raw.allp.mb57"
+    },
+    {
+      "feature_id": "sm-d610db377f93",
+      "nearest_km": 3.2,
+      "entry": "RR1001",
+      "file": "0003_20100113_082232_RV_Revellep.mb59"
+    },
+    {
+      "feature_id": "sm-1ea9f8ba918f",
+      "nearest_km": 3.2,
+      "entry": "KN209-02",
+      "file": "sb20121102072642p.mb94"
+    },
+    {
+      "feature_id": "sm-90e90888d91b",
+      "nearest_km": 3.3,
+      "entry": "DY129",
+      "file": "1422_20210117_082238_discoveryp.mb59"
+    },
+    {
+      "feature_id": "sm-f38edd95c6cb",
+      "nearest_km": 3.4,
+      "entry": "KN200-06",
+      "file": "sb20110605045057p.mb94"
+    },
+    {
+      "feature_id": "sm-58f0ee6828a7",
+      "nearest_km": 3.5,
+      "entry": "DANA07RR",
+      "file": "0187_20040319_143637_raw.all"
+    },
+    {
+      "feature_id": "sm-02b3c78e90af",
+      "nearest_km": 3.7,
+      "entry": "RB1701",
+      "file": "0092_20170320_184110_RB.allp.mb59"
+    },
+    {
+      "feature_id": "sm-08b2de5c86b1",
+      "nearest_km": 3.8,
+      "entry": "EW0005",
+      "file": "0005hs.d178p.mb71"
+    },
+    {
+      "feature_id": "sm-05c0f00cd00a",
+      "nearest_km": 3.8,
+      "entry": "NA154",
+      "file": "0187_20230915_165203_Nautilus_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-f980d005da0b",
+      "nearest_km": 3.8,
+      "entry": "DY129",
+      "file": "1421_20210117_075235_discoveryp.mb59"
+    },
+    {
+      "feature_id": "sm-10c2325e36a0",
+      "nearest_km": 3.9,
+      "entry": "ZHNG02RR",
+      "file": "SIOGDC_ZHNG02RR_20070727133500305_20070727133500305_0021_20050112_053904ppp.mb57"
+    },
+    {
+      "feature_id": "sm-add8d61ca607",
+      "nearest_km": 3.9,
+      "entry": "WEST10MV",
+      "file": "SBfixavg.95mar11p.mb32"
+    },
+    {
+      "feature_id": "sm-0453c9e799e0",
+      "nearest_km": 4.1,
+      "entry": "COOK04MV",
+      "file": "SIOGDC_COOK04MV_20070421134225137_20070421134225137_SBunflagfix.2000nov13.1200_1600.ed.truep.mb32"
+    },
+    {
+      "feature_id": "sm-b5121868484b",
+      "nearest_km": 4.2,
+      "entry": "GENE03RR",
+      "file": "SIOGDC_GENE03RR_20070726155313594_20070726155313594_sb2100_vf.19970330-1600ppp.mb41"
+    },
+    {
+      "feature_id": "sm-58d11f3c3fa2",
+      "nearest_km": 4.3,
+      "entry": "KN223",
+      "file": "sb20141120190341p.mb94"
+    },
+    {
+      "feature_id": "sm-e209c04eeb5c",
+      "nearest_km": 4.5,
+      "entry": "RR1313",
+      "file": "1023_20130930_165423_revellep.mb59"
+    },
+    {
+      "feature_id": "sm-76dc45a49312",
+      "nearest_km": 4.6,
+      "entry": "AT40-03",
+      "file": "0085_20180627_105539_Atlantisp.mb59"
+    },
+    {
+      "feature_id": "sm-d4d2d91d6ffe",
+      "nearest_km": 4.6,
+      "entry": "EW0102",
+      "file": "0102hs.d072p.mb71"
+    },
+    {
+      "feature_id": "sm-ecc14e523c1b",
+      "nearest_km": 4.7,
+      "entry": "FK171224",
+      "file": "0172_20180106_023222_FK171224_EM302-EM302.gsf"
+    },
+    {
+      "feature_id": "sm-a0f0366f5594",
+      "nearest_km": 4.7,
+      "entry": "MV1111",
+      "file": "0355_20111019_105440_melvillep.mb59"
+    },
+    {
+      "feature_id": "sm-540011243fa2",
+      "nearest_km": 4.9,
+      "entry": "FKt231218",
+      "file": "0075_20231230_034713_FKt231218_EM124_EM124.gsf"
+    },
+    {
+      "feature_id": "sm-03b3cc02c161",
+      "nearest_km": 5.2,
+      "entry": "VANC08MV",
+      "file": "SIOGDC_VANC08MV_20070727125908025_20070727125908025_SBdespike.2003mar11.trueppp.mb32"
+    },
+    {
+      "feature_id": "sm-4e9ee611db98",
+      "nearest_km": 5.3,
+      "entry": "KN200-02",
+      "file": "sb20110311102606p.mb94"
+    },
+    {
+      "feature_id": "sm-c6468861fa4c",
+      "nearest_km": 5.4,
+      "entry": "KNOX05RR",
+      "file": "0009_20070508_034216_raw.allp.mb57"
+    },
+    {
+      "feature_id": "sm-45268cc865ea",
+      "nearest_km": 5.5,
+      "entry": "KN200-06",
+      "file": "sb20110607143700p.mb94"
+    },
+    {
+      "feature_id": "sm-c0fd6923f850",
+      "nearest_km": 5.6,
+      "entry": "AT21-03",
+      "file": "0104_20120627_095323_Atlantisp.mb59"
+    },
+    {
+      "feature_id": "sm-50a9e06be596",
+      "nearest_km": 5.8,
+      "entry": "NBP0207",
+      "file": "0240_20021123_060011p.mb57"
+    },
+    {
+      "feature_id": "sm-ae637cd49ad3",
+      "nearest_km": 6.0,
+      "entry": "KN192-05",
+      "file": "sb20071206073412.xsep.mb94"
+    },
+    {
+      "feature_id": "sm-a30b73dfa36c",
+      "nearest_km": 6.2,
+      "entry": "RR1313",
+      "file": "0061_20130910_011005_revellep.mb59"
+    },
+    {
+      "feature_id": "sm-84089da67921",
+      "nearest_km": 6.2,
+      "entry": "KN147-02",
+      "file": "sb199612010414.recpp.mb41"
+    },
+    {
+      "feature_id": "sm-18a3de8bbdb7",
+      "nearest_km": 6.3,
+      "entry": "ZHNG02RR",
+      "file": "SIOGDC_ZHNG02RR_20070727133216053_20070727133216053_0004_20050117_091548ppp.mb57"
+    },
+    {
+      "feature_id": "sm-fc215fa4ddb3",
+      "nearest_km": 6.6,
+      "entry": "KM0419",
+      "file": "em120-319-075822-0059.mb56p.mb57"
+    },
+    {
+      "feature_id": "sm-cd9945add423",
+      "nearest_km": 6.8,
+      "entry": "KN180-02",
+      "file": "kn180l02.sb.20041116.rawpp.mb41"
+    },
+    {
+      "feature_id": "sm-70d16d4cc4ab",
+      "nearest_km": 7.2,
+      "entry": "KN162-09",
+      "file": "sb200101130410p.mb41"
+    },
+    {
+      "feature_id": "sm-cd81b74554d4",
+      "nearest_km": 7.3,
+      "entry": "KM1609",
+      "file": "1134_20161231_153145_kmp.mb59"
+    },
+    {
+      "feature_id": "sm-f997b3a9847f",
+      "nearest_km": 7.3,
+      "entry": "CNTL09RR",
+      "file": "SIOGDC_CNTL09RR_20070726130137197_20070726130137197_0022_20030602_165005ppp.mb57"
+    },
+    {
+      "feature_id": "sm-d43bbccb8e51",
+      "nearest_km": 7.6,
+      "entry": "MGLN31MV",
+      "file": "0526_20080130_235121_melville.allp.mb57"
+    },
+    {
+      "feature_id": "sm-3dce671c4bdf",
+      "nearest_km": 8.0,
+      "entry": "MV1101",
+      "file": "1031_20110202_020825_melvillep.mb59"
+    },
+    {
+      "feature_id": "sm-8afcc7c6446d",
+      "nearest_km": 8.0,
+      "entry": "SO249-1",
+      "file": "0029_20160609_145854_Sonne_EM122p.mb59"
+    },
+    {
+      "feature_id": "sm-632a3f3c6d8e",
+      "nearest_km": 8.2,
+      "entry": "GENE03RR",
+      "file": "SIOGDC_GENE03RR_20070726155328624_20070726155328624_sb2100_vf.19970402-0100pp.mb41"
+    },
+    {
+      "feature_id": "sm-b9c61003436f",
+      "nearest_km": 8.2,
+      "entry": "KN151-02",
+      "file": "sb199706020550.recpp.mb41"
+    },
+    {
+      "feature_id": "sm-7d59f8bde008",
+      "nearest_km": 8.4,
+      "entry": "PANR02MV",
+      "file": "SIOGDC_PANR02MV_20070727115821004_20070727115821004_SBdespike.97dec17.truepp.mb32"
+    },
+    {
+      "feature_id": "sm-2aea148be0cd",
+      "nearest_km": 8.7,
+      "entry": "FKt241011",
+      "file": "0088_20241014_062135_FKt241011_EM124p.mb261"
+    },
+    {
+      "feature_id": "sm-4f5ddd0199ab",
+      "nearest_km": 9.1,
+      "entry": "NBP0207",
+      "file": "0240_20021123_060011p.mb57"
+    },
+    {
+      "feature_id": "sm-df2e45e66d1a",
+      "nearest_km": 9.1,
+      "entry": "TN275",
+      "file": "0222_20120214_023250_TGTp.mb59"
+    },
+    {
+      "feature_id": "sm-00d86b8df0ab",
+      "nearest_km": 9.1,
+      "entry": "NBP1103",
+      "file": "0416_20110609_175545_raw.all"
+    },
+    {
+      "feature_id": "sm-b36e6e5a4f6f",
+      "nearest_km": 10.3,
+      "entry": "NBP1107",
+      "file": "0237_20111207_141833_raw.all"
+    },
+    {
+      "feature_id": "sm-167218daaec3",
+      "nearest_km": 11.0,
+      "entry": "BMRG05MV",
+      "file": "SIOGDC_BMRG05MV_20070726124154017_20070726124154017_SBdespike.96jan16.truepp.mb32"
+    },
+    {
+      "feature_id": "sm-bc156bd4f771",
+      "nearest_km": 11.4,
+      "entry": "CE15",
+      "file": "0044_20150607_210619_ShipName.allp.mb59"
+    },
+    {
+      "feature_id": "sm-5ee7ed97a748",
+      "nearest_km": 11.4,
+      "entry": "RC2507",
+      "file": "cb84jul02.r00p.mb15"
+    },
+    {
+      "feature_id": "sm-58d68e6c02fb",
+      "nearest_km": 12.0,
+      "entry": "WEST05MV",
+      "file": "SBfixavg.94jun02p.mb32"
+    },
+    {
+      "feature_id": "sm-ae6268763f62",
+      "nearest_km": 12.2,
+      "entry": "RB1701",
+      "file": "0098_20170322_184057_RB.allp.mb59"
+    },
+    {
+      "feature_id": "sm-eca7b64fb293",
+      "nearest_km": 12.5,
+      "entry": "TUIM01MV",
+      "file": "SBdespike.2005jan08.truepp.mb32"
+    },
+    {
+      "feature_id": "sm-759ca91693cc",
+      "nearest_km": 12.7,
+      "entry": "KM1609",
+      "file": "1392_20170107_113531_kmp.mb59"
+    },
+    {
+      "feature_id": "sm-f8c08acd0878",
+      "nearest_km": 12.7,
+      "entry": "NA138",
+      "file": "0073_20220416_193651_Nautilus_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-bfdb0f4bb028",
+      "nearest_km": 13.4,
+      "entry": "KN151-02",
+      "file": "sb199706020142.recpp.mb41"
+    },
+    {
+      "feature_id": "sm-125f76fa9e9c",
+      "nearest_km": 14.4,
+      "entry": "FK150523",
+      "file": "0205_20150616_174422_FK150523_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-be0ab22b84f0",
+      "nearest_km": 14.7,
+      "entry": "KN145-18",
+      "file": "sb199605242019p.mb41"
+    },
+    {
+      "feature_id": "sm-5bd5237b3417",
+      "nearest_km": 15.8,
+      "entry": "NBP0805",
+      "file": "0076_20080422_140114_raw.all"
+    },
+    {
+      "feature_id": "sm-2b7b85f7064f",
+      "nearest_km": 16.0,
+      "entry": "NBP1706",
+      "file": "0026_20170704_075438_NBP1706.all"
+    },
+    {
+      "feature_id": "sm-ad2385422ed9",
+      "nearest_km": 17.3,
+      "entry": "RR0901",
+      "file": "0765_20090131_101750_ShipName.all.mb57"
+    },
+    {
+      "feature_id": "sm-a020442033f4",
+      "nearest_km": 17.3,
+      "entry": "GENE03RR",
+      "file": "SIOGDC_GENE03RR_20070726155101354_20070726155101354_sb2100_vf.19970317-1700pp.mb41"
+    },
+    {
+      "feature_id": "sm-6e6aa9662d30",
+      "nearest_km": 17.3,
+      "entry": "EW9106",
+      "file": "hs.299.5747p.mb71"
+    },
+    {
+      "feature_id": "sm-16f4f3eff564",
+      "nearest_km": 18.2,
+      "entry": "CE15",
+      "file": "0012_20150603_211924_ShipName.allp.mb59"
+    },
+    {
+      "feature_id": "sm-1840a17a50c6",
+      "nearest_km": 18.7,
+      "entry": "RC3001",
+      "file": "cb89jan26p.r00"
+    },
+    {
+      "feature_id": "sm-98491998215e",
+      "nearest_km": 18.7,
+      "entry": "HE102",
+      "file": "HE102_DR_0014_200.ALL"
+    },
+    {
+      "feature_id": "sm-315f60013471",
+      "nearest_km": 19.0,
+      "entry": "KM0703",
+      "file": "em120-089-135654-0041.mb56p.mb57"
+    },
+    {
+      "feature_id": "sm-207a46611bac",
+      "nearest_km": 19.6,
+      "entry": "NA110",
+      "file": "0040_20190709_184846_Nautilus_EM302.gsf"
+    },
+    {
+      "feature_id": "sm-93555be54e6a",
+      "nearest_km": 21.1,
+      "entry": "TN377",
+      "file": "0039_20200306_223827_TGTp.mb59"
+    },
+    {
+      "feature_id": "sm-1393c0b1e027",
+      "nearest_km": 21.3,
+      "entry": "HLY-00-01",
+      "file": "sb200002210703p.mb41"
+    },
+    {
+      "feature_id": "sm-6b0b95776074",
+      "nearest_km": 21.5,
+      "entry": "MV1203",
+      "file": "0387_20120222_022812_melville.allp.mb59"
+    },
+    {
+      "feature_id": "sm-c43aac780858",
+      "nearest_km": 21.7,
+      "entry": "RR0917",
+      "file": "0042_20091221_144445_RV_Revellep.mb59"
+    },
+    {
+      "feature_id": "sm-5cacd5b248f7",
+      "nearest_km": 22.3,
+      "entry": "NBP0606",
+      "file": "0461_20060801_211638_raw.all"
+    },
+    {
+      "feature_id": "sm-5b44b2d58ce1",
+      "nearest_km": 22.7,
+      "entry": "KN196-02",
+      "file": "sb20091012110327p.mb94"
+    },
+    {
+      "feature_id": "sm-dc9681512c43",
+      "nearest_km": 23.4,
+      "entry": "KM2206",
+      "file": "0029_20220614_003738_KM_EM122p.mb59"
+    },
+    {
+      "feature_id": "sm-02c6422a54f0",
+      "nearest_km": 23.8,
+      "entry": "SOJN08MV",
+      "file": "SBfixavg.97may18p.mb32"
+    },
+    {
+      "feature_id": "sm-5122b5b17826",
+      "nearest_km": 23.9,
+      "entry": "KN182-03",
+      "file": "kn182l03.sb.20050615.rawp.mb41"
+    },
+    {
+      "feature_id": "sm-d7eaa91b3aaa",
+      "nearest_km": 25.9,
+      "entry": "KN147-02",
+      "file": "sb199612010414.recpp.mb41"
+    },
+    {
+      "feature_id": "sm-4324e24a1ac4",
+      "nearest_km": 26.0,
+      "entry": "NBP1105",
+      "file": "0539_20111016_020833_raw.all"
+    },
+    {
+      "feature_id": "sm-075d44a91cc3",
+      "nearest_km": 26.2,
+      "entry": "DRFT08RR",
+      "file": "0034_20020107_131451pp.mb57"
+    },
+    {
+      "feature_id": "sm-a92f71332620",
+      "nearest_km": 26.6,
+      "entry": "NBP0207",
+      "file": "0428_20021130_235547p.mb57"
+    },
+    {
+      "feature_id": "sm-141bfc3e9542",
+      "nearest_km": 28.4,
+      "entry": "RR1114",
+      "file": "0035_20110902_005238_ShipNamep.mb59"
+    },
+    {
+      "feature_id": "sm-c654612ac958",
+      "nearest_km": 28.8,
+      "entry": "NBP0304B",
+      "file": "0049_20030901_185717p.mb57"
+    },
+    {
+      "feature_id": "sm-58f8593d5cff",
+      "nearest_km": 29.1,
+      "entry": "RB0303",
+      "file": "sb200302212240p.mb41"
+    },
+    {
+      "feature_id": "sm-1a73e33518b8",
+      "nearest_km": 31.2,
+      "entry": "DRFT08RR",
+      "file": "0003_20020211_000207pp.mb57"
+    },
+    {
+      "feature_id": "sm-e419581ac4df",
+      "nearest_km": 31.3,
+      "entry": "HNRO07RR",
+      "file": "sb2100_vf.19990713-0340pp.mb41"
+    },
+    {
+      "feature_id": "sm-8efef3da71b6",
+      "nearest_km": 32.0,
+      "entry": "OXR20220802",
+      "file": "0064_20220811_005044_OXR20220802_EM304_EM304.gsf"
+    },
+    {
+      "feature_id": "sm-587fc08d204f",
+      "nearest_km": 32.4,
+      "entry": "RB-18-03",
+      "file": "0036_20180503_080059_RB.allp.mb59"
+    },
+    {
+      "feature_id": "sm-6cdf764af5bd",
+      "nearest_km": 33.2,
+      "entry": "RB-20-02",
+      "file": "1848_20200307_095921_RonaldBrown.allp.mb59"
+    },
+    {
+      "feature_id": "sm-3b8565ca6579",
+      "nearest_km": 34.7,
+      "entry": "MGL0909",
+      "file": "0089_20090729_022641_Langseth.allp.mb71"
+    },
+    {
+      "feature_id": "sm-244e78f92b85",
+      "nearest_km": 35.3,
+      "entry": "RB-20-02",
+      "file": "1851_20200307_102922_RonaldBrown.allp.mb59"
+    },
+    {
+      "feature_id": "sm-2de73682af20",
+      "nearest_km": 39.9,
+      "entry": "HNRO07RR",
+      "file": "sb2100_vf.19990707-0700pp.mb41"
+    },
+    {
+      "feature_id": "sm-209af0b6414d",
+      "nearest_km": 43.8,
+      "entry": "TN358",
+      "file": "0198_20180727_060408_TGTp.mb59"
+    },
+    {
+      "feature_id": "sm-b8c8a8246069",
+      "nearest_km": 44.2,
+      "entry": "SO201-1b",
+      "file": "0006_20090619_005627_raw.allp.mb57"
+    },
+    {
+      "feature_id": "sm-8bc61ddeb7ed",
+      "nearest_km": 44.7,
+      "entry": "KM0625",
+      "file": "em120-267-160045-0293.mb56p.mb57"
+    },
+    {
+      "feature_id": "sm-873605f4cfc8",
+      "nearest_km": 50.4,
+      "entry": "MV1203",
+      "file": "0381_20120221_232813_melville.allp.mb59"
+    },
+    {
+      "feature_id": "sm-d34794c715f6",
+      "nearest_km": 0.0,
+      "entry": "COOK22MV",
+      "file": "SIOGDC_COOK22MV_20070726130647005_20070726130647005_SBdespike.2002apr18.truep.mb32"
+    },
+    {
+      "feature_id": "sm-4605aa6c769b",
+      "nearest_km": 0.0,
+      "entry": "KN161-06",
+      "file": "sb200004291736pp.mb41"
+    },
+    {
+      "feature_id": "sm-dcc253c3c8b0",
+      "nearest_km": null,
+      "entry": "EW0109",
+      "file": "00010813105010.mb183"
+    },
+    {
+      "feature_id": "sm-e9337826bbcb",
+      "nearest_km": null,
+      "entry": "EW0109",
+      "file": "00010815130010.mb183"
+    },
+    {
+      "feature_id": "sm-e90a73f1bd29",
+      "nearest_km": null,
+      "entry": "EW0109",
+      "file": "00010811061010.mb183"
+    },
+    {
+      "feature_id": "sm-66d2ec103345",
+      "nearest_km": null,
+      "entry": "PPTU05WT",
+      "file": "PPTU05WT.SBM.86feb13"
+    },
+    {
+      "feature_id": "sm-35ae637bdb9a",
+      "nearest_km": null,
+      "entry": "EW0113",
+      "file": "00011116050010.mb183"
+    },
+    {
+      "feature_id": "sm-bd7fb07c1aab",
+      "nearest_km": null,
+      "entry": "EW9510",
+      "file": "9510hs.d287"
+    },
+    {
+      "feature_id": "sm-96a7661e386a",
+      "nearest_km": null,
+      "entry": "NBP9707",
+      "file": "NBP9707.d299.13"
+    },
+    {
+      "feature_id": "sm-b48f61bf799b",
+      "nearest_km": null,
+      "entry": "EW0109",
+      "file": "00010814024010.mb183"
+    },
+    {
+      "feature_id": "sm-4435fc723520",
+      "nearest_km": null,
+      "entry": "EW0201",
+      "file": "00020204135010.mb183"
+    },
+    {
+      "feature_id": "sm-115d98a092d1",
+      "nearest_km": null,
+      "entry": "EW9510",
+      "file": "9510hs.d287"
+    },
+    {
+      "feature_id": "sm-514c87f461b4",
+      "nearest_km": null,
+      "entry": "EW9508",
+      "file": "EW9508hs.d228"
+    },
+    {
+      "feature_id": "sm-e1892c045845",
+      "nearest_km": null,
+      "entry": "EW0201",
+      "file": "00020211051010.mb183"
+    }
+  ]
+}
