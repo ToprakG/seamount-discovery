@@ -1,4 +1,23 @@
-feature_id,data_uid,entry,file,mgds_km,ncei_relief_m,ncei_offset_km,height_m,status,reason,relief_m,offset_km,valid_fraction
-sm-4f96f9803749,736540,MV1105,0554_20110513_033004_melvillep.mb59,0.3,403.2,4.5,481.0,sonar_confirmed,,467.0,3.8,1.0
-sm-70ecc35d9d68,1165726,GENE03RR,SIOGDC_GENE03RR_20070726155323615_20070726155323615_sb2100_vf.19970401-0800pp.mb41,0.6,523.2,2.6,450.0,sonar_confirmed,,473.9,2.7,1.0
-sm-2de073b73e80,2858204,AT37-05,0020_20161111_015144_Atlantisp.mb59,1.1,1111.8,0.2,450.0,sonar_confirmed,,1179.1,0.1,1.0
+feature_id,data_uid,entry,file,mgds_km,ncei_relief_m,ncei_offset_km,height_m,status,reason,relief_m,offset_km,valid_fraction,attempt
+sm-4f96f9803749,736540,MV1105,0554_20110513_033004_melvillep.mb59,0.3,403.2,4.5,481.0,sonar_confirmed,,467.0,3.8,1.0,
+sm-70ecc35d9d68,1165726,GENE03RR,SIOGDC_GENE03RR_20070726155323615_20070726155323615_sb2100_vf.19970401-0800pp.mb41,0.6,523.2,2.6,450.0,sonar_confirmed,,473.9,2.7,1.0,
+sm-2de073b73e80,2858204,AT37-05,0020_20161111_015144_Atlantisp.mb59,1.1,1111.8,0.2,450.0,sonar_confirmed,,1179.1,0.1,1.0,
+sm-0df69a98b3be,413642,CNTL14RR,SIOGDC_CNTL14RR_20070726130357087_20070726130357087_0044_20030830_175406pp.mb57,1.6,846.0,1.8,450.0,sonar_confirmed,,875.8,1.5,1.0,
+sm-5d1bf660187c,870931,MGLN07MV,SBmrg.2006sep22pp.mb32,1.8,634.1,2.0,671.0,sonar_confirmed,,674.6,2.3,1.0,
+sm-1838f395fdd6,2856817,MGL1602,0201_20160309_045644_Langsethp.mb59,1.8,804.1,3.8,450.0,sonar_confirmed,,888.1,3.9,1.0,
+sm-16c692cc9006,466673,EW9709,9709hs.d353p.mb71,2.3,819.5,0.7,696.0,sonar_confirmed,,786.7,0.9,1.0,
+sm-d450c5742d57,212936,NBP0406,0659_20040825_094729p.mb57,2.6,381.0,3.3,601.0,sonar_confirmed,,436.1,1.4,1.0,
+sm-fb599d0b07f0,2816571,TN320,0222_20150411_130917_TGTp.mb59,2.7,902.9,3.1,450.0,sonar_confirmed,,593.8,2.5,1.0,
+sm-672e6f6de179,421692,WEST13MV,SIOGDC_WEST13MV_20070727133112021_20070727133112021_SBdespike.95jun21.truep.mb32,2.8,818.4,1.3,450.0,sonar_confirmed,,776.5,1.3,1.0,
+sm-1c453f5506c3,1121183,SO201-1b,0002_20090526_000553_raw.allp.mb57,2.9,771.5,2.6,450.0,sonar_confirmed,,695.5,2.2,1.0,
+sm-ebb67ebd2637,572125,MGL0808,0059_20080429_085911_Marcus_G_Langseth.allp.mb57,3.0,773.6,1.4,478.0,sonar_confirmed,,803.6,1.4,1.0,
+sm-4a389fce62cb,394115,KN172-17,kn172l17.sb.20030828.rawpp.mb41,7.9,607.5,0.3,738.0,sonar_confirmed,,634.6,0.2,1.0,
+sm-d684b7f4842f,244896,DANA01RR,0109_20031001_214305p.mb57,8.0,605.6,2.4,450.0,rejected_shape,peak offset > 0.08 deg,685.3,14.5,1.0,
+sm-5256dedbc775,381216,WEST01MV,SBdespike.93dec27p.mb32,9.2,826.1,1.6,450.0,sonar_confirmed,,959.9,1.4,1.0,
+sm-0fba3de1c34f,190196,NBP0304C,0161_20030921_024719_raw.all,11.7,967.4,1.8,669.0,rejected_shape,peak offset > 0.08 deg,1436.3,12.5,1.0,
+sm-10dff36a221f,70150,KM0417,KMmbb042891629.d01,13.7,733.8,1.4,450.0,no_data,format not detected,,,,2
+sm-204d91f48d23,420317,NECR02RR,SIOGDC_NECR02RR_20070727112829125_sb2100_vf.20000819-0700.rbcorrppp.mb41,16.6,862.7,0.7,812.0,rejected_shape,peak offset > 0.08 deg,423.6,14.8,1.0,1
+sm-00f7478069cd,396412,GLOR04MV,SBfixavg.93jan29p.mb32,17.0,1313.2,4.3,450.0,sonar_confirmed,,1050.8,3.6,1.0,1
+sm-cb9d84b7f921,1518749,RR1610,1799_20160920_204413_revelle_EM122.gsf,22.8,799.9,1.8,492.0,no_data,format not detected,,,,
+sm-c80353c11a5b,1511631,NA089,0003_20171004_220451_Nautilus-EM302.gsf,25.0,563.8,3.1,450.0,no_data,format not detected,,,,
+sm-a06faa6692ee,71384,PPTU01WT,PPTU01WT.SBM.85sep22,,722.6,2.6,450.0,no_data,fewer than 10 valid soundings within 15 km,,,0.0,

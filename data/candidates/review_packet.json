@@ -4,6 +4,13 @@
     "reject": 6,
     "pass": 30
   },
+  "independent": 15,
+  "by_mgds_flag": {
+    "untested": 14,
+    "replicated": 15,
+    "conflict": 3,
+    "no_data": 4
+  },
   "by_source": {
     "audit": {
       "pass": 4,

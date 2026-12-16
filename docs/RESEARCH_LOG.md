@@ -104,22 +104,50 @@ Files: `server/mb_batch.py`, `build_raw_queue.py`, `mb_mosaic_pass.py`,
 ## 6. MGDS independent replication — accepted (2026-12-16)
 
 The MGDS FileServer exposes per-file MBSystem records with start/stop
-coordinates. Downloading the nearest file for three passing candidates and
-re-measuring them gives a second, independent survey:
+coordinates. A full pass over the 22 passing candidates with an MGDS file
+within 20 km measured the nearest usable file for each:
+
+- **15 independently confirmed** by a second survey
+- **3 conflicts** (the MGDS file rejects the candidate on offset)
+- **4 no data** (3 format/coverage failures, 1 stalled download)
 
 | Feature | MGDS survey | MGDS relief / offset | NCEI relief / offset |
 |---|---|---|---:|
-| `sm-4f96f9803749` | MV1105 | 467 m / 3.8 km | 403 m / 4.5 km |
-| `sm-70ecc35d9d68` | GENE03RR | 474 m / 2.7 km | 523 m / 2.6 km |
+| `sm-00f7478069cd` | GLOR04MV | 1,051 m / 3.6 km | 1,313 m / 4.3 km |
 | `sm-2de073b73e80` | AT37-05 | 1,179 m / 0.1 km | 1,112 m / 0.2 km |
+| `sm-0df69a98b3be` | CNTL14RR | 876 m / 1.5 km | 846 m / 1.8 km |
+| `sm-1838f395fdd6` | MGL1602 | 888 m / 3.9 km | 804 m / 3.8 km |
+| `sm-5256dedbc775` | WEST01MV | 960 m / 1.4 km | 826 m / 1.6 km |
+| `sm-ebb67ebd2637` | MGL0808 | 804 m / 1.4 km | 774 m / 1.4 km |
+| `sm-16c692cc9006` | EW9709 | 787 m / 0.9 km | 820 m / 0.7 km |
+| `sm-672e6f6de179` | WEST13MV | 777 m / 1.3 km | 818 m / 1.3 km |
+| `sm-1c453f5506c3` | SO201-1b | 696 m / 2.2 km | 772 m / 2.6 km |
+| `sm-5d1bf660187c` | MGLN07MV | 675 m / 2.3 km | 634 m / 2.0 km |
+| `sm-4a389fce62cb` | KN172-17 | 635 m / 0.2 km | 608 m / 0.3 km |
+| `sm-fb599d0b07f0` | TN320 | 594 m / 2.5 km | 903 m / 3.1 km |
+| `sm-70ecc35d9d68` | GENE03RR | 474 m / 2.7 km | 523 m / 2.6 km |
+| `sm-4f96f9803749` | MV1105 | 467 m / 3.8 km | 403 m / 4.5 km |
+| `sm-d450c5742d57` | NBP0406 | 436 m / 1.4 km | 381 m / 3.3 km |
 
-Relief agrees within ~10–15%, offsets within 1 km. These three candidates are
-now **independently replicated** (still not expert-confirmed). The same adapter
-covers 154 of the 173 targeted rows (114 within 20 km), and R2R navigation now
-maps raw files to positions for the 74 targeted rows with R2R nav products.
+All 15 confirm an edifice at the candidate with relief ≥ 436 m; offsets agree
+within 2 km. Relief differs by up to ~35% between surveys, which is expected
+given different swath coverage and base levels.
+
+Conflicts: `sm-d684b7f4842f` (DANA01RR), `sm-204d91f48d23` (NECR02RR),
+`sm-0fba3de1c34f` (NBP0304C) — the MGDS peak is 12–15 km off and the candidate
+is flagged `conflict` in the packet. No data: `sm-a06faa6692ee`,
+`sm-c80353c11a5b`, `sm-cb9d84b7f921`, `sm-10dff36a221f`.
+
+The packet now carries `mgds_status`, `mgds_survey`, `mgds_relief_m`,
+`mgds_offset_km`, `independent`, and `mgds_flag` (`replicated`, `conflict`,
+`no_data`, `untested`). Of the 30 pass candidates: 15 replicated, 3 conflict,
+4 no data, 8 untested. The adapter also covers 154 of the 173 targeted rows
+(114 within 20 km), and R2R navigation maps raw files to positions for the 74
+targeted rows with R2R nav products.
 
 Files: `server/mgds_adapter.py`, `server/mgds_measure.py`,
-`mgds_measurements.csv`, `mgds_targeted_coverage.csv`.
+`mgds_measurements.csv`, `mgds_targeted_coverage.csv`,
+`review_packet.csv`.
 
 
 ## Bottom line
@@ -127,9 +155,8 @@ Files: `server/mgds_adapter.py`, `server/mgds_measure.py`,
 The binding constraint is sonar coverage, not detection or ranking. With direct
 coverage on 17.6% of the ocean pool, the defensible expectation is ~48
 verifiable candidates. The review set is 36 (30 pass the radius rule, 6
-reject). Three of the 30 are now independently replicated by MGDS surveys
-(`sm-4f96f9803749`, `sm-70ecc35d9d68`, `sm-2de073b73e80`). No expert-confirmed
-discovery is justified yet.
+reject). **15 of the 30 are independently replicated** by MGDS surveys; 3 carry
+an MGDS conflict. No expert-confirmed discovery is justified yet.
 
 The most valuable next step is not another model. It is more independent sonar:
 a targeted pull with per-file navigation, or a ship/USV transit over the top

@@ -55,6 +55,11 @@
       "file": "global_geophysics.csv",
       "bytes": 1744591,
       "sha256": "5e89af1094e19af20e8dafae60469e410465bc3c0f52e1111f50b6abc20d9d1b"
+    },
+    {
+      "file": "mgds_measurements.csv",
+      "bytes": 2956,
+      "sha256": "df0b9be11000c6a3cd601b47acda1ea34ab2fea0aae096bf91c3e5e794dafb9b"
     }
   ]
 }

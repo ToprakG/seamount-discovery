@@ -110,7 +110,7 @@ def detect_format(survey_dir: Path, first: Path) -> int | None:
     m = re.search(r"\.(?:mb|m)?(\d{2})", first.name)
     if m:
         hint = int(m.group(1))
-    order = [32, 24, 22, 23, 25, 26, 11, 16, 31, 41, 42, 15, 33, 58, 59, 57, 94, 93]
+    order = [32, 24, 22, 23, 25, 26, 11, 16, 31, 41, 42, 15, 33, 58, 59, 57, 94, 93, 51, 52, 71, 72, 56]
     if hint in order:
         order.remove(hint)
         order.insert(0, hint)

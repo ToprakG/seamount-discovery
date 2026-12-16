@@ -27,12 +27,17 @@ All 30 passing candidates are in `data/candidates/review_packet.csv`
 | 4 | `sm-788038436498` | 12.28 | −156.50 | 1,087 m | 4.3 km | audit |
 | 5 | `sm-014cdc537457` | −20.03 | 88.56 | 1,059 m | 2.8 km | MB-System |
 | 6 | `sm-3a7b2a25e6e2` | −11.18 | 94.98 | 1,036 m | 2.9 km | finalist |
-| 7 | `sm-0fba3de1c34f` | −1.07 | −166.26 | 967 m | 1.8 km | finalist |
-| 8 | `sm-fb599d0b07f0` | 14.33 | −102.23 | 903 m | 3.1 km | MB-System |
-| 9 | `sm-204d91f48d23` | 32.02 | −142.86 | 863 m | 0.7 km | finalist |
-| 10 | `sm-0df69a98b3be` | 39.33 | −135.88 | 846 m | 1.8 km | finalist |
-| 11 | `sm-633915477111` | 10.31 | −98.59 | 843 m | 2.6 km | audit |
-| 12 | `sm-5256dedbc775` | −17.15 | −135.82 | 826 m | 1.6 km | MB-System |
+| 7 | `sm-fb599d0b07f0` | 14.33 | −102.23 | 903 m | 3.1 km | MB-System |
+| 8 | `sm-0df69a98b3be` | 39.33 | −135.88 | 846 m | 1.8 km | finalist |
+| 9 | `sm-633915477111` | 10.31 | −98.59 | 843 m | 2.6 km | audit |
+| 10 | `sm-5256dedbc775` | −17.15 | −135.82 | 826 m | 1.6 km | MB-System |
+| 11 | `sm-16c692cc9006` | 25.25 | −140.32 | 819 m | 0.7 km | finalist |
+| 12 | `sm-672e6f6de179` | 15.39 | −100.57 | 818 m | 1.3 km | finalist |
+
+Two other high-relief pass candidates, `sm-0fba3de1c34f` and
+`sm-204d91f48d23`, carry an MGDS conflict (the independent survey rejects them)
+and are excluded from the top 12. Fifteen of the 30 pass candidates are already
+independently replicated by a second survey.
 
 The full 30 include 21 Pacific, 5 Indian, and 4 Atlantic candidates. One
 Mediterranean candidate (`sm-cc1e6544d5b3`) needs its coordinates filled from

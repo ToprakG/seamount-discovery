@@ -12,7 +12,7 @@ discovery.**
 | Safe claim | Unsafe claim |
 |---|---|
 | The pipeline processed 37,450 gravity candidates. | “2,828 verified seamounts” |
-| 36 candidates have sonar evidence and a review packet. | “35 discoveries” |
+| 36 candidates have sonar evidence; 15 are independently replicated by a second survey. | “35 discoveries” |
 | A random audit implies about 48 directly verifiable candidates (range 36–62). | “99% confirmation” |
 
 ## Results at the final pass
@@ -42,6 +42,11 @@ The review set of 36 has five parts:
 | EMODnet measurement | 1 |
 | MB-System batch | 11 |
 | GA / NIWA sampling | 4 |
+
+Of the 30 candidates that pass the radius rule, **15 are independently
+replicated** by a second MGDS survey, 3 have an MGDS conflict (the independent
+survey rejects the candidate), 4 have no MGDS data, and 8 have no MGDS file
+within 20 km. The packet carries an `independent` flag and the MGDS fields.
 
 Rebuild the packet with provenance:
 

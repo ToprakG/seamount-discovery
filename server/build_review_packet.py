@@ -41,6 +41,7 @@ INPUTS = [
     "regional_measurements_ga_niwa.csv",
     "regional_measurements.csv",
     "global_geophysics.csv",
+    "mgds_measurements.csv",
 ]
 
 
@@ -213,6 +214,12 @@ def main() -> None:
                 "evidence": "regional grid",
             }
 
+    mgds = {}
+    p = CAND / "mgds_measurements.csv"
+    if p.exists():
+        for r in csv.DictReader(p.open()):
+            mgds[r["feature_id"]] = r
+
     # Packet rows: frozen 35 + additions
     ids = [r["feature_id"] for r in csv.DictReader((CAND / "review_set_35.csv").open())]
     p = CAND / "review_additions_2026-12-10.csv"
@@ -224,8 +231,21 @@ def main() -> None:
     for fid in ids:
         m = measurements.get(fid)
         base = {"feature_id": fid}
+        g = mgds.get(fid) or {}
+        mgds_fields = {
+            "mgds_status": g.get("status", ""),
+            "mgds_survey": g.get("entry", ""),
+            "mgds_relief_m": g.get("relief_m"),
+            "mgds_offset_km": g.get("offset_km"),
+            "independent": g.get("status") == "sonar_confirmed",
+            "mgds_flag": (
+                "replicated" if g.get("status") == "sonar_confirmed" else
+                "conflict" if g.get("status") == "rejected_shape" else
+                "no_data" if g.get("status") == "no_data" else "untested"
+            ),
+        }
         if not m or m.get("relief") is None or m.get("offset") is None or not m.get("height"):
-            rows.append({**base, "source": (m or {}).get("source", ""),
+            rows.append({**base, **mgds_fields, "source": (m or {}).get("source", ""),
                          "provider": (m or {}).get("provider", ""),
                          "status": "insufficient", "reason": "no joined measurement"})
             continue
@@ -234,6 +254,7 @@ def main() -> None:
         lat, lng = positions.get(fid, (None, None))
         rows.append({
             **base,
+            **mgds_fields,
             "source": m["source"], "provider": m["provider"],
             "lat": lat, "lng": lng,
             "height_m": round(m["height"], 1),
@@ -252,7 +273,9 @@ def main() -> None:
 
     fields = ["feature_id", "source", "provider", "lat", "lng", "height_m", "relief_m",
               "offset_km", "limit_km", "valid_fraction", "catalog_gap_km", "sediment_m",
-              "plate_km", "evidence", "status", "literal_status", "reason"]
+              "plate_km", "evidence", "status", "literal_status", "reason",
+              "mgds_status", "mgds_survey", "mgds_relief_m", "mgds_offset_km", "independent",
+              "mgds_flag"]
     with OUT_CSV.open("w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=fields, extrasaction="ignore")
         w.writeheader()
@@ -261,6 +284,8 @@ def main() -> None:
     summary = {
         "rows": len(rows),
         "status": dict(Counter(r["status"] for r in rows)),
+        "independent": sum(1 for r in rows if r.get("independent")),
+        "by_mgds_flag": dict(Counter(r.get("mgds_flag", "") for r in rows)),
         "by_source": {
             src: dict(Counter(r["status"] for r in rows if r["source"] == src))
             for src in sorted({r["source"] for r in rows})

@@ -16,8 +16,8 @@ and signature. Addresses below were checked on the programs' public pages.
 
 - 30 passing candidates, all with a direct NCEI multibeam patch, a catalog gap,
   and a radius-aware peak offset.
-- Three already replicated by an independent MGDS survey (MV1105, GENE03RR,
-  AT37-05): relief agrees within ~10–15%, offsets within 1 km.
+- 15 already replicated by an independent MGDS survey: relief ≥436 m, offsets
+  within 2 km; 3 carry an MGDS conflict.
 - The ask: 12–24 h multibeam detours on transits near the targets, or a 10–14
   day leg for 4–6 Pacific targets. A 20 × 20 km patch per target.
 - Packet: `data/candidates/review_packet.csv`. Plan: `docs/TRANSIT_PROPOSAL.md`.
@@ -31,9 +31,8 @@ Dear Schmidt Ocean Institute team,
 
 I run an independent, open seamount-verification project. We have 30
 catalog-clear seamount candidates, each already measured in a public NCEI
-multibeam patch and each passing a strict radius-aware test. Three of them have
-now been independently replicated in a second survey from MGDS (MV1105,
-GENE03RR, AT37-05).
+multibeam patch and each passing a strict radius-aware test. Fifteen of them
+have now been independently replicated in a second survey from MGDS.
 
 We are asking for 12–24 hours of multibeam on any leg transiting near a target,
 or a 10–14 day leg for 4–6 central/eastern Pacific targets. A 20 × 20 km patch

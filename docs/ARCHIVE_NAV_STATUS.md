@@ -88,13 +88,22 @@ Resolved: the working download is a POST to
 It returns a tar with the `.mb*.gz` file. `server/mgds_measure.py` downloads,
 decompresses, grids with MB-System, and measures.
 
-Three nearest candidates were independently replicated:
+Full pass over the 22 passing candidates with an MGDS file within 20 km:
 
-| Feature | MGDS survey | MGDS relief / offset | NCEI relief / offset | Result |
-|---|---|---|---:|---|
-| `sm-4f96f9803749` | MV1105 | 467 m / 3.8 km | 403 m / 4.5 km | **confirmed** |
-| `sm-70ecc35d9d68` | GENE03RR | 474 m / 2.7 km | 523 m / 2.6 km | **confirmed** |
-| `sm-2de073b73e80` | AT37-05 | 1,179 m / 0.1 km | 1,112 m / 0.2 km | **confirmed** |
+| Outcome | Count |
+|---|---:|
+| Independently confirmed | **15** |
+| Conflict (MGDS peak 12–15 km off) | 3 |
+| No data | 4 |
+
+The 15 confirmed include the hero `sm-00f7478069cd` (GLOR04MV, 1,051 m /
+3.6 km vs NCEI 1,313 m / 4.3 km). All 15 show relief ≥ 436 m and offsets within
+2 km of NCEI. Conflicts: `sm-d684b7f4842f`, `sm-204d91f48d23`,
+`sm-0fba3de1c34f` (flagged `mgds_flag=conflict` in the packet).
+
+The packet now carries `mgds_status`, `mgds_survey`, `mgds_relief_m`,
+`mgds_offset_km`, `independent`, and `mgds_flag`. Of the 30 pass candidates:
+15 replicated, 3 conflict, 4 no data, 8 untested.
 
 Files: `data/candidates/mgds_measurements.csv/.json`.
 
