@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived review packet, please cite it using these metadata."
+title: "Seamount Discovery: an open sonar-verification pipeline for satellite-gravity seamount candidates"
+type: software
+authors:
+  - name: "ToprakG"
+version: 1.0.0
+date-released: "2026-12-17"
+url: "https://github.com/ToprakG/seamount-discovery"
+repository-code: "https://github.com/ToprakG/seamount-discovery"
+license: MIT
+keywords:
+  - seamount
+  - satellite gravity
+  - SWOT
+  - multibeam
+  - sonar verification
+  - GEBCO
+  - SDUST2026SM
+abstract: >-
+  An open pipeline that narrows 37,450 satellite-gravity candidates to a
+  36-candidate sonar-backed review set, of which 30 pass a radius-aware
+  confirmation rule and 15 are independently replicated by a second multibeam
+  survey. An ocean-only random audit (1,500 samples, 264 direct NCEI
+  measurements) gives 15.9% precision (95% CI 12.0-20.8) and implies about 48
+  directly verifiable candidates. No candidate is an expert-confirmed
+  discovery yet.

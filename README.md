@@ -7,6 +7,15 @@ catalog checks, and sonar checks. Every rejection keeps a reason.
 **Status:** we stopped the scanner. **No candidate is an expert-confirmed
 discovery.**
 
+**v1.0.0 headline:** 37,450 gravity candidates → 222 credible → 36 sonar-backed
+review candidates → 30 pass the radius-aware rule → **15 independently
+replicated by a second survey** → 0 expert-confirmed.
+
+**Cite and licence:** use [`CITATION.cff`](CITATION.cff). Code is MIT; derived
+data are CC BY 4.0 ([`DATA_LICENSE.md`](DATA_LICENSE.md)). No DOI yet.
+Repository: <https://github.com/ToprakG/seamount-discovery>. Release notes:
+[`RELEASE_NOTES.md`](RELEASE_NOTES.md).
+
 ## What you can claim
 
 | Safe claim | Unsafe claim |
@@ -28,6 +37,8 @@ Pass date: 2026-12-06/07.
 | Strict finalists | 15 |
 | Credible pool | 222 |
 | Sonar-backed review set | 36 |
+| Pass radius-aware rule | 30 |
+| Independently replicated (MGDS) | 15 |
 | Expert-confirmed discoveries | 0 |
 
 The tiers rank evidence strength. Tier A holds the strictest, context-clean
